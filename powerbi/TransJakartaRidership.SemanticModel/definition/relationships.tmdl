@@ -1,0 +1,11 @@
+relationship rel_fact_date
+	fromColumn: fact_passengers.month_start
+	toColumn: dim_date.date
+
+relationship rel_fact_route
+	fromColumn: fact_passengers.route_key
+	toColumn: dim_route.route_key
+
+relationship rel_fact_corridor
+	fromColumn: fact_passengers.corridor_key
+	toColumn: dim_corridor.corridor

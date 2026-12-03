@@ -1,0 +1,17 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+
+ref table fact_passengers
+ref table dim_date
+ref table dim_route
+ref table dim_corridor
+
+ref relationship rel_fact_date
+ref relationship rel_fact_route
+ref relationship rel_fact_corridor
+
+expression DataPath = "C:\\REPLACE_ME\\transjakarta-ridership-analysis\\data_clean" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+annotation PBI_QueryOrder = ["DataPath","fact_passengers","dim_date","dim_route","dim_corridor"]
