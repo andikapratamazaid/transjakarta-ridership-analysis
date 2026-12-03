@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "smTable00000001",
+  "position": {
+    "x": 20,
+    "y": 460,
+    "z": 0,
+    "height": 220,
+    "width": 1240,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "table",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Source": "fact_passengers"
+                    }
+                  },
+                  "Property": "service_type"
+                }
+              },
+              "queryRef": "fact_passengers.service_type",
+              "nativeQueryRef": "Service Type",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Source": "fact_passengers"
+                    }
+                  },
+                  "Property": "Total Passengers"
+                }
+              },
+              "queryRef": "fact_passengers.Total Passengers",
+              "nativeQueryRef": "Total Passengers",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Source": "fact_passengers"
+                    }
+                  },
+                  "Property": "Monthly Average Passengers"
+                }
+              },
+              "queryRef": "fact_passengers.Monthly Average Passengers",
+              "nativeQueryRef": "Monthly Average Passengers",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "hasDefaultSort": false,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Service type summary'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
