@@ -1,0 +1,35 @@
+year,month,brt,mikrotrans,other_services,total,basis
+2024,1,11122259,0,0,11122259,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,2,10109522,0,0,10109522,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,3,10457997,0,0,10457997,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,4,9581017,0,0,9581017,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,5,11286102,13085922,0,24372024,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,6,11314422,12917587,0,24232009,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,7,12498049,14722023,0,27220072,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,8,12289111,0,0,12289111,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,9,12141668,0,0,12141668,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,10,13378062,0,0,13378062,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,11,12303298,0,0,12303298,BRT + Mikrotrans (+ other services where published); partial system coverage
+2024,12,12536884,0,0,12536884,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,1,13184784,0,0,13184784,"BRT only: station boardings summed from the per-station daily file (253 station rows, every row reconciles with its printed total); Mikrotrans not published for this month"
+2025,2,11768622,0,0,11768622,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,3,11240378,0,0,11240378,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,4,11515690,0,0,11515690,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,5,12528132,0,0,12528132,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,6,12609758,13904995,0,26514753,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,7,14234374,16142416,0,30376790,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,8,13262466,15792995,0,29055461,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,9,13257618,16105322,0,29362940,BRT + Mikrotrans (+ other services where published); partial system coverage
+2025,10,14891046,17648215,7821579,40360840,daily system table (all services)
+2025,11,13820376,16730220,7124879,37675475,daily system table (all services)
+2025,12,14090754,16125227,7247153,37463134,daily system table (all services)
+2026,1,13211476,15183515,0,28394991,BRT + Mikrotrans (+ other services where published); partial system coverage
+2026,2,12185041,14333126,6358332,32876499,"route-level files, all service types"
+2026,3,12140202,13591612,6398996,32130810,"route-level files, all service types"
+2026,4,14121734,16089988,7709557,37921279,"route-level files, all service types"
+2026,5,12963112,15389442,6661057,35013611,"route-level files, all service types"
+2026,6,14097506,15365217,7672893,37135616,"route-level files, all service types"
+2026,7,15060280,17196046,8061854,40318180,"route-level files, all service types"
+2026,8,13802437,16655412,7515812,37973661,"route-level files, all service types"
+2026,9,14639011,17012508,0,31651519,BRT + Mikrotrans (+ other services where published); partial system coverage
+2026,10,15051339,18636524,0,33687863,BRT + Mikrotrans (+ other services where published); partial system coverage

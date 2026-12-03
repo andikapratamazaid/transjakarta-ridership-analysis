@@ -1,0 +1,3037 @@
+corridor,station,year,month,passengers
+1,Blok M,2024,1,123540
+1,Blok M,2024,2,110189
+1,Blok M,2024,3,108999
+1,Blok M,2024,4,110606
+1,Blok M,2024,5,130527
+1,Blok M,2024,6,129018
+1,Blok M,2024,7,138020
+1,Blok M,2024,8,131816
+1,Blok M,2024,9,129041
+1,Blok M,2024,10,134175
+1,Blok M,2024,11,128438
+1,Blok M,2024,12,139525
+1,Masjid Agung,2024,1,42881
+1,Masjid Agung,2024,2,33257
+1,Masjid Agung,2024,3,38600
+1,Masjid Agung,2024,4,28312
+1,Masjid Agung,2024,5,40796
+1,Masjid Agung,2024,6,36782
+1,Masjid Agung,2024,7,39727
+1,Masjid Agung,2024,8,35589
+1,Masjid Agung,2024,9,30556
+1,Masjid Agung,2024,10,38757
+1,Masjid Agung,2024,11,34578
+1,Masjid Agung,2024,12,33255
+1,Bundaran Senayan,2024,1,99055
+1,Bundaran Senayan,2024,2,88622
+1,Bundaran Senayan,2024,3,91420
+1,Bundaran Senayan,2024,4,81694
+1,Bundaran Senayan,2024,5,103004
+1,Bundaran Senayan,2024,6,104924
+1,Bundaran Senayan,2024,7,130431
+1,Bundaran Senayan,2024,8,145639
+1,Bundaran Senayan,2024,9,157935
+1,Bundaran Senayan,2024,10,171705
+1,Bundaran Senayan,2024,11,164910
+1,Bundaran Senayan,2024,12,163207
+1,Gelora Bung Karno,2024,1,202051
+1,Gelora Bung Karno,2024,2,185097
+1,Gelora Bung Karno,2024,3,170657
+1,Gelora Bung Karno,2024,4,158544
+1,Gelora Bung Karno,2024,5,233412
+1,Gelora Bung Karno,2024,6,228607
+1,Gelora Bung Karno,2024,7,221730
+1,Gelora Bung Karno,2024,8,200305
+1,Gelora Bung Karno,2024,9,182811
+1,Gelora Bung Karno,2024,10,177280
+1,Gelora Bung Karno,2024,11,179140
+1,Gelora Bung Karno,2024,12,178745
+1,Polda Metro Jaya,2024,1,57775
+1,Polda Metro Jaya,2024,2,52460
+1,Polda Metro Jaya,2024,3,48282
+1,Polda Metro Jaya,2024,4,44377
+1,Polda Metro Jaya,2024,5,61301
+1,Polda Metro Jaya,2024,6,58520
+1,Polda Metro Jaya,2024,7,61678
+1,Polda Metro Jaya,2024,8,60359
+1,Polda Metro Jaya,2024,9,60730
+1,Polda Metro Jaya,2024,10,57523
+1,Polda Metro Jaya,2024,11,55817
+1,Polda Metro Jaya,2024,12,58956
+1,Bendungan Hilir,2024,1,31868
+1,Bendungan Hilir,2024,2,28901
+1,Bendungan Hilir,2024,3,29798
+1,Bendungan Hilir,2024,4,24714
+1,Bendungan Hilir,2024,5,30361
+1,Bendungan Hilir,2024,6,29668
+1,Bendungan Hilir,2024,7,43191
+1,Bendungan Hilir,2024,8,58028
+1,Bendungan Hilir,2024,9,67381
+1,Bendungan Hilir,2024,10,70648
+1,Bendungan Hilir,2024,11,67973
+1,Bendungan Hilir,2024,12,65576
+1,Karet,2024,1,143746
+1,Karet,2024,2,117513
+1,Karet,2024,3,117897
+1,Karet,2024,4,105180
+1,Karet,2024,5,126882
+1,Karet,2024,6,125070
+1,Karet,2024,7,137341
+1,Karet,2024,8,129209
+1,Karet,2024,9,122071
+1,Karet,2024,10,136323
+1,Karet,2024,11,124160
+1,Karet,2024,12,122148
+1,Dukuh Atas,2024,1,58860
+1,Dukuh Atas,2024,2,54198
+1,Dukuh Atas,2024,3,53940
+1,Dukuh Atas,2024,4,48352
+1,Dukuh Atas,2024,5,61165
+1,Dukuh Atas,2024,6,60028
+1,Dukuh Atas,2024,7,65028
+1,Dukuh Atas,2024,8,65785
+1,Dukuh Atas,2024,9,64538
+1,Dukuh Atas,2024,10,68786
+1,Dukuh Atas,2024,11,63857
+1,Dukuh Atas,2024,12,65546
+1,Teluk Betung,2024,1,97031
+1,Teluk Betung,2024,2,86132
+1,Teluk Betung,2024,3,87383
+1,Teluk Betung,2024,4,77891
+1,Teluk Betung,2024,5,97654
+1,Teluk Betung,2024,6,93197
+1,Teluk Betung,2024,7,97013
+1,Teluk Betung,2024,8,93098
+1,Teluk Betung,2024,9,92578
+1,Teluk Betung,2024,10,96667
+1,Teluk Betung,2024,11,92530
+1,Teluk Betung,2024,12,99564
+1,Bundaran Hi Astra,2024,1,167559
+1,Bundaran Hi Astra,2024,2,158909
+1,Bundaran Hi Astra,2024,3,155397
+1,Bundaran Hi Astra,2024,4,165344
+1,Bundaran Hi Astra,2024,5,185671
+1,Bundaran Hi Astra,2024,6,206707
+1,Bundaran Hi Astra,2024,7,204061
+1,Bundaran Hi Astra,2024,8,187585
+1,Bundaran Hi Astra,2024,9,183404
+1,Bundaran Hi Astra,2024,10,182888
+1,Bundaran Hi Astra,2024,11,183661
+1,Bundaran Hi Astra,2024,12,226035
+1,Sarinah,2024,1,0
+1,Sarinah,2024,2,0
+1,Sarinah,2024,3,0
+1,Sarinah,2024,4,0
+1,Sarinah,2024,5,0
+1,Sarinah,2024,6,0
+1,Sarinah,2024,7,0
+1,Sarinah,2024,8,0
+1,Sarinah,2024,9,0
+1,Sarinah,2024,10,0
+1,Sarinah,2024,11,0
+1,Sarinah,2024,12,0
+1,Kebon Sirih,2024,1,0
+1,Kebon Sirih,2024,2,0
+1,Kebon Sirih,2024,3,0
+1,Kebon Sirih,2024,4,0
+1,Kebon Sirih,2024,5,0
+1,Kebon Sirih,2024,6,0
+1,Kebon Sirih,2024,7,0
+1,Kebon Sirih,2024,8,0
+1,Kebon Sirih,2024,9,0
+1,Kebon Sirih,2024,10,0
+1,Kebon Sirih,2024,11,0
+1,Kebon Sirih,2024,12,0
+1,Kebon Sirih Arah Blok M,2024,1,29284
+1,Kebon Sirih Arah Blok M,2024,2,26358
+1,Kebon Sirih Arah Blok M,2024,3,26291
+1,Kebon Sirih Arah Blok M,2024,4,24573
+1,Kebon Sirih Arah Blok M,2024,5,27470
+1,Kebon Sirih Arah Blok M,2024,6,32072
+1,Kebon Sirih Arah Blok M,2024,7,34145
+1,Kebon Sirih Arah Blok M,2024,8,33321
+1,Kebon Sirih Arah Blok M,2024,9,41613
+1,Kebon Sirih Arah Blok M,2024,10,42581
+1,Kebon Sirih Arah Blok M,2024,11,23418
+1,Kebon Sirih Arah Blok M,2024,12,27819
+1,Kebon Sirih Arah Kota,2024,1,13448
+1,Kebon Sirih Arah Kota,2024,2,9535
+1,Kebon Sirih Arah Kota,2024,3,10109
+1,Kebon Sirih Arah Kota,2024,4,7509
+1,Kebon Sirih Arah Kota,2024,5,10712
+1,Kebon Sirih Arah Kota,2024,6,10369
+1,Kebon Sirih Arah Kota,2024,7,12185
+1,Kebon Sirih Arah Kota,2024,8,12204
+1,Kebon Sirih Arah Kota,2024,9,11933
+1,Kebon Sirih Arah Kota,2024,10,15032
+1,Kebon Sirih Arah Kota,2024,11,13251
+1,Kebon Sirih Arah Kota,2024,12,13401
+1,Monumen Nasional,2024,1,84582
+1,Monumen Nasional,2024,2,58067
+1,Monumen Nasional,2024,3,57572
+1,Monumen Nasional,2024,4,58269
+1,Monumen Nasional,2024,5,69638
+1,Monumen Nasional,2024,6,82697
+1,Monumen Nasional,2024,7,84082
+1,Monumen Nasional,2024,8,83731
+1,Monumen Nasional,2024,9,83333
+1,Monumen Nasional,2024,10,105893
+1,Monumen Nasional,2024,11,96660
+1,Monumen Nasional,2024,12,122658
+1,Harmoni,2024,1,0
+1,Harmoni,2024,2,0
+1,Harmoni,2024,3,0
+1,Harmoni,2024,4,0
+1,Harmoni,2024,5,0
+1,Harmoni,2024,6,0
+1,Harmoni,2024,7,0
+1,Harmoni,2024,8,0
+1,Harmoni,2024,9,0
+1,Harmoni,2024,10,0
+1,Harmoni,2024,11,0
+1,Harmoni,2024,12,0
+1,Sawah Besar,2024,1,0
+1,Sawah Besar,2024,2,0
+1,Sawah Besar,2024,3,0
+1,Sawah Besar,2024,4,0
+1,Sawah Besar,2024,5,0
+1,Sawah Besar,2024,6,0
+1,Sawah Besar,2024,7,0
+1,Sawah Besar,2024,8,0
+1,Sawah Besar,2024,9,0
+1,Sawah Besar,2024,10,0
+1,Sawah Besar,2024,11,0
+1,Sawah Besar,2024,12,0
+1,Mangga Besar,2024,1,0
+1,Mangga Besar,2024,2,0
+1,Mangga Besar,2024,3,0
+1,Mangga Besar,2024,4,0
+1,Mangga Besar,2024,5,0
+1,Mangga Besar,2024,6,0
+1,Mangga Besar,2024,7,0
+1,Mangga Besar,2024,8,0
+1,Mangga Besar,2024,9,0
+1,Mangga Besar,2024,10,0
+1,Mangga Besar,2024,11,0
+1,Mangga Besar,2024,12,0
+1,Taman Sari,2024,1,45900
+1,Taman Sari,2024,2,41732
+1,Taman Sari,2024,3,43004
+1,Taman Sari,2024,4,37702
+1,Taman Sari,2024,5,45564
+1,Taman Sari,2024,6,45461
+1,Taman Sari,2024,7,51724
+1,Taman Sari,2024,8,51404
+1,Taman Sari,2024,9,48843
+1,Taman Sari,2024,10,53043
+1,Taman Sari,2024,11,50057
+1,Taman Sari,2024,12,50582
+1,Glodok,2024,1,82814
+1,Glodok,2024,2,74103
+1,Glodok,2024,3,72273
+1,Glodok,2024,4,65217
+1,Glodok,2024,5,79750
+1,Glodok,2024,6,78867
+1,Glodok,2024,7,84556
+1,Glodok,2024,8,83054
+1,Glodok,2024,9,80227
+1,Glodok,2024,10,83203
+1,Glodok,2024,11,79975
+1,Glodok,2024,12,83181
+1,Kota,2024,1,101708
+1,Kota,2024,2,91751
+1,Kota,2024,3,82850
+1,Kota,2024,4,94849
+1,Kota,2024,5,101497
+1,Kota,2024,6,109361
+1,Kota,2024,7,108673
+1,Kota,2024,8,100219
+1,Kota,2024,9,99581
+1,Kota,2024,10,102377
+1,Kota,2024,11,95374
+1,Kota,2024,12,115380
+1,Kejaksaan Agung,2024,1,26576
+1,Kejaksaan Agung,2024,2,25431
+1,Kejaksaan Agung,2024,3,23888
+1,Kejaksaan Agung,2024,4,25581
+1,Kejaksaan Agung,2024,5,32329
+1,Kejaksaan Agung,2024,6,32675
+1,Kejaksaan Agung,2024,7,43204
+1,Kejaksaan Agung,2024,8,44858
+1,Kejaksaan Agung,2024,9,48304
+1,Kejaksaan Agung,2024,10,54667
+1,Kejaksaan Agung,2024,11,53870
+1,Kejaksaan Agung,2024,12,65384
+1,Asean,2024,1,32458
+1,Asean,2024,2,30670
+1,Asean,2024,3,30835
+1,Asean,2024,4,28088
+1,Asean,2024,5,35416
+1,Asean,2024,6,33849
+1,Asean,2024,7,37921
+1,Asean,2024,8,37930
+1,Asean,2024,9,37033
+1,Asean,2024,10,39098
+1,Asean,2024,11,35406
+1,Asean,2024,12,41107
+1,Mh Thamrin,2024,1,106762
+1,Mh Thamrin,2024,2,99639
+1,Mh Thamrin,2024,3,99191
+1,Mh Thamrin,2024,4,97294
+1,Mh Thamrin,2024,5,114332
+1,Mh Thamrin,2024,6,121558
+1,Mh Thamrin,2024,7,119968
+1,Mh Thamrin,2024,8,123229
+1,Mh Thamrin,2024,9,113782
+1,Mh Thamrin,2024,10,124509
+1,Mh Thamrin,2024,11,115882
+1,Mh Thamrin,2024,12,121204
+1,Harmoni Arah Kota,2024,1,0
+1,Harmoni Arah Kota,2024,2,0
+1,Harmoni Arah Kota,2024,3,0
+1,Harmoni Arah Kota,2024,4,0
+1,Harmoni Arah Kota,2024,5,0
+1,Harmoni Arah Kota,2024,6,0
+1,Harmoni Arah Kota,2024,7,0
+1,Harmoni Arah Kota,2024,8,0
+1,Harmoni Arah Kota,2024,9,0
+1,Harmoni Arah Kota,2024,10,0
+1,Harmoni Arah Kota,2024,11,0
+1,Harmoni Arah Kota,2024,12,0
+1,Harmoni Arah Blok M,2024,1,78305
+1,Harmoni Arah Blok M,2024,2,68722
+1,Harmoni Arah Blok M,2024,3,70513
+1,Harmoni Arah Blok M,2024,4,59760
+1,Harmoni Arah Blok M,2024,5,72546
+1,Harmoni Arah Blok M,2024,6,73553
+1,Harmoni Arah Blok M,2024,7,83076
+1,Harmoni Arah Blok M,2024,8,80995
+1,Harmoni Arah Blok M,2024,9,76518
+1,Harmoni Arah Blok M,2024,10,88493
+1,Harmoni Arah Blok M,2024,11,79635
+1,Harmoni Arah Blok M,2024,12,79980
+1,Sawah Besar Arah Kota,2024,1,0
+1,Sawah Besar Arah Kota,2024,2,0
+1,Sawah Besar Arah Kota,2024,3,0
+1,Sawah Besar Arah Kota,2024,4,0
+1,Sawah Besar Arah Kota,2024,5,0
+1,Sawah Besar Arah Kota,2024,6,0
+1,Sawah Besar Arah Kota,2024,7,0
+1,Sawah Besar Arah Kota,2024,8,0
+1,Sawah Besar Arah Kota,2024,9,0
+1,Sawah Besar Arah Kota,2024,10,0
+1,Sawah Besar Arah Kota,2024,11,0
+1,Sawah Besar Arah Kota,2024,12,191
+1,Sawah Besar Arah Blok M,2024,1,31650
+1,Sawah Besar Arah Blok M,2024,2,28936
+1,Sawah Besar Arah Blok M,2024,3,30653
+1,Sawah Besar Arah Blok M,2024,4,26239
+1,Sawah Besar Arah Blok M,2024,5,30894
+1,Sawah Besar Arah Blok M,2024,6,30330
+1,Sawah Besar Arah Blok M,2024,7,32703
+1,Sawah Besar Arah Blok M,2024,8,32800
+1,Sawah Besar Arah Blok M,2024,9,31688
+1,Sawah Besar Arah Blok M,2024,10,34270
+1,Sawah Besar Arah Blok M,2024,11,32518
+1,Sawah Besar Arah Blok M,2024,12,33591
+1,Mangga Besar Arah Kota,2024,1,46364
+1,Mangga Besar Arah Kota,2024,2,42141
+1,Mangga Besar Arah Kota,2024,3,42967
+1,Mangga Besar Arah Kota,2024,4,38274
+1,Mangga Besar Arah Kota,2024,5,45675
+1,Mangga Besar Arah Kota,2024,6,45542
+1,Mangga Besar Arah Kota,2024,7,49933
+1,Mangga Besar Arah Kota,2024,8,50675
+1,Mangga Besar Arah Kota,2024,9,47651
+1,Mangga Besar Arah Kota,2024,10,52400
+1,Mangga Besar Arah Kota,2024,11,47969
+1,Mangga Besar Arah Kota,2024,12,48668
+1,Mangga Besar Arah Blok M,2024,1,0
+1,Mangga Besar Arah Blok M,2024,2,0
+1,Mangga Besar Arah Blok M,2024,3,0
+1,Mangga Besar Arah Blok M,2024,4,0
+1,Mangga Besar Arah Blok M,2024,5,0
+1,Mangga Besar Arah Blok M,2024,6,0
+1,Mangga Besar Arah Blok M,2024,7,0
+1,Mangga Besar Arah Blok M,2024,8,0
+1,Mangga Besar Arah Blok M,2024,9,0
+1,Mangga Besar Arah Blok M,2024,10,0
+1,Mangga Besar Arah Blok M,2024,11,0
+1,Mangga Besar Arah Blok M,2024,12,0
+2,Pulo Gadung,2024,1,135445
+2,Pulo Gadung,2024,2,120754
+2,Pulo Gadung,2024,3,146856
+2,Pulo Gadung,2024,4,143241
+2,Pulo Gadung,2024,5,162828
+2,Pulo Gadung,2024,6,165604
+2,Pulo Gadung,2024,7,179168
+2,Pulo Gadung,2024,8,171652
+2,Pulo Gadung,2024,9,168276
+2,Pulo Gadung,2024,10,182726
+2,Pulo Gadung,2024,11,166077
+2,Pulo Gadung,2024,12,171358
+2,Bermis,2024,1,16622
+2,Bermis,2024,2,14623
+2,Bermis,2024,3,15456
+2,Bermis,2024,4,13340
+2,Bermis,2024,5,16032
+2,Bermis,2024,6,15889
+2,Bermis,2024,7,17738
+2,Bermis,2024,8,16870
+2,Bermis,2024,9,16687
+2,Bermis,2024,10,18397
+2,Bermis,2024,11,16015
+2,Bermis,2024,12,16035
+2,Pulo Mas,2024,1,37062
+2,Pulo Mas,2024,2,33854
+2,Pulo Mas,2024,3,36019
+2,Pulo Mas,2024,4,31523
+2,Pulo Mas,2024,5,38370
+2,Pulo Mas,2024,6,39497
+2,Pulo Mas,2024,7,43960
+2,Pulo Mas,2024,8,44343
+2,Pulo Mas,2024,9,42079
+2,Pulo Mas,2024,10,47041
+2,Pulo Mas,2024,11,43763
+2,Pulo Mas,2024,12,44215
+2,Perintis Kemerdekaan,2024,1,27222
+2,Perintis Kemerdekaan,2024,2,23970
+2,Perintis Kemerdekaan,2024,3,26004
+2,Perintis Kemerdekaan,2024,4,23013
+2,Perintis Kemerdekaan,2024,5,27680
+2,Perintis Kemerdekaan,2024,6,27057
+2,Perintis Kemerdekaan,2024,7,30021
+2,Perintis Kemerdekaan,2024,8,30005
+2,Perintis Kemerdekaan,2024,9,29881
+2,Perintis Kemerdekaan,2024,10,32668
+2,Perintis Kemerdekaan,2024,11,29354
+2,Perintis Kemerdekaan,2024,12,28362
+2,Pedongkelan,2024,1,8754
+2,Pedongkelan,2024,2,8057
+2,Pedongkelan,2024,3,8066
+2,Pedongkelan,2024,4,6683
+2,Pedongkelan,2024,5,8423
+2,Pedongkelan,2024,6,8052
+2,Pedongkelan,2024,7,10273
+2,Pedongkelan,2024,8,10444
+2,Pedongkelan,2024,9,9807
+2,Pedongkelan,2024,10,11342
+2,Pedongkelan,2024,11,9781
+2,Pedongkelan,2024,12,9403
+2,Cempaka Mas,2024,1,59873
+2,Cempaka Mas,2024,2,55089
+2,Cempaka Mas,2024,3,59676
+2,Cempaka Mas,2024,4,53404
+2,Cempaka Mas,2024,5,59601
+2,Cempaka Mas,2024,6,57799
+2,Cempaka Mas,2024,7,64359
+2,Cempaka Mas,2024,8,63991
+2,Cempaka Mas,2024,9,62597
+2,Cempaka Mas,2024,10,68277
+2,Cempaka Mas,2024,11,63757
+2,Cempaka Mas,2024,12,66118
+2,Sumur Batu,2024,1,43150
+2,Sumur Batu,2024,2,40379
+2,Sumur Batu,2024,3,42330
+2,Sumur Batu,2024,4,35554
+2,Sumur Batu,2024,5,45822
+2,Sumur Batu,2024,6,42027
+2,Sumur Batu,2024,7,47307
+2,Sumur Batu,2024,8,47666
+2,Sumur Batu,2024,9,47676
+2,Sumur Batu,2024,10,54708
+2,Sumur Batu,2024,11,49917
+2,Sumur Batu,2024,12,48988
+2,Cempaka Baru,2024,1,21435
+2,Cempaka Baru,2024,2,18263
+2,Cempaka Baru,2024,3,20474
+2,Cempaka Baru,2024,4,16971
+2,Cempaka Baru,2024,5,21513
+2,Cempaka Baru,2024,6,21299
+2,Cempaka Baru,2024,7,23560
+2,Cempaka Baru,2024,8,24464
+2,Cempaka Baru,2024,9,26327
+2,Cempaka Baru,2024,10,27978
+2,Cempaka Baru,2024,11,25928
+2,Cempaka Baru,2024,12,25887
+2,Pasar Cempaka Putih,2024,1,22002
+2,Pasar Cempaka Putih,2024,2,19925
+2,Pasar Cempaka Putih,2024,3,21174
+2,Pasar Cempaka Putih,2024,4,18289
+2,Pasar Cempaka Putih,2024,5,22086
+2,Pasar Cempaka Putih,2024,6,21828
+2,Pasar Cempaka Putih,2024,7,25179
+2,Pasar Cempaka Putih,2024,8,25651
+2,Pasar Cempaka Putih,2024,9,24957
+2,Pasar Cempaka Putih,2024,10,26420
+2,Pasar Cempaka Putih,2024,11,24512
+2,Pasar Cempaka Putih,2024,12,25276
+2,Rawa Selatan,2024,1,32733
+2,Rawa Selatan,2024,2,29641
+2,Rawa Selatan,2024,3,30202
+2,Rawa Selatan,2024,4,27230
+2,Rawa Selatan,2024,5,32020
+2,Rawa Selatan,2024,6,32223
+2,Rawa Selatan,2024,7,35140
+2,Rawa Selatan,2024,8,35494
+2,Rawa Selatan,2024,9,35596
+2,Rawa Selatan,2024,10,37700
+2,Rawa Selatan,2024,11,35863
+2,Rawa Selatan,2024,12,37411
+2,Galur,2024,1,40946
+2,Galur,2024,2,36842
+2,Galur,2024,3,37108
+2,Galur,2024,4,33795
+2,Galur,2024,5,39344
+2,Galur,2024,6,38650
+2,Galur,2024,7,42308
+2,Galur,2024,8,42327
+2,Galur,2024,9,40940
+2,Galur,2024,10,43934
+2,Galur,2024,11,40835
+2,Galur,2024,12,41857
+2,Senen Raya,2024,1,11235
+2,Senen Raya,2024,2,10175
+2,Senen Raya,2024,3,10474
+2,Senen Raya,2024,4,10552
+2,Senen Raya,2024,5,11085
+2,Senen Raya,2024,6,10453
+2,Senen Raya,2024,7,11849
+2,Senen Raya,2024,8,11920
+2,Senen Raya,2024,9,11079
+2,Senen Raya,2024,10,10939
+2,Senen Raya,2024,11,10646
+2,Senen Raya,2024,12,11064
+2,Rspad,2024,1,15123
+2,Rspad,2024,2,13311
+2,Rspad,2024,3,15175
+2,Rspad,2024,4,12542
+2,Rspad,2024,5,15617
+2,Rspad,2024,6,14947
+2,Rspad,2024,7,16980
+2,Rspad,2024,8,15720
+2,Rspad,2024,9,16911
+2,Rspad,2024,10,20016
+2,Rspad,2024,11,18205
+2,Rspad,2024,12,17299
+2,Pejambon,2024,1,9332
+2,Pejambon,2024,2,7693
+2,Pejambon,2024,3,7789
+2,Pejambon,2024,4,5988
+2,Pejambon,2024,5,7770
+2,Pejambon,2024,6,7444
+2,Pejambon,2024,7,10876
+2,Pejambon,2024,8,9916
+2,Pejambon,2024,9,8838
+2,Pejambon,2024,10,9982
+2,Pejambon,2024,11,9438
+2,Pejambon,2024,12,8675
+2,Gambir,2024,1,19953
+2,Gambir,2024,2,15447
+2,Gambir,2024,3,13247
+2,Gambir,2024,4,16202
+2,Gambir,2024,5,16282
+2,Gambir,2024,6,19369
+2,Gambir,2024,7,20238
+2,Gambir,2024,8,17516
+2,Gambir,2024,9,17984
+2,Gambir,2024,10,23413
+2,Gambir,2024,11,15406
+2,Gambir,2024,12,17278
+2,Istiqlal,2024,1,5919
+2,Istiqlal,2024,2,3816
+2,Istiqlal,2024,3,4578
+2,Istiqlal,2024,4,4318
+2,Istiqlal,2024,5,4084
+2,Istiqlal,2024,6,5335
+2,Istiqlal,2024,7,7936
+2,Istiqlal,2024,8,5044
+2,Istiqlal,2024,9,5089
+2,Istiqlal,2024,10,8171
+2,Istiqlal,2024,11,4472
+2,Istiqlal,2024,12,5770
+2,Juanda,2024,1,163612
+2,Juanda,2024,2,144580
+2,Juanda,2024,3,175519
+2,Juanda,2024,4,157817
+2,Juanda,2024,5,166174
+2,Juanda,2024,6,173956
+2,Juanda,2024,7,195346
+2,Juanda,2024,8,180773
+2,Juanda,2024,9,184588
+2,Juanda,2024,10,213181
+2,Juanda,2024,11,184240
+2,Juanda,2024,12,202600
+2,Pecenongan,2024,1,45401
+2,Pecenongan,2024,2,37676
+2,Pecenongan,2024,3,38588
+2,Pecenongan,2024,4,33766
+2,Pecenongan,2024,5,40492
+2,Pecenongan,2024,6,40309
+2,Pecenongan,2024,7,49299
+2,Pecenongan,2024,8,49735
+2,Pecenongan,2024,9,45331
+2,Pecenongan,2024,10,57585
+2,Pecenongan,2024,11,44194
+2,Pecenongan,2024,12,43122
+2,Balai Kota,2024,1,92171
+2,Balai Kota,2024,2,71204
+2,Balai Kota,2024,3,60945
+2,Balai Kota,2024,4,77537
+2,Balai Kota,2024,5,90168
+2,Balai Kota,2024,6,106565
+2,Balai Kota,2024,7,113984
+2,Balai Kota,2024,8,92509
+2,Balai Kota,2024,9,100969
+2,Balai Kota,2024,10,104300
+2,Balai Kota,2024,11,89573
+2,Balai Kota,2024,12,115810
+2,Gambir 2,2024,1,18449
+2,Gambir 2,2024,2,11884
+2,Gambir 2,2024,3,11192
+2,Gambir 2,2024,4,11717
+2,Gambir 2,2024,5,14222
+2,Gambir 2,2024,6,15844
+2,Gambir 2,2024,7,19602
+2,Gambir 2,2024,8,16245
+2,Gambir 2,2024,9,17551
+2,Gambir 2,2024,10,16939
+2,Gambir 2,2024,11,14274
+2,Gambir 2,2024,12,14860
+2,Kwitang,2024,1,27339
+2,Kwitang,2024,2,25183
+2,Kwitang,2024,3,25222
+2,Kwitang,2024,4,21050
+2,Kwitang,2024,5,26499
+2,Kwitang,2024,6,26792
+2,Kwitang,2024,7,30059
+2,Kwitang,2024,8,31020
+2,Kwitang,2024,9,30429
+2,Kwitang,2024,10,35933
+2,Kwitang,2024,11,31225
+2,Kwitang,2024,12,31382
+2,Pasar Senen,2024,1,34867
+2,Pasar Senen,2024,2,32634
+2,Pasar Senen,2024,3,34527
+2,Pasar Senen,2024,4,33952
+2,Pasar Senen,2024,5,35602
+2,Pasar Senen,2024,6,36589
+2,Pasar Senen,2024,7,40447
+2,Pasar Senen,2024,8,40383
+2,Pasar Senen,2024,9,42111
+2,Pasar Senen,2024,10,41626
+2,Pasar Senen,2024,11,42919
+2,Pasar Senen,2024,12,48570
+3,Kalideres,2024,1,167098
+3,Kalideres,2024,2,152793
+3,Kalideres,2024,3,160912
+3,Kalideres,2024,4,156372
+3,Kalideres,2024,5,173778
+3,Kalideres,2024,6,177598
+3,Kalideres,2024,7,189943
+3,Kalideres,2024,8,186511
+3,Kalideres,2024,9,179742
+3,Kalideres,2024,10,216208
+3,Kalideres,2024,11,215313
+3,Kalideres,2024,12,228297
+3,Pesakih,2024,1,34225
+3,Pesakih,2024,2,30847
+3,Pesakih,2024,3,33348
+3,Pesakih,2024,4,29840
+3,Pesakih,2024,5,34006
+3,Pesakih,2024,6,33285
+3,Pesakih,2024,7,35747
+3,Pesakih,2024,8,36282
+3,Pesakih,2024,9,34791
+3,Pesakih,2024,10,36924
+3,Pesakih,2024,11,35592
+3,Pesakih,2024,12,35925
+3,Sumur Bor,2024,1,53438
+3,Sumur Bor,2024,2,48590
+3,Sumur Bor,2024,3,52133
+3,Sumur Bor,2024,4,46919
+3,Sumur Bor,2024,5,54086
+3,Sumur Bor,2024,6,53349
+3,Sumur Bor,2024,7,58370
+3,Sumur Bor,2024,8,58383
+3,Sumur Bor,2024,9,60738
+3,Sumur Bor,2024,10,65856
+3,Sumur Bor,2024,11,60112
+3,Sumur Bor,2024,12,59369
+3,Rawa Buaya,2024,1,76296
+3,Rawa Buaya,2024,2,70793
+3,Rawa Buaya,2024,3,74876
+3,Rawa Buaya,2024,4,69141
+3,Rawa Buaya,2024,5,77211
+3,Rawa Buaya,2024,6,77483
+3,Rawa Buaya,2024,7,84525
+3,Rawa Buaya,2024,8,84035
+3,Rawa Buaya,2024,9,84504
+3,Rawa Buaya,2024,10,92223
+3,Rawa Buaya,2024,11,84782
+3,Rawa Buaya,2024,12,84845
+3,Jembatan Baru,2024,1,45731
+3,Jembatan Baru,2024,2,42787
+3,Jembatan Baru,2024,3,45362
+3,Jembatan Baru,2024,4,41770
+3,Jembatan Baru,2024,5,48529
+3,Jembatan Baru,2024,6,49674
+3,Jembatan Baru,2024,7,54854
+3,Jembatan Baru,2024,8,54529
+3,Jembatan Baru,2024,9,53876
+3,Jembatan Baru,2024,10,58129
+3,Jembatan Baru,2024,11,53845
+3,Jembatan Baru,2024,12,56250
+3,Pulo Nangka,2024,1,24074
+3,Pulo Nangka,2024,2,21822
+3,Pulo Nangka,2024,3,22707
+3,Pulo Nangka,2024,4,19076
+3,Pulo Nangka,2024,5,23609
+3,Pulo Nangka,2024,6,23329
+3,Pulo Nangka,2024,7,27517
+3,Pulo Nangka,2024,8,27304
+3,Pulo Nangka,2024,9,26822
+3,Pulo Nangka,2024,10,29988
+3,Pulo Nangka,2024,11,27340
+3,Pulo Nangka,2024,12,27584
+3,Jembatan Gantung,2024,1,42868
+3,Jembatan Gantung,2024,2,39015
+3,Jembatan Gantung,2024,3,39848
+3,Jembatan Gantung,2024,4,35125
+3,Jembatan Gantung,2024,5,41894
+3,Jembatan Gantung,2024,6,41350
+3,Jembatan Gantung,2024,7,45977
+3,Jembatan Gantung,2024,8,46564
+3,Jembatan Gantung,2024,9,48185
+3,Jembatan Gantung,2024,10,53631
+3,Jembatan Gantung,2024,11,49442
+3,Jembatan Gantung,2024,12,48162
+3,Taman Kota,2024,1,54539
+3,Taman Kota,2024,2,51423
+3,Taman Kota,2024,3,53246
+3,Taman Kota,2024,4,45511
+3,Taman Kota,2024,5,56292
+3,Taman Kota,2024,6,56004
+3,Taman Kota,2024,7,61285
+3,Taman Kota,2024,8,62082
+3,Taman Kota,2024,9,60386
+3,Taman Kota,2024,10,67720
+3,Taman Kota,2024,11,61135
+3,Taman Kota,2024,12,62840
+3,Damai,2024,1,31192
+3,Damai,2024,2,29648
+3,Damai,2024,3,29477
+3,Damai,2024,4,23394
+3,Damai,2024,5,25957
+3,Damai,2024,6,29142
+3,Damai,2024,7,47405
+3,Damai,2024,8,49173
+3,Damai,2024,9,50249
+3,Damai,2024,10,55558
+3,Damai,2024,11,51485
+3,Damai,2024,12,52691
+3,Jelambar,2024,1,129022
+3,Jelambar,2024,2,121644
+3,Jelambar,2024,3,132369
+3,Jelambar,2024,4,107364
+3,Jelambar,2024,5,114687
+3,Jelambar,2024,6,106198
+3,Jelambar,2024,7,101775
+3,Jelambar,2024,8,117663
+3,Jelambar,2024,9,115754
+3,Jelambar,2024,10,127219
+3,Jelambar,2024,11,122866
+3,Jelambar,2024,12,118932
+3,Grogol,2024,1,43820
+3,Grogol,2024,2,44152
+3,Grogol,2024,3,54144
+3,Grogol,2024,4,48006
+3,Grogol,2024,5,62060
+3,Grogol,2024,6,61591
+3,Grogol,2024,7,59411
+3,Grogol,2024,8,59284
+3,Grogol,2024,9,68547
+3,Grogol,2024,10,74514
+3,Grogol,2024,11,69240
+3,Grogol,2024,12,65475
+3,Roxy,2024,1,84605
+3,Roxy,2024,2,77187
+3,Roxy,2024,3,80612
+3,Roxy,2024,4,69517
+3,Roxy,2024,5,82888
+3,Roxy,2024,6,82021
+3,Roxy,2024,7,90003
+3,Roxy,2024,8,88988
+3,Roxy,2024,9,88391
+3,Roxy,2024,10,96379
+3,Roxy,2024,11,89207
+3,Roxy,2024,12,86419
+3,Pasar Baru,2024,1,51368
+3,Pasar Baru,2024,2,45380
+3,Pasar Baru,2024,3,42119
+3,Pasar Baru,2024,4,37827
+3,Pasar Baru,2024,5,45965
+3,Pasar Baru,2024,6,43163
+3,Pasar Baru,2024,7,55451
+3,Pasar Baru,2024,8,53115
+3,Pasar Baru,2024,9,48894
+3,Pasar Baru,2024,10,56199
+3,Pasar Baru,2024,11,50640
+3,Pasar Baru,2024,12,44732
+4,Terminal Pulogadung,2024,1,26071
+4,Terminal Pulogadung,2024,2,24055
+4,Terminal Pulogadung,2024,3,7472
+4,Terminal Pulogadung,2024,4,0
+4,Terminal Pulogadung,2024,5,0
+4,Terminal Pulogadung,2024,6,0
+4,Terminal Pulogadung,2024,7,0
+4,Terminal Pulogadung,2024,8,0
+4,Terminal Pulogadung,2024,9,0
+4,Terminal Pulogadung,2024,10,0
+4,Terminal Pulogadung,2024,11,0
+4,Terminal Pulogadung,2024,12,0
+4,Pasar Pulo Gadung,2024,1,19326
+4,Pasar Pulo Gadung,2024,2,16847
+4,Pasar Pulo Gadung,2024,3,17147
+4,Pasar Pulo Gadung,2024,4,14715
+4,Pasar Pulo Gadung,2024,5,17386
+4,Pasar Pulo Gadung,2024,6,15964
+4,Pasar Pulo Gadung,2024,7,16804
+4,Pasar Pulo Gadung,2024,8,14724
+4,Pasar Pulo Gadung,2024,9,14110
+4,Pasar Pulo Gadung,2024,10,14967
+4,Pasar Pulo Gadung,2024,11,13546
+4,Pasar Pulo Gadung,2024,12,13527
+4,Pemuda Merdeka,2024,1,11215
+4,Pemuda Merdeka,2024,2,9668
+4,Pemuda Merdeka,2024,3,9242
+4,Pemuda Merdeka,2024,4,7711
+4,Pemuda Merdeka,2024,5,9028
+4,Pemuda Merdeka,2024,6,8577
+4,Pemuda Merdeka,2024,7,9273
+4,Pemuda Merdeka,2024,8,8245
+4,Pemuda Merdeka,2024,9,8272
+4,Pemuda Merdeka,2024,10,9049
+4,Pemuda Merdeka,2024,11,8288
+4,Pemuda Merdeka,2024,12,8048
+4,Layur,2024,1,16719
+4,Layur,2024,2,15058
+4,Layur,2024,3,15404
+4,Layur,2024,4,13029
+4,Layur,2024,5,15082
+4,Layur,2024,6,14015
+4,Layur,2024,7,15248
+4,Layur,2024,8,14001
+4,Layur,2024,9,12958
+4,Layur,2024,10,13948
+4,Layur,2024,11,12812
+4,Layur,2024,12,13004
+4,Pemuda Rw.Mangun,2024,1,60956
+4,Pemuda Rw.Mangun,2024,2,55252
+4,Pemuda Rw.Mangun,2024,3,55189
+4,Pemuda Rw.Mangun,2024,4,49257
+4,Pemuda Rw.Mangun,2024,5,52939
+4,Pemuda Rw.Mangun,2024,6,52875
+4,Pemuda Rw.Mangun,2024,7,54536
+4,Pemuda Rw.Mangun,2024,8,53486
+4,Pemuda Rw.Mangun,2024,9,47788
+4,Pemuda Rw.Mangun,2024,10,50630
+4,Pemuda Rw.Mangun,2024,11,46679
+4,Pemuda Rw.Mangun,2024,12,48223
+4,Velodrome,2024,1,13422
+4,Velodrome,2024,2,13771
+4,Velodrome,2024,3,13354
+4,Velodrome,2024,4,11437
+4,Velodrome,2024,5,15358
+4,Velodrome,2024,6,15020
+4,Velodrome,2024,7,8171
+4,Velodrome,2024,8,9373
+4,Velodrome,2024,9,17816
+4,Velodrome,2024,10,26162
+4,Velodrome,2024,11,16001
+4,Velodrome,2024,12,13610
+4,Kayu Jati,2024,1,36288
+4,Kayu Jati,2024,2,32391
+4,Kayu Jati,2024,3,32758
+4,Kayu Jati,2024,4,27170
+4,Kayu Jati,2024,5,31946
+4,Kayu Jati,2024,6,28917
+4,Kayu Jati,2024,7,31281
+4,Kayu Jati,2024,8,21742
+4,Kayu Jati,2024,9,13760
+4,Kayu Jati,2024,10,33671
+4,Kayu Jati,2024,11,26148
+4,Kayu Jati,2024,12,25435
+4,Rawamangun,2024,1,49400
+4,Rawamangun,2024,2,72637
+4,Rawamangun,2024,3,65186
+4,Rawamangun,2024,4,50319
+4,Rawamangun,2024,5,73452
+4,Rawamangun,2024,6,58087
+4,Rawamangun,2024,7,53725
+4,Rawamangun,2024,8,71873
+4,Rawamangun,2024,9,95470
+4,Rawamangun,2024,10,94949
+4,Rawamangun,2024,11,72913
+4,Rawamangun,2024,12,60665
+4,Simpang Pramuka,2024,1,12931
+4,Simpang Pramuka,2024,2,10763
+4,Simpang Pramuka,2024,3,10962
+4,Simpang Pramuka,2024,4,9519
+4,Simpang Pramuka,2024,5,10935
+4,Simpang Pramuka,2024,6,10005
+4,Simpang Pramuka,2024,7,11793
+4,Simpang Pramuka,2024,8,11812
+4,Simpang Pramuka,2024,9,11305
+4,Simpang Pramuka,2024,10,11529
+4,Simpang Pramuka,2024,11,10543
+4,Simpang Pramuka,2024,12,15553
+4,Pramuka Sari,2024,1,19378
+4,Pramuka Sari,2024,2,16536
+4,Pramuka Sari,2024,3,16003
+4,Pramuka Sari,2024,4,13639
+4,Pramuka Sari,2024,5,16177
+4,Pramuka Sari,2024,6,15505
+4,Pramuka Sari,2024,7,19470
+4,Pramuka Sari,2024,8,18855
+4,Pramuka Sari,2024,9,17318
+4,Pramuka Sari,2024,10,17807
+4,Pramuka Sari,2024,11,16361
+4,Pramuka Sari,2024,12,15667
+4,Utan Kayu,2024,1,12059
+4,Utan Kayu,2024,2,11259
+4,Utan Kayu,2024,3,11330
+4,Utan Kayu,2024,4,9762
+4,Utan Kayu,2024,5,11809
+4,Utan Kayu,2024,6,11274
+4,Utan Kayu,2024,7,12787
+4,Utan Kayu,2024,8,13013
+4,Utan Kayu,2024,9,12629
+4,Utan Kayu,2024,10,12885
+4,Utan Kayu,2024,11,12267
+4,Utan Kayu,2024,12,11814
+4,Pasar Genjing,2024,1,32587
+4,Pasar Genjing,2024,2,29456
+4,Pasar Genjing,2024,3,27856
+4,Pasar Genjing,2024,4,24833
+4,Pasar Genjing,2024,5,29143
+4,Pasar Genjing,2024,6,28386
+4,Pasar Genjing,2024,7,32710
+4,Pasar Genjing,2024,8,30993
+4,Pasar Genjing,2024,9,30118
+4,Pasar Genjing,2024,10,32138
+4,Pasar Genjing,2024,11,30710
+4,Pasar Genjing,2024,12,30551
+4,Flyover Pramuka,2024,1,29027
+4,Flyover Pramuka,2024,2,25483
+4,Flyover Pramuka,2024,3,25553
+4,Flyover Pramuka,2024,4,21877
+4,Flyover Pramuka,2024,5,25863
+4,Flyover Pramuka,2024,6,24360
+4,Flyover Pramuka,2024,7,27507
+4,Flyover Pramuka,2024,8,27112
+4,Flyover Pramuka,2024,9,25467
+4,Flyover Pramuka,2024,10,27229
+4,Flyover Pramuka,2024,11,24425
+4,Flyover Pramuka,2024,12,23758
+4,Manggarai,2024,1,93524
+4,Manggarai,2024,2,92647
+4,Manggarai,2024,3,92498
+4,Manggarai,2024,4,78225
+4,Manggarai,2024,5,92984
+4,Manggarai,2024,6,87981
+4,Manggarai,2024,7,95211
+4,Manggarai,2024,8,92879
+4,Manggarai,2024,9,107285
+4,Manggarai,2024,10,116274
+4,Manggarai,2024,11,103765
+4,Manggarai,2024,12,98031
+4,Pasar Rumput,2024,1,27100
+4,Pasar Rumput,2024,2,25478
+4,Pasar Rumput,2024,3,25585
+4,Pasar Rumput,2024,4,22723
+4,Pasar Rumput,2024,5,25823
+4,Pasar Rumput,2024,6,25051
+4,Pasar Rumput,2024,7,27447
+4,Pasar Rumput,2024,8,26726
+4,Pasar Rumput,2024,9,28009
+4,Pasar Rumput,2024,10,30824
+4,Pasar Rumput,2024,11,28094
+4,Pasar Rumput,2024,12,30924
+4,Halimun,2024,1,17688
+4,Halimun,2024,2,20290
+4,Halimun,2024,3,23062
+4,Halimun,2024,4,17337
+4,Halimun,2024,5,21750
+4,Halimun,2024,6,18831
+4,Halimun,2024,7,23020
+4,Halimun,2024,8,23264
+4,Halimun,2024,9,26763
+4,Halimun,2024,10,29122
+4,Halimun,2024,11,25243
+4,Halimun,2024,12,23269
+4,Galunggung,2024,1,66560
+4,Galunggung,2024,2,57488
+4,Galunggung,2024,3,54964
+4,Galunggung,2024,4,51932
+4,Galunggung,2024,5,61011
+4,Galunggung,2024,6,63364
+4,Galunggung,2024,7,68670
+4,Galunggung,2024,8,66116
+4,Galunggung,2024,9,66620
+4,Galunggung,2024,10,75111
+4,Galunggung,2024,11,63275
+4,Galunggung,2024,12,70074
+5,Ancol,2024,1,129872
+5,Ancol,2024,2,118803
+5,Ancol,2024,3,124340
+5,Ancol,2024,4,116091
+5,Ancol,2024,5,132787
+5,Ancol,2024,6,133288
+5,Ancol,2024,7,147142
+5,Ancol,2024,8,143108
+5,Ancol,2024,9,140075
+5,Ancol,2024,10,155128
+5,Ancol,2024,11,140665
+5,Ancol,2024,12,144058
+5,Pademangan,2024,1,20276
+5,Pademangan,2024,2,19787
+5,Pademangan,2024,3,23197
+5,Pademangan,2024,4,23115
+5,Pademangan,2024,5,23836
+5,Pademangan,2024,6,23704
+5,Pademangan,2024,7,25900
+5,Pademangan,2024,8,24784
+5,Pademangan,2024,9,23462
+5,Pademangan,2024,10,24347
+5,Pademangan,2024,11,23491
+5,Pademangan,2024,12,26489
+5,Gunung Sahari,2024,1,61262
+5,Gunung Sahari,2024,2,56271
+5,Gunung Sahari,2024,3,60982
+5,Gunung Sahari,2024,4,56487
+5,Gunung Sahari,2024,5,65560
+5,Gunung Sahari,2024,6,65030
+5,Gunung Sahari,2024,7,71634
+5,Gunung Sahari,2024,8,68807
+5,Gunung Sahari,2024,9,68194
+5,Gunung Sahari,2024,10,74941
+5,Gunung Sahari,2024,11,66754
+5,Gunung Sahari,2024,12,68466
+5,Jembatan Merah,2024,1,27322
+5,Jembatan Merah,2024,2,24026
+5,Jembatan Merah,2024,3,24878
+5,Jembatan Merah,2024,4,22413
+5,Jembatan Merah,2024,5,26717
+5,Jembatan Merah,2024,6,24880
+5,Jembatan Merah,2024,7,30074
+5,Jembatan Merah,2024,8,31829
+5,Jembatan Merah,2024,9,30099
+5,Jembatan Merah,2024,10,33370
+5,Jembatan Merah,2024,11,31272
+5,Jembatan Merah,2024,12,30645
+5,Ps.Baru Timur,2024,1,28456
+5,Ps.Baru Timur,2024,2,25969
+5,Ps.Baru Timur,2024,3,26775
+5,Ps.Baru Timur,2024,4,28284
+5,Ps.Baru Timur,2024,5,29470
+5,Ps.Baru Timur,2024,6,29482
+5,Ps.Baru Timur,2024,7,33453
+5,Ps.Baru Timur,2024,8,31778
+5,Ps.Baru Timur,2024,9,31173
+5,Ps.Baru Timur,2024,10,33793
+5,Ps.Baru Timur,2024,11,34522
+5,Ps.Baru Timur,2024,12,35628
+5,Lapangan Banteng,2024,1,24000
+5,Lapangan Banteng,2024,2,21159
+5,Lapangan Banteng,2024,3,22521
+5,Lapangan Banteng,2024,4,20017
+5,Lapangan Banteng,2024,5,24697
+5,Lapangan Banteng,2024,6,24735
+5,Lapangan Banteng,2024,7,27766
+5,Lapangan Banteng,2024,8,26425
+5,Lapangan Banteng,2024,9,26085
+5,Lapangan Banteng,2024,10,30151
+5,Lapangan Banteng,2024,11,27003
+5,Lapangan Banteng,2024,12,26501
+5,Senen Sentral,2024,1,41106
+5,Senen Sentral,2024,2,34414
+5,Senen Sentral,2024,3,38394
+5,Senen Sentral,2024,4,33949
+5,Senen Sentral,2024,5,40459
+5,Senen Sentral,2024,6,38471
+5,Senen Sentral,2024,7,44584
+5,Senen Sentral,2024,8,44252
+5,Senen Sentral,2024,9,44659
+5,Senen Sentral,2024,10,53034
+5,Senen Sentral,2024,11,48556
+5,Senen Sentral,2024,12,43334
+5,Pal Putih,2024,1,70794
+5,Pal Putih,2024,2,63448
+5,Pal Putih,2024,3,68058
+5,Pal Putih,2024,4,59358
+5,Pal Putih,2024,5,71643
+5,Pal Putih,2024,6,69653
+5,Pal Putih,2024,7,80397
+5,Pal Putih,2024,8,77946
+5,Pal Putih,2024,9,76948
+5,Pal Putih,2024,10,83177
+5,Pal Putih,2024,11,76326
+5,Pal Putih,2024,12,74487
+5,Kramat Sentiong,2024,1,46803
+5,Kramat Sentiong,2024,2,42899
+5,Kramat Sentiong,2024,3,44531
+5,Kramat Sentiong,2024,4,39368
+5,Kramat Sentiong,2024,5,46364
+5,Kramat Sentiong,2024,6,44565
+5,Kramat Sentiong,2024,7,52104
+5,Kramat Sentiong,2024,8,51945
+5,Kramat Sentiong,2024,9,50628
+5,Kramat Sentiong,2024,10,55214
+5,Kramat Sentiong,2024,11,51505
+5,Kramat Sentiong,2024,12,51185
+5,Salemba,2024,1,43764
+5,Salemba,2024,2,37525
+5,Salemba,2024,3,43609
+5,Salemba,2024,4,39895
+5,Salemba,2024,5,46089
+5,Salemba,2024,6,46072
+5,Salemba,2024,7,46557
+5,Salemba,2024,8,45200
+5,Salemba,2024,9,46089
+5,Salemba,2024,10,56036
+5,Salemba,2024,11,50284
+5,Salemba,2024,12,47650
+5,Paseban,2024,1,105098
+5,Paseban,2024,2,102284
+5,Paseban,2024,3,112513
+5,Paseban,2024,4,113030
+5,Paseban,2024,5,118988
+5,Paseban,2024,6,123917
+5,Paseban,2024,7,132866
+5,Paseban,2024,8,130418
+5,Paseban,2024,9,126120
+5,Paseban,2024,10,134144
+5,Paseban,2024,11,125312
+5,Paseban,2024,12,141475
+5,Matraman,2024,1,29017
+5,Matraman,2024,2,24817
+5,Matraman,2024,3,22824
+5,Matraman,2024,4,20374
+5,Matraman,2024,5,25055
+5,Matraman,2024,6,22412
+5,Matraman,2024,7,30405
+5,Matraman,2024,8,30910
+5,Matraman,2024,9,29701
+5,Matraman,2024,10,34972
+5,Matraman,2024,11,29292
+5,Matraman,2024,12,26387
+5,Tegalan,2024,1,26457
+5,Tegalan,2024,2,23114
+5,Tegalan,2024,3,24172
+5,Tegalan,2024,4,20361
+5,Tegalan,2024,5,24596
+5,Tegalan,2024,6,24693
+5,Tegalan,2024,7,28665
+5,Tegalan,2024,8,27962
+5,Tegalan,2024,9,27013
+5,Tegalan,2024,10,31240
+5,Tegalan,2024,11,27325
+5,Tegalan,2024,12,26584
+5,Kesatrian,2024,1,38382
+5,Kesatrian,2024,2,35063
+5,Kesatrian,2024,3,37113
+5,Kesatrian,2024,4,32543
+5,Kesatrian,2024,5,38773
+5,Kesatrian,2024,6,37824
+5,Kesatrian,2024,7,42368
+5,Kesatrian,2024,8,42240
+5,Kesatrian,2024,9,39239
+5,Kesatrian,2024,10,42834
+5,Kesatrian,2024,11,41199
+5,Kesatrian,2024,12,39447
+5,Matraman Baru,2024,1,66256
+5,Matraman Baru,2024,2,59963
+5,Matraman Baru,2024,3,64501
+5,Matraman Baru,2024,4,58143
+5,Matraman Baru,2024,5,68045
+5,Matraman Baru,2024,6,67338
+5,Matraman Baru,2024,7,73949
+5,Matraman Baru,2024,8,73200
+5,Matraman Baru,2024,9,71635
+5,Matraman Baru,2024,10,76767
+5,Matraman Baru,2024,11,72046
+5,Matraman Baru,2024,12,74278
+5,Bali Mester,2024,1,27521
+5,Bali Mester,2024,2,26218
+5,Bali Mester,2024,3,25669
+5,Bali Mester,2024,4,22346
+5,Bali Mester,2024,5,26538
+5,Bali Mester,2024,6,26989
+5,Bali Mester,2024,7,30196
+5,Bali Mester,2024,8,30474
+5,Bali Mester,2024,9,28943
+5,Bali Mester,2024,10,31560
+5,Bali Mester,2024,11,29023
+5,Bali Mester,2024,12,29868
+5,Kampung Melayu,2024,1,33431
+5,Kampung Melayu,2024,2,28906
+5,Kampung Melayu,2024,3,24349
+5,Kampung Melayu,2024,4,42806
+5,Kampung Melayu,2024,5,40351
+5,Kampung Melayu,2024,6,43366
+5,Kampung Melayu,2024,7,39929
+5,Kampung Melayu,2024,8,33011
+5,Kampung Melayu,2024,9,34815
+5,Kampung Melayu,2024,10,32822
+5,Kampung Melayu,2024,11,29461
+5,Kampung Melayu,2024,12,36765
+6,Ragunan,2024,1,168091
+6,Ragunan,2024,2,150383
+6,Ragunan,2024,3,132894
+6,Ragunan,2024,4,166810
+6,Ragunan,2024,5,167481
+6,Ragunan,2024,6,176179
+6,Ragunan,2024,7,188544
+6,Ragunan,2024,8,168832
+6,Ragunan,2024,9,170378
+6,Ragunan,2024,10,183825
+6,Ragunan,2024,11,166761
+6,Ragunan,2024,12,185859
+6,Simpang Ragunan,2024,1,36896
+6,Simpang Ragunan,2024,2,32256
+6,Simpang Ragunan,2024,3,32774
+6,Simpang Ragunan,2024,4,29106
+6,Simpang Ragunan,2024,5,36221
+6,Simpang Ragunan,2024,6,29329
+6,Simpang Ragunan,2024,7,43164
+6,Simpang Ragunan,2024,8,38039
+6,Simpang Ragunan,2024,9,35593
+6,Simpang Ragunan,2024,10,42276
+6,Simpang Ragunan,2024,11,37089
+6,Simpang Ragunan,2024,12,37947
+6,Jati Barat,2024,1,39617
+6,Jati Barat,2024,2,35437
+6,Jati Barat,2024,3,34983
+6,Jati Barat,2024,4,29972
+6,Jati Barat,2024,5,38308
+6,Jati Barat,2024,6,40874
+6,Jati Barat,2024,7,43566
+6,Jati Barat,2024,8,43799
+6,Jati Barat,2024,9,41561
+6,Jati Barat,2024,10,46260
+6,Jati Barat,2024,11,42882
+6,Jati Barat,2024,12,41023
+6,Jati Padang,2024,1,29860
+6,Jati Padang,2024,2,27014
+6,Jati Padang,2024,3,27748
+6,Jati Padang,2024,4,24339
+6,Jati Padang,2024,5,30331
+6,Jati Padang,2024,6,31059
+6,Jati Padang,2024,7,35166
+6,Jati Padang,2024,8,35281
+6,Jati Padang,2024,9,33275
+6,Jati Padang,2024,10,35690
+6,Jati Padang,2024,11,33458
+6,Jati Padang,2024,12,33246
+6,Pejaten,2024,1,32630
+6,Pejaten,2024,2,30483
+6,Pejaten,2024,3,29100
+6,Pejaten,2024,4,24870
+6,Pejaten,2024,5,32960
+6,Pejaten,2024,6,27181
+6,Pejaten,2024,7,31488
+6,Pejaten,2024,8,34780
+6,Pejaten,2024,9,36068
+6,Pejaten,2024,10,39576
+6,Pejaten,2024,11,35960
+6,Pejaten,2024,12,33703
+6,Buncit Indah,2024,1,28833
+6,Buncit Indah,2024,2,26111
+6,Buncit Indah,2024,3,26855
+6,Buncit Indah,2024,4,23384
+6,Buncit Indah,2024,5,29030
+6,Buncit Indah,2024,6,28815
+6,Buncit Indah,2024,7,33946
+6,Buncit Indah,2024,8,34750
+6,Buncit Indah,2024,9,33153
+6,Buncit Indah,2024,10,36010
+6,Buncit Indah,2024,11,32758
+6,Buncit Indah,2024,12,31751
+6,Warung Jati,2024,1,34255
+6,Warung Jati,2024,2,31080
+6,Warung Jati,2024,3,31799
+6,Warung Jati,2024,4,26831
+6,Warung Jati,2024,5,33178
+6,Warung Jati,2024,6,32305
+6,Warung Jati,2024,7,38489
+6,Warung Jati,2024,8,37595
+6,Warung Jati,2024,9,35725
+6,Warung Jati,2024,10,40027
+6,Warung Jati,2024,11,37134
+6,Warung Jati,2024,12,36219
+6,Warung Buncit,2024,1,23588
+6,Warung Buncit,2024,2,21232
+6,Warung Buncit,2024,3,20525
+6,Warung Buncit,2024,4,17668
+6,Warung Buncit,2024,5,21424
+6,Warung Buncit,2024,6,19966
+6,Warung Buncit,2024,7,24459
+6,Warung Buncit,2024,8,23924
+6,Warung Buncit,2024,9,22263
+6,Warung Buncit,2024,10,24001
+6,Warung Buncit,2024,11,23316
+6,Warung Buncit,2024,12,23429
+6,Duren Tiga,2024,1,56207
+6,Duren Tiga,2024,2,51349
+6,Duren Tiga,2024,3,52525
+6,Duren Tiga,2024,4,44651
+6,Duren Tiga,2024,5,55587
+6,Duren Tiga,2024,6,52294
+6,Duren Tiga,2024,7,61257
+6,Duren Tiga,2024,8,62363
+6,Duren Tiga,2024,9,59445
+6,Duren Tiga,2024,10,66220
+6,Duren Tiga,2024,11,60832
+6,Duren Tiga,2024,12,61030
+6,Mampang Prapatan,2024,1,64912
+6,Mampang Prapatan,2024,2,58305
+6,Mampang Prapatan,2024,3,59888
+6,Mampang Prapatan,2024,4,52282
+6,Mampang Prapatan,2024,5,62329
+6,Mampang Prapatan,2024,6,59813
+6,Mampang Prapatan,2024,7,69356
+6,Mampang Prapatan,2024,8,68742
+6,Mampang Prapatan,2024,9,65485
+6,Mampang Prapatan,2024,10,70536
+6,Mampang Prapatan,2024,11,65692
+6,Mampang Prapatan,2024,12,65815
+6,Underpass Kuningan,2024,1,13427
+6,Underpass Kuningan,2024,2,11596
+6,Underpass Kuningan,2024,3,12036
+6,Underpass Kuningan,2024,4,10025
+6,Underpass Kuningan,2024,5,11711
+6,Underpass Kuningan,2024,6,11476
+6,Underpass Kuningan,2024,7,14429
+6,Underpass Kuningan,2024,8,13847
+6,Underpass Kuningan,2024,9,12770
+6,Underpass Kuningan,2024,10,13331
+6,Underpass Kuningan,2024,11,13289
+6,Underpass Kuningan,2024,12,12211
+6,Patra Kuningan,2024,1,51861
+6,Patra Kuningan,2024,2,44946
+6,Patra Kuningan,2024,3,45010
+6,Patra Kuningan,2024,4,38542
+6,Patra Kuningan,2024,5,46420
+6,Patra Kuningan,2024,6,45613
+6,Patra Kuningan,2024,7,56266
+6,Patra Kuningan,2024,8,54813
+6,Patra Kuningan,2024,9,52106
+6,Patra Kuningan,2024,10,57844
+6,Patra Kuningan,2024,11,51247
+6,Patra Kuningan,2024,12,48686
+6,Kuningan,2024,1,68439
+6,Kuningan,2024,2,63834
+6,Kuningan,2024,3,68697
+6,Kuningan,2024,4,60797
+6,Kuningan,2024,5,71565
+6,Kuningan,2024,6,71184
+6,Kuningan,2024,7,86505
+6,Kuningan,2024,8,85986
+6,Kuningan,2024,9,81757
+6,Kuningan,2024,10,93682
+6,Kuningan,2024,11,85518
+6,Kuningan,2024,12,83919
+6,Rasuna Said,2024,1,75839
+6,Rasuna Said,2024,2,68908
+6,Rasuna Said,2024,3,72984
+6,Rasuna Said,2024,4,63816
+6,Rasuna Said,2024,5,79364
+6,Rasuna Said,2024,6,81269
+6,Rasuna Said,2024,7,94933
+6,Rasuna Said,2024,8,91892
+6,Rasuna Said,2024,9,93743
+6,Rasuna Said,2024,10,105963
+6,Rasuna Said,2024,11,96510
+6,Rasuna Said,2024,12,96010
+6,Karet Kuningan,2024,1,43295
+6,Karet Kuningan,2024,2,40149
+6,Karet Kuningan,2024,3,40523
+6,Karet Kuningan,2024,4,35066
+6,Karet Kuningan,2024,5,43471
+6,Karet Kuningan,2024,6,43395
+6,Karet Kuningan,2024,7,50726
+6,Karet Kuningan,2024,8,50918
+6,Karet Kuningan,2024,9,52295
+6,Karet Kuningan,2024,10,57386
+6,Karet Kuningan,2024,11,51569
+6,Karet Kuningan,2024,12,48591
+6,Kuningan Madya,2024,1,40009
+6,Kuningan Madya,2024,2,35932
+6,Kuningan Madya,2024,3,36536
+6,Kuningan Madya,2024,4,30550
+6,Kuningan Madya,2024,5,36333
+6,Kuningan Madya,2024,6,34167
+6,Kuningan Madya,2024,7,43675
+6,Kuningan Madya,2024,8,42180
+6,Kuningan Madya,2024,9,40586
+6,Kuningan Madya,2024,10,46811
+6,Kuningan Madya,2024,11,42807
+6,Kuningan Madya,2024,12,40850
+6,Setiabudi,2024,1,35242
+6,Setiabudi,2024,2,31770
+6,Setiabudi,2024,3,32506
+6,Setiabudi,2024,4,28510
+6,Setiabudi,2024,5,34671
+6,Setiabudi,2024,6,36349
+6,Setiabudi,2024,7,44434
+6,Setiabudi,2024,8,44605
+6,Setiabudi,2024,9,43522
+6,Setiabudi,2024,10,49252
+6,Setiabudi,2024,11,45222
+6,Setiabudi,2024,12,46309
+6,Flyover Kuningan,2024,1,4657
+6,Flyover Kuningan,2024,2,4210
+6,Flyover Kuningan,2024,3,4494
+6,Flyover Kuningan,2024,4,3789
+6,Flyover Kuningan,2024,5,4976
+6,Flyover Kuningan,2024,6,5399
+6,Flyover Kuningan,2024,7,6685
+6,Flyover Kuningan,2024,8,6928
+6,Flyover Kuningan,2024,9,6596
+6,Flyover Kuningan,2024,10,7895
+6,Flyover Kuningan,2024,11,7017
+6,Flyover Kuningan,2024,12,6802
+7,Kampung Rambutan,2024,1,74251
+7,Kampung Rambutan,2024,2,69927
+7,Kampung Rambutan,2024,3,74595
+7,Kampung Rambutan,2024,4,76888
+7,Kampung Rambutan,2024,5,74536
+7,Kampung Rambutan,2024,6,74449
+7,Kampung Rambutan,2024,7,83586
+7,Kampung Rambutan,2024,8,78853
+7,Kampung Rambutan,2024,9,81711
+7,Kampung Rambutan,2024,10,90148
+7,Kampung Rambutan,2024,11,82297
+7,Kampung Rambutan,2024,12,80242
+7,Tanah Merdeka,2024,1,63421
+7,Tanah Merdeka,2024,2,55403
+7,Tanah Merdeka,2024,3,61471
+7,Tanah Merdeka,2024,4,55565
+7,Tanah Merdeka,2024,5,57009
+7,Tanah Merdeka,2024,6,56432
+7,Tanah Merdeka,2024,7,61401
+7,Tanah Merdeka,2024,8,57146
+7,Tanah Merdeka,2024,9,58622
+7,Tanah Merdeka,2024,10,66240
+7,Tanah Merdeka,2024,11,59263
+7,Tanah Merdeka,2024,12,58005
+7,Flyover Raya Bogor,2024,1,65769
+7,Flyover Raya Bogor,2024,2,58684
+7,Flyover Raya Bogor,2024,3,61713
+7,Flyover Raya Bogor,2024,4,61374
+7,Flyover Raya Bogor,2024,5,78333
+7,Flyover Raya Bogor,2024,6,81248
+7,Flyover Raya Bogor,2024,7,86530
+7,Flyover Raya Bogor,2024,8,84523
+7,Flyover Raya Bogor,2024,9,83679
+7,Flyover Raya Bogor,2024,10,92797
+7,Flyover Raya Bogor,2024,11,84335
+7,Flyover Raya Bogor,2024,12,86980
+7,Trikora,2024,1,38713
+7,Trikora,2024,2,32450
+7,Trikora,2024,3,36518
+7,Trikora,2024,4,31796
+7,Trikora,2024,5,32642
+7,Trikora,2024,6,32199
+7,Trikora,2024,7,34242
+7,Trikora,2024,8,30952
+7,Trikora,2024,9,32518
+7,Trikora,2024,10,38317
+7,Trikora,2024,11,33669
+7,Trikora,2024,12,34128
+7,Pasar Induk,2024,1,20674
+7,Pasar Induk,2024,2,19491
+7,Pasar Induk,2024,3,20945
+7,Pasar Induk,2024,4,18816
+7,Pasar Induk,2024,5,22271
+7,Pasar Induk,2024,6,21365
+7,Pasar Induk,2024,7,23412
+7,Pasar Induk,2024,8,23952
+7,Pasar Induk,2024,9,23439
+7,Pasar Induk,2024,10,25503
+7,Pasar Induk,2024,11,23271
+7,Pasar Induk,2024,12,23130
+7,Kramat Jati,2024,1,23214
+7,Kramat Jati,2024,2,21532
+7,Kramat Jati,2024,3,23791
+7,Kramat Jati,2024,4,22508
+7,Kramat Jati,2024,5,25109
+7,Kramat Jati,2024,6,24648
+7,Kramat Jati,2024,7,26969
+7,Kramat Jati,2024,8,26265
+7,Kramat Jati,2024,9,25979
+7,Kramat Jati,2024,10,28247
+7,Kramat Jati,2024,11,26353
+7,Kramat Jati,2024,12,28210
+7,Cililitan,2024,1,101683
+7,Cililitan,2024,2,91531
+7,Cililitan,2024,3,96604
+7,Cililitan,2024,4,96604
+7,Cililitan,2024,5,102588
+7,Cililitan,2024,6,103074
+7,Cililitan,2024,7,111570
+7,Cililitan,2024,8,106700
+7,Cililitan,2024,9,107152
+7,Cililitan,2024,10,121176
+7,Cililitan,2024,11,109284
+7,Cililitan,2024,12,115107
+7,Cawang Cililitan,2024,1,63516
+7,Cawang Cililitan,2024,2,56048
+7,Cawang Cililitan,2024,3,57272
+7,Cawang Cililitan,2024,4,55051
+7,Cawang Cililitan,2024,5,59592
+7,Cawang Cililitan,2024,6,56419
+7,Cawang Cililitan,2024,7,58465
+7,Cawang Cililitan,2024,8,56364
+7,Cawang Cililitan,2024,9,54576
+7,Cawang Cililitan,2024,10,65111
+7,Cawang Cililitan,2024,11,57833
+7,Cawang Cililitan,2024,12,59159
+7,Cawang Sentral,2024,1,99777
+7,Cawang Sentral,2024,2,94822
+7,Cawang Sentral,2024,3,107981
+7,Cawang Sentral,2024,4,100188
+7,Cawang Sentral,2024,5,115597
+7,Cawang Sentral,2024,6,116631
+7,Cawang Sentral,2024,7,125355
+7,Cawang Sentral,2024,8,125892
+7,Cawang Sentral,2024,9,140119
+7,Cawang Sentral,2024,10,158153
+7,Cawang Sentral,2024,11,150260
+7,Cawang Sentral,2024,12,144197
+7,Cawang,2024,1,76937
+7,Cawang,2024,2,115814
+7,Cawang,2024,3,128735
+7,Cawang,2024,4,120762
+7,Cawang,2024,5,140449
+7,Cawang,2024,6,138859
+7,Cawang,2024,7,154625
+7,Cawang,2024,8,147010
+7,Cawang,2024,9,141133
+7,Cawang,2024,10,149154
+7,Cawang,2024,11,136043
+7,Cawang,2024,12,143068
+7,Cawang Baru,2024,1,23533
+7,Cawang Baru,2024,2,21603
+7,Cawang Baru,2024,3,22733
+7,Cawang Baru,2024,4,19186
+7,Cawang Baru,2024,5,22519
+7,Cawang Baru,2024,6,22405
+7,Cawang Baru,2024,7,25382
+7,Cawang Baru,2024,8,25140
+7,Cawang Baru,2024,9,23655
+7,Cawang Baru,2024,10,25727
+7,Cawang Baru,2024,11,22958
+7,Cawang Baru,2024,12,23092
+7,Gelanggang Remaja,2024,1,20338
+7,Gelanggang Remaja,2024,2,19164
+7,Gelanggang Remaja,2024,3,19611
+7,Gelanggang Remaja,2024,4,16770
+7,Gelanggang Remaja,2024,5,21112
+7,Gelanggang Remaja,2024,6,18958
+7,Gelanggang Remaja,2024,7,22140
+7,Gelanggang Remaja,2024,8,23317
+7,Gelanggang Remaja,2024,9,22827
+7,Gelanggang Remaja,2024,10,26118
+7,Gelanggang Remaja,2024,11,23708
+7,Gelanggang Remaja,2024,12,23621
+7,Bidara Cina,2024,1,21802
+7,Bidara Cina,2024,2,21409
+7,Bidara Cina,2024,3,20697
+7,Bidara Cina,2024,4,17143
+7,Bidara Cina,2024,5,23625
+7,Bidara Cina,2024,6,22417
+7,Bidara Cina,2024,7,23081
+7,Bidara Cina,2024,8,23379
+7,Bidara Cina,2024,9,24261
+7,Bidara Cina,2024,10,25285
+7,Bidara Cina,2024,11,23591
+7,Bidara Cina,2024,12,24662
+7,Tanah Merdeka 2,2024,1,281
+7,Tanah Merdeka 2,2024,2,194
+7,Tanah Merdeka 2,2024,3,272
+7,Tanah Merdeka 2,2024,4,235
+7,Tanah Merdeka 2,2024,5,241
+7,Tanah Merdeka 2,2024,6,428
+7,Tanah Merdeka 2,2024,7,300
+7,Tanah Merdeka 2,2024,8,241
+7,Tanah Merdeka 2,2024,9,251
+7,Tanah Merdeka 2,2024,10,325
+7,Tanah Merdeka 2,2024,11,310
+7,Tanah Merdeka 2,2024,12,293
+8,Lebak Bulus,2024,1,109011
+8,Lebak Bulus,2024,2,98377
+8,Lebak Bulus,2024,3,106144
+8,Lebak Bulus,2024,4,97625
+8,Lebak Bulus,2024,5,114656
+8,Lebak Bulus,2024,6,116926
+8,Lebak Bulus,2024,7,125184
+8,Lebak Bulus,2024,8,122029
+8,Lebak Bulus,2024,9,122751
+8,Lebak Bulus,2024,10,137705
+8,Lebak Bulus,2024,11,126859
+8,Lebak Bulus,2024,12,117368
+8,Pondok Pinang,2024,1,33280
+8,Pondok Pinang,2024,2,29317
+8,Pondok Pinang,2024,3,30391
+8,Pondok Pinang,2024,4,27470
+8,Pondok Pinang,2024,5,32358
+8,Pondok Pinang,2024,6,29843
+8,Pondok Pinang,2024,7,33083
+8,Pondok Pinang,2024,8,32386
+8,Pondok Pinang,2024,9,31754
+8,Pondok Pinang,2024,10,34237
+8,Pondok Pinang,2024,11,31673
+8,Pondok Pinang,2024,12,32938
+8,Underpass Lebak Bulus,2024,1,22570
+8,Underpass Lebak Bulus,2024,2,19937
+8,Underpass Lebak Bulus,2024,3,20883
+8,Underpass Lebak Bulus,2024,4,17467
+8,Underpass Lebak Bulus,2024,5,21205
+8,Underpass Lebak Bulus,2024,6,20601
+8,Underpass Lebak Bulus,2024,7,23741
+8,Underpass Lebak Bulus,2024,8,23645
+8,Underpass Lebak Bulus,2024,9,22961
+8,Underpass Lebak Bulus,2024,10,25485
+8,Underpass Lebak Bulus,2024,11,23642
+8,Underpass Lebak Bulus,2024,12,23389
+8,Pondok Indah,2024,1,56520
+8,Pondok Indah,2024,2,51994
+8,Pondok Indah,2024,3,57329
+8,Pondok Indah,2024,4,53450
+8,Pondok Indah,2024,5,56345
+8,Pondok Indah,2024,6,57251
+8,Pondok Indah,2024,7,58344
+8,Pondok Indah,2024,8,59124
+8,Pondok Indah,2024,9,56100
+8,Pondok Indah,2024,10,58223
+8,Pondok Indah,2024,11,58240
+8,Pondok Indah,2024,12,60692
+8,Tanah Kusir,2024,1,18501
+8,Tanah Kusir,2024,2,16936
+8,Tanah Kusir,2024,3,17731
+8,Tanah Kusir,2024,4,15177
+8,Tanah Kusir,2024,5,18200
+8,Tanah Kusir,2024,6,17714
+8,Tanah Kusir,2024,7,19590
+8,Tanah Kusir,2024,8,18947
+8,Tanah Kusir,2024,9,18313
+8,Tanah Kusir,2024,10,20860
+8,Tanah Kusir,2024,11,19128
+8,Tanah Kusir,2024,12,19315
+8,Bungur,2024,1,15040
+8,Bungur,2024,2,13474
+8,Bungur,2024,3,14407
+8,Bungur,2024,4,12738
+8,Bungur,2024,5,14943
+8,Bungur,2024,6,14229
+8,Bungur,2024,7,15849
+8,Bungur,2024,8,16272
+8,Bungur,2024,9,15509
+8,Bungur,2024,10,16705
+8,Bungur,2024,11,15702
+8,Bungur,2024,12,15826
+8,Kebayoran,2024,1,70052
+8,Kebayoran,2024,2,64107
+8,Kebayoran,2024,3,70212
+8,Kebayoran,2024,4,60328
+8,Kebayoran,2024,5,71972
+8,Kebayoran,2024,6,70443
+8,Kebayoran,2024,7,80365
+8,Kebayoran,2024,8,80445
+8,Kebayoran,2024,9,77082
+8,Kebayoran,2024,10,84194
+8,Kebayoran,2024,11,79208
+8,Kebayoran,2024,12,78831
+8,Simprug,2024,1,7955
+8,Simprug,2024,2,6515
+8,Simprug,2024,3,7637
+8,Simprug,2024,4,5998
+8,Simprug,2024,5,7899
+8,Simprug,2024,6,7326
+8,Simprug,2024,7,7742
+8,Simprug,2024,8,7805
+8,Simprug,2024,9,8171
+8,Simprug,2024,10,9388
+8,Simprug,2024,11,8525
+8,Simprug,2024,12,7724
+8,Permata Hijau,2024,1,25244
+8,Permata Hijau,2024,2,22272
+8,Permata Hijau,2024,3,23979
+8,Permata Hijau,2024,4,20077
+8,Permata Hijau,2024,5,24515
+8,Permata Hijau,2024,6,24714
+8,Permata Hijau,2024,7,27415
+8,Permata Hijau,2024,8,28270
+8,Permata Hijau,2024,9,26418
+8,Permata Hijau,2024,10,28778
+8,Permata Hijau,2024,11,26782
+8,Permata Hijau,2024,12,26294
+8,Arteri,2024,1,19779
+8,Arteri,2024,2,17592
+8,Arteri,2024,3,19442
+8,Arteri,2024,4,16150
+8,Arteri,2024,5,19362
+8,Arteri,2024,6,18779
+8,Arteri,2024,7,20517
+8,Arteri,2024,8,19900
+8,Arteri,2024,9,19656
+8,Arteri,2024,10,21782
+8,Arteri,2024,11,19044
+8,Arteri,2024,12,19335
+8,Pos Pengumben,2024,1,11889
+8,Pos Pengumben,2024,2,10725
+8,Pos Pengumben,2024,3,11370
+8,Pos Pengumben,2024,4,9957
+8,Pos Pengumben,2024,5,11791
+8,Pos Pengumben,2024,6,11508
+8,Pos Pengumben,2024,7,12282
+8,Pos Pengumben,2024,8,12431
+8,Pos Pengumben,2024,9,11963
+8,Pos Pengumben,2024,10,13017
+8,Pos Pengumben,2024,11,11763
+8,Pos Pengumben,2024,12,12213
+8,Kelapa Dua Sasak,2024,1,30820
+8,Kelapa Dua Sasak,2024,2,28124
+8,Kelapa Dua Sasak,2024,3,29485
+8,Kelapa Dua Sasak,2024,4,25104
+8,Kelapa Dua Sasak,2024,5,31064
+8,Kelapa Dua Sasak,2024,6,30632
+8,Kelapa Dua Sasak,2024,7,34196
+8,Kelapa Dua Sasak,2024,8,33093
+8,Kelapa Dua Sasak,2024,9,33869
+8,Kelapa Dua Sasak,2024,10,37695
+8,Kelapa Dua Sasak,2024,11,34340
+8,Kelapa Dua Sasak,2024,12,34354
+8,Kebon Jeruk,2024,1,55480
+8,Kebon Jeruk,2024,2,54457
+8,Kebon Jeruk,2024,3,56810
+8,Kebon Jeruk,2024,4,49450
+8,Kebon Jeruk,2024,5,58256
+8,Kebon Jeruk,2024,6,58996
+8,Kebon Jeruk,2024,7,64622
+8,Kebon Jeruk,2024,8,62182
+8,Kebon Jeruk,2024,9,59515
+8,Kebon Jeruk,2024,10,65586
+8,Kebon Jeruk,2024,11,58987
+8,Kebon Jeruk,2024,12,57696
+8,Duri Kepa,2024,1,49897
+8,Duri Kepa,2024,2,43285
+8,Duri Kepa,2024,3,46293
+8,Duri Kepa,2024,4,39320
+8,Duri Kepa,2024,5,48121
+8,Duri Kepa,2024,6,47783
+8,Duri Kepa,2024,7,54021
+8,Duri Kepa,2024,8,51560
+8,Duri Kepa,2024,9,51283
+8,Duri Kepa,2024,10,56414
+8,Duri Kepa,2024,11,50633
+8,Duri Kepa,2024,12,50862
+8,Kedoya Panjang,2024,1,17349
+8,Kedoya Panjang,2024,2,15540
+8,Kedoya Panjang,2024,3,16391
+8,Kedoya Panjang,2024,4,13922
+8,Kedoya Panjang,2024,5,17574
+8,Kedoya Panjang,2024,6,16818
+8,Kedoya Panjang,2024,7,18235
+8,Kedoya Panjang,2024,8,18796
+8,Kedoya Panjang,2024,9,17985
+8,Kedoya Panjang,2024,10,19382
+8,Kedoya Panjang,2024,11,18250
+8,Kedoya Panjang,2024,12,16836
+8,Kedoya,2024,1,37691
+8,Kedoya,2024,2,34434
+8,Kedoya,2024,3,36344
+8,Kedoya,2024,4,31739
+8,Kedoya,2024,5,37671
+8,Kedoya,2024,6,36493
+8,Kedoya,2024,7,40178
+8,Kedoya,2024,8,38974
+8,Kedoya,2024,9,38506
+8,Kedoya,2024,10,43067
+8,Kedoya,2024,11,38254
+8,Kedoya,2024,12,38918
+8,Grogol Reformasi,2024,1,1
+8,Grogol Reformasi,2024,2,5
+8,Grogol Reformasi,2024,3,11
+8,Grogol Reformasi,2024,4,20852
+8,Grogol Reformasi,2024,5,38382
+8,Grogol Reformasi,2024,6,40735
+8,Grogol Reformasi,2024,7,43663
+8,Grogol Reformasi,2024,8,58540
+8,Grogol Reformasi,2024,9,70740
+8,Grogol Reformasi,2024,10,77200
+8,Grogol Reformasi,2024,11,71807
+8,Grogol Reformasi,2024,12,60399
+8,,2024,1,166319
+8,,2024,2,152009
+8,,2024,3,164023
+8,,2024,4,141138
+8,,2024,5,166495
+8,,2024,6,162033
+8,,2024,7,177671
+8,,2024,8,180112
+8,,2024,9,178265
+8,,2024,10,185758
+8,,2024,11,183856
+8,,2024,12,202870
+8,,2024,1,95942
+8,,2024,2,92534
+8,,2024,3,95473
+8,,2024,4,80604
+8,,2024,5,94938
+8,,2024,6,87739
+8,,2024,7,90117
+8,,2024,8,93126
+8,,2024,9,98838
+8,,2024,10,105140
+8,,2024,11,104948
+8,,2024,12,118221
+8,Tomang Raya,2024,1,27748
+8,Tomang Raya,2024,2,24963
+8,Tomang Raya,2024,3,26628
+8,Tomang Raya,2024,4,24349
+8,Tomang Raya,2024,5,29046
+8,Tomang Raya,2024,6,28558
+8,Tomang Raya,2024,7,33804
+8,Tomang Raya,2024,8,33263
+8,Tomang Raya,2024,9,31484
+8,Tomang Raya,2024,10,34920
+8,Tomang Raya,2024,11,33373
+8,Tomang Raya,2024,12,32687
+8,Petojo,2024,1,37528
+8,Petojo,2024,2,30715
+8,Petojo,2024,3,33141
+8,Petojo,2024,4,28727
+8,Petojo,2024,5,34536
+8,Petojo,2024,6,34075
+8,Petojo,2024,7,40718
+8,Petojo,2024,8,44622
+8,Petojo,2024,9,37571
+8,Petojo,2024,10,41328
+8,Petojo,2024,11,38556
+8,Petojo,2024,12,37480
+8,Tarakan,2024,1,53958
+8,Tarakan,2024,2,47226
+8,Tarakan,2024,3,48956
+8,Tarakan,2024,4,43515
+8,Tarakan,2024,5,52101
+8,Tarakan,2024,6,51201
+8,Tarakan,2024,7,61079
+8,Tarakan,2024,8,63597
+8,Tarakan,2024,9,59129
+8,Tarakan,2024,10,69592
+8,Tarakan,2024,11,61159
+8,Tarakan,2024,12,59021
+9,Pinang Ranti,2024,1,173942
+9,Pinang Ranti,2024,2,156242
+9,Pinang Ranti,2024,3,160519
+9,Pinang Ranti,2024,4,152083
+9,Pinang Ranti,2024,5,172738
+9,Pinang Ranti,2024,6,170531
+9,Pinang Ranti,2024,7,184415
+9,Pinang Ranti,2024,8,180137
+9,Pinang Ranti,2024,9,179623
+9,Pinang Ranti,2024,10,198444
+9,Pinang Ranti,2024,11,174685
+9,Pinang Ranti,2024,12,168748
+9,Makasar,2024,1,70894
+9,Makasar,2024,2,65937
+9,Makasar,2024,3,66741
+9,Makasar,2024,4,61075
+9,Makasar,2024,5,70930
+9,Makasar,2024,6,68535
+9,Makasar,2024,7,72974
+9,Makasar,2024,8,72924
+9,Makasar,2024,9,70939
+9,Makasar,2024,10,77578
+9,Makasar,2024,11,71240
+9,Makasar,2024,12,72280
+9,Ciliwung P.Ranti,2024,1,12959
+9,Ciliwung P.Ranti,2024,2,11438
+9,Ciliwung P.Ranti,2024,3,11859
+9,Ciliwung P.Ranti,2024,4,10544
+9,Ciliwung P.Ranti,2024,5,13216
+9,Ciliwung P.Ranti,2024,6,12900
+9,Ciliwung P.Ranti,2024,7,15095
+9,Ciliwung P.Ranti,2024,8,15618
+9,Ciliwung P.Ranti,2024,9,14940
+9,Ciliwung P.Ranti,2024,10,16528
+9,Ciliwung P.Ranti,2024,11,15355
+9,Ciliwung P.Ranti,2024,12,15540
+9,Ciliwung Arah Pluit,2024,1,9140
+9,Ciliwung Arah Pluit,2024,2,7367
+9,Ciliwung Arah Pluit,2024,3,7050
+9,Ciliwung Arah Pluit,2024,4,6301
+9,Ciliwung Arah Pluit,2024,5,7437
+9,Ciliwung Arah Pluit,2024,6,7361
+9,Ciliwung Arah Pluit,2024,7,8912
+9,Ciliwung Arah Pluit,2024,8,9159
+9,Ciliwung Arah Pluit,2024,9,9144
+9,Ciliwung Arah Pluit,2024,10,10266
+9,Ciliwung Arah Pluit,2024,11,9961
+9,Ciliwung Arah Pluit,2024,12,9248
+9,Cikoko Arah P.Ranti,2024,1,110004
+9,Cikoko Arah P.Ranti,2024,2,104127
+9,Cikoko Arah P.Ranti,2024,3,111011
+9,Cikoko Arah P.Ranti,2024,4,99348
+9,Cikoko Arah P.Ranti,2024,5,120845
+9,Cikoko Arah P.Ranti,2024,6,121763
+9,Cikoko Arah P.Ranti,2024,7,138906
+9,Cikoko Arah P.Ranti,2024,8,137195
+9,Cikoko Arah P.Ranti,2024,9,122032
+9,Cikoko Arah P.Ranti,2024,10,134167
+9,Cikoko Arah P.Ranti,2024,11,124389
+9,Cikoko Arah P.Ranti,2024,12,126530
+9,Cikoko Arah Pluit,2024,1,60757
+9,Cikoko Arah Pluit,2024,2,54625
+9,Cikoko Arah Pluit,2024,3,58298
+9,Cikoko Arah Pluit,2024,4,58722
+9,Cikoko Arah Pluit,2024,5,70377
+9,Cikoko Arah Pluit,2024,6,70666
+9,Cikoko Arah Pluit,2024,7,82608
+9,Cikoko Arah Pluit,2024,8,86870
+9,Cikoko Arah Pluit,2024,9,101240
+9,Cikoko Arah Pluit,2024,10,117192
+9,Cikoko Arah Pluit,2024,11,114394
+9,Cikoko Arah Pluit,2024,12,112759
+9,Tebet Eco Park Arah P.Ranti,2024,1,16651
+9,Tebet Eco Park Arah P.Ranti,2024,2,14846
+9,Tebet Eco Park Arah P.Ranti,2024,3,14629
+9,Tebet Eco Park Arah P.Ranti,2024,4,13309
+9,Tebet Eco Park Arah P.Ranti,2024,5,17347
+9,Tebet Eco Park Arah P.Ranti,2024,6,17528
+9,Tebet Eco Park Arah P.Ranti,2024,7,19917
+9,Tebet Eco Park Arah P.Ranti,2024,8,19939
+9,Tebet Eco Park Arah P.Ranti,2024,9,19537
+9,Tebet Eco Park Arah P.Ranti,2024,10,22124
+9,Tebet Eco Park Arah P.Ranti,2024,11,20366
+9,Tebet Eco Park Arah P.Ranti,2024,12,20780
+9,Tebet Eco Park Arah Pluit,2024,1,15199
+9,Tebet Eco Park Arah Pluit,2024,2,13001
+9,Tebet Eco Park Arah Pluit,2024,3,13092
+9,Tebet Eco Park Arah Pluit,2024,4,12291
+9,Tebet Eco Park Arah Pluit,2024,5,14854
+9,Tebet Eco Park Arah Pluit,2024,6,15110
+9,Tebet Eco Park Arah Pluit,2024,7,17595
+9,Tebet Eco Park Arah Pluit,2024,8,17491
+9,Tebet Eco Park Arah Pluit,2024,9,17154
+9,Tebet Eco Park Arah Pluit,2024,10,19137
+9,Tebet Eco Park Arah Pluit,2024,11,17540
+9,Tebet Eco Park Arah Pluit,2024,12,17484
+9,Pancoran Tugu,2024,1,40749
+9,Pancoran Tugu,2024,2,35586
+9,Pancoran Tugu,2024,3,37437
+9,Pancoran Tugu,2024,4,32059
+9,Pancoran Tugu,2024,5,37708
+9,Pancoran Tugu,2024,6,34782
+9,Pancoran Tugu,2024,7,40362
+9,Pancoran Tugu,2024,8,39473
+9,Pancoran Tugu,2024,9,37714
+9,Pancoran Tugu,2024,10,41632
+9,Pancoran Tugu,2024,11,38976
+9,Pancoran Tugu,2024,12,37459
+9,Pancoran Arah P.Ranti,2024,1,26909
+9,Pancoran Arah P.Ranti,2024,2,21316
+9,Pancoran Arah P.Ranti,2024,3,24186
+9,Pancoran Arah P.Ranti,2024,4,14653
+9,Pancoran Arah P.Ranti,2024,5,44108
+9,Pancoran Arah P.Ranti,2024,6,58112
+9,Pancoran Arah P.Ranti,2024,7,83470
+9,Pancoran Arah P.Ranti,2024,8,80470
+9,Pancoran Arah P.Ranti,2024,9,77047
+9,Pancoran Arah P.Ranti,2024,10,93690
+9,Pancoran Arah P.Ranti,2024,11,85929
+9,Pancoran Arah P.Ranti,2024,12,89639
+9,Pancoran Arah Pluit,2024,1,1280
+9,Pancoran Arah Pluit,2024,2,4265
+9,Pancoran Arah Pluit,2024,3,4178
+9,Pancoran Arah Pluit,2024,4,3681
+9,Pancoran Arah Pluit,2024,5,15960
+9,Pancoran Arah Pluit,2024,6,21387
+9,Pancoran Arah Pluit,2024,7,30005
+9,Pancoran Arah Pluit,2024,8,29815
+9,Pancoran Arah Pluit,2024,9,27977
+9,Pancoran Arah Pluit,2024,10,33231
+9,Pancoran Arah Pluit,2024,11,30655
+9,Pancoran Arah Pluit,2024,12,30719
+9,Tegal Parang Arah P.Ranti,2024,1,18258
+9,Tegal Parang Arah P.Ranti,2024,2,16109
+9,Tegal Parang Arah P.Ranti,2024,3,17150
+9,Tegal Parang Arah P.Ranti,2024,4,14514
+9,Tegal Parang Arah P.Ranti,2024,5,16031
+9,Tegal Parang Arah P.Ranti,2024,6,14849
+9,Tegal Parang Arah P.Ranti,2024,7,16671
+9,Tegal Parang Arah P.Ranti,2024,8,16090
+9,Tegal Parang Arah P.Ranti,2024,9,15009
+9,Tegal Parang Arah P.Ranti,2024,10,16973
+9,Tegal Parang Arah P.Ranti,2024,11,15373
+9,Tegal Parang Arah P.Ranti,2024,12,15505
+9,Tegal Parang Arah Pluit,2024,1,33748
+9,Tegal Parang Arah Pluit,2024,2,29468
+9,Tegal Parang Arah Pluit,2024,3,31289
+9,Tegal Parang Arah Pluit,2024,4,26789
+9,Tegal Parang Arah Pluit,2024,5,27262
+9,Tegal Parang Arah Pluit,2024,6,25338
+9,Tegal Parang Arah Pluit,2024,7,28835
+9,Tegal Parang Arah Pluit,2024,8,27997
+9,Tegal Parang Arah Pluit,2024,9,25418
+9,Tegal Parang Arah Pluit,2024,10,27491
+9,Tegal Parang Arah Pluit,2024,11,24388
+9,Tegal Parang Arah Pluit,2024,12,23659
+9,Simpang Kuningan,2024,1,36892
+9,Simpang Kuningan,2024,2,32852
+9,Simpang Kuningan,2024,3,33927
+9,Simpang Kuningan,2024,4,29310
+9,Simpang Kuningan,2024,5,36038
+9,Simpang Kuningan,2024,6,35791
+9,Simpang Kuningan,2024,7,43276
+9,Simpang Kuningan,2024,8,40358
+9,Simpang Kuningan,2024,9,36569
+9,Simpang Kuningan,2024,10,40693
+9,Simpang Kuningan,2024,11,36258
+9,Simpang Kuningan,2024,12,35056
+9,Denpasar Arah P.Ranti,2024,1,43535
+9,Denpasar Arah P.Ranti,2024,2,43361
+9,Denpasar Arah P.Ranti,2024,3,48713
+9,Denpasar Arah P.Ranti,2024,4,35247
+9,Denpasar Arah P.Ranti,2024,5,43619
+9,Denpasar Arah P.Ranti,2024,6,45385
+9,Denpasar Arah P.Ranti,2024,7,46585
+9,Denpasar Arah P.Ranti,2024,8,63373
+9,Denpasar Arah P.Ranti,2024,9,61746
+9,Denpasar Arah P.Ranti,2024,10,70578
+9,Denpasar Arah P.Ranti,2024,11,65855
+9,Denpasar Arah P.Ranti,2024,12,63442
+9,Denpasar Arah Pluit,2024,1,80642
+9,Denpasar Arah Pluit,2024,2,57853
+9,Denpasar Arah Pluit,2024,3,57021
+9,Denpasar Arah Pluit,2024,4,46293
+9,Denpasar Arah Pluit,2024,5,48694
+9,Denpasar Arah Pluit,2024,6,40522
+9,Denpasar Arah Pluit,2024,7,32921
+9,Denpasar Arah Pluit,2024,8,70185
+9,Denpasar Arah Pluit,2024,9,70798
+9,Denpasar Arah Pluit,2024,10,87869
+9,Denpasar Arah Pluit,2024,11,79534
+9,Denpasar Arah Pluit,2024,12,74701
+9,,2024,1,42186
+9,,2024,2,36736
+9,,2024,3,36097
+9,,2024,4,33136
+9,,2024,5,40952
+9,,2024,6,39161
+9,,2024,7,47164
+9,,2024,8,37838
+9,,2024,9,35517
+9,,2024,10,41818
+9,,2024,11,37335
+9,,2024,12,35705
+9,,2024,1,50104
+9,,2024,2,44716
+9,,2024,3,43239
+9,,2024,4,39062
+9,,2024,5,48805
+9,,2024,6,47548
+9,,2024,7,57854
+9,,2024,8,50585
+9,,2024,9,47437
+9,,2024,10,55684
+9,,2024,11,46777
+9,,2024,12,47125
+9,Semanggi,2024,1,48521
+9,Semanggi,2024,2,43590
+9,Semanggi,2024,3,33000
+9,Semanggi,2024,4,35708
+9,Semanggi,2024,5,46107
+9,Semanggi,2024,6,44931
+9,Semanggi,2024,7,48467
+9,Semanggi,2024,8,49980
+9,Semanggi,2024,9,50703
+9,Semanggi,2024,10,58233
+9,Semanggi,2024,11,53833
+9,Semanggi,2024,12,56003
+9,Senayan Arah P.Ranti,2024,1,19584
+9,Senayan Arah P.Ranti,2024,2,15812
+9,Senayan Arah P.Ranti,2024,3,15440
+9,Senayan Arah P.Ranti,2024,4,13760
+9,Senayan Arah P.Ranti,2024,5,17997
+9,Senayan Arah P.Ranti,2024,6,23874
+9,Senayan Arah P.Ranti,2024,7,20849
+9,Senayan Arah P.Ranti,2024,8,21222
+9,Senayan Arah P.Ranti,2024,9,22311
+9,Senayan Arah P.Ranti,2024,10,19508
+9,Senayan Arah P.Ranti,2024,11,21257
+9,Senayan Arah P.Ranti,2024,12,21662
+9,Senayan Arah Pluit,2024,1,24303
+9,Senayan Arah Pluit,2024,2,24256
+9,Senayan Arah Pluit,2024,3,22750
+9,Senayan Arah Pluit,2024,4,17437
+9,Senayan Arah Pluit,2024,5,22366
+9,Senayan Arah Pluit,2024,6,29312
+9,Senayan Arah Pluit,2024,7,26401
+9,Senayan Arah Pluit,2024,8,29397
+9,Senayan Arah Pluit,2024,9,26712
+9,Senayan Arah Pluit,2024,10,23203
+9,Senayan Arah Pluit,2024,11,26100
+9,Senayan Arah Pluit,2024,12,26836
+9,Pertamburan,2024,1,96276
+9,Pertamburan,2024,2,101712
+9,Pertamburan,2024,3,112557
+9,Pertamburan,2024,4,117410
+9,Pertamburan,2024,5,143216
+9,Pertamburan,2024,6,145816
+9,Pertamburan,2024,7,166427
+9,Pertamburan,2024,8,160253
+9,Pertamburan,2024,9,157779
+9,Pertamburan,2024,10,175720
+9,Pertamburan,2024,11,167082
+9,Pertamburan,2024,12,168763
+9,,2024,1,36428
+9,,2024,2,31667
+9,,2024,3,32554
+9,,2024,4,27021
+9,,2024,5,31877
+9,,2024,6,30638
+9,,2024,7,35986
+9,,2024,8,37954
+9,,2024,9,43511
+9,,2024,10,53093
+9,,2024,11,45742
+9,,2024,12,43768
+9,,2024,1,63448
+9,,2024,2,49915
+9,,2024,3,50654
+9,,2024,4,46593
+9,,2024,5,57827
+9,,2024,6,59707
+9,,2024,7,67540
+9,,2024,8,65895
+9,,2024,9,65148
+9,,2024,10,72576
+9,,2024,11,64506
+9,,2024,12,60393
+9,,2024,1,32278
+9,,2024,2,28518
+9,,2024,3,29466
+9,,2024,4,24048
+9,,2024,5,28049
+9,,2024,6,27300
+9,,2024,7,32029
+9,,2024,8,30611
+9,,2024,9,28883
+9,,2024,10,31663
+9,,2024,11,30030
+9,,2024,12,30277
+9,Kota Bambu Arah Pluit,2024,1,41861
+9,Kota Bambu Arah Pluit,2024,2,36094
+9,Kota Bambu Arah Pluit,2024,3,36432
+9,Kota Bambu Arah Pluit,2024,4,37111
+9,Kota Bambu Arah Pluit,2024,5,46608
+9,Kota Bambu Arah Pluit,2024,6,46217
+9,Kota Bambu Arah Pluit,2024,7,55408
+9,Kota Bambu Arah Pluit,2024,8,53315
+9,Kota Bambu Arah Pluit,2024,9,50827
+9,Kota Bambu Arah Pluit,2024,10,55666
+9,Kota Bambu Arah Pluit,2024,11,53374
+9,Kota Bambu Arah Pluit,2024,12,51832
+9,,2024,1,53344
+9,,2024,2,47156
+9,,2024,3,49948
+9,,2024,4,42411
+9,,2024,5,49881
+9,,2024,6,51499
+9,,2024,7,51732
+9,,2024,8,51590
+9,,2024,9,46888
+9,,2024,10,54182
+9,,2024,11,49498
+9,,2024,12,49439
+9,Kali Grogol Arah Pluit,2024,1,13736
+9,Kali Grogol Arah Pluit,2024,2,12578
+9,Kali Grogol Arah Pluit,2024,3,13333
+9,Kali Grogol Arah Pluit,2024,4,10396
+9,Kali Grogol Arah Pluit,2024,5,10727
+9,Kali Grogol Arah Pluit,2024,6,9796
+9,Kali Grogol Arah Pluit,2024,7,11082
+9,Kali Grogol Arah Pluit,2024,8,10493
+9,Kali Grogol Arah Pluit,2024,9,11011
+9,Kali Grogol Arah Pluit,2024,10,10833
+9,Kali Grogol Arah Pluit,2024,11,9580
+9,Kali Grogol Arah Pluit,2024,12,10039
+9,Jembatan Besi,2024,1,51121
+9,Jembatan Besi,2024,2,46074
+9,Jembatan Besi,2024,3,48758
+9,Jembatan Besi,2024,4,44745
+9,Jembatan Besi,2024,5,52857
+9,Jembatan Besi,2024,6,52370
+9,Jembatan Besi,2024,7,57770
+9,Jembatan Besi,2024,8,56905
+9,Jembatan Besi,2024,9,55194
+9,Jembatan Besi,2024,10,59493
+9,Jembatan Besi,2024,11,56378
+9,Jembatan Besi,2024,12,60586
+9,Jembatan Dua,2024,1,24982
+9,Jembatan Dua,2024,2,22766
+9,Jembatan Dua,2024,3,23780
+9,Jembatan Dua,2024,4,20883
+9,Jembatan Dua,2024,5,25476
+9,Jembatan Dua,2024,6,25285
+9,Jembatan Dua,2024,7,27410
+9,Jembatan Dua,2024,8,27605
+9,Jembatan Dua,2024,9,26260
+9,Jembatan Dua,2024,10,28226
+9,Jembatan Dua,2024,11,25805
+9,Jembatan Dua,2024,12,26336
+9,Jembatan Tiga,2024,1,14835
+9,Jembatan Tiga,2024,2,12899
+9,Jembatan Tiga,2024,3,13333
+9,Jembatan Tiga,2024,4,10725
+9,Jembatan Tiga,2024,5,13984
+9,Jembatan Tiga,2024,6,13954
+9,Jembatan Tiga,2024,7,15828
+9,Jembatan Tiga,2024,8,16121
+9,Jembatan Tiga,2024,9,14412
+9,Jembatan Tiga,2024,10,16066
+9,Jembatan Tiga,2024,11,15080
+9,Jembatan Tiga,2024,12,14868
+9,Penjaringan,2024,1,94882
+9,Penjaringan,2024,2,86470
+9,Penjaringan,2024,3,91081
+9,Penjaringan,2024,4,80645
+9,Penjaringan,2024,5,97504
+9,Penjaringan,2024,6,95582
+9,Penjaringan,2024,7,106138
+9,Penjaringan,2024,8,104482
+9,Penjaringan,2024,9,103026
+9,Penjaringan,2024,10,111925
+9,Penjaringan,2024,11,104521
+9,Penjaringan,2024,12,105627
+9,Pluit,2024,1,59445
+9,Pluit,2024,2,54223
+9,Pluit,2024,3,56804
+9,Pluit,2024,4,50643
+9,Pluit,2024,5,61847
+9,Pluit,2024,6,60373
+9,Pluit,2024,7,68132
+9,Pluit,2024,8,69676
+9,Pluit,2024,9,65226
+9,Pluit,2024,10,70981
+9,Pluit,2024,11,65371
+9,Pluit,2024,12,63080
+10,Sunter Kelapa Gading,2024,1,93909
+10,Sunter Kelapa Gading,2024,2,88216
+10,Sunter Kelapa Gading,2024,3,94027
+10,Sunter Kelapa Gading,2024,4,92704
+10,Sunter Kelapa Gading,2024,5,100738
+10,Sunter Kelapa Gading,2024,6,99605
+10,Sunter Kelapa Gading,2024,7,103957
+10,Sunter Kelapa Gading,2024,8,100338
+10,Sunter Kelapa Gading,2024,9,100540
+10,Sunter Kelapa Gading,2024,10,110357
+10,Sunter Kelapa Gading,2024,11,100913
+10,Sunter Kelapa Gading,2024,12,102093
+10,Simpang Cawang,2024,1,16008
+10,Simpang Cawang,2024,2,13879
+10,Simpang Cawang,2024,3,14200
+10,Simpang Cawang,2024,4,11840
+10,Simpang Cawang,2024,5,14587
+10,Simpang Cawang,2024,6,13991
+10,Simpang Cawang,2024,7,16013
+10,Simpang Cawang,2024,8,15743
+10,Simpang Cawang,2024,9,14397
+10,Simpang Cawang,2024,10,15735
+10,Simpang Cawang,2024,11,14085
+10,Simpang Cawang,2024,12,13803
+10,Halim,2024,1,21475
+10,Halim,2024,2,19625
+10,Halim,2024,3,20484
+10,Halim,2024,4,15545
+10,Halim,2024,5,17847
+10,Halim,2024,6,17415
+10,Halim,2024,7,19173
+10,Halim,2024,8,18826
+10,Halim,2024,9,18434
+10,Halim,2024,10,20098
+10,Halim,2024,11,18056
+10,Halim,2024,12,17664
+10,Kebon Nanas,2024,1,18330
+10,Kebon Nanas,2024,2,13685
+10,Kebon Nanas,2024,3,17347
+10,Kebon Nanas,2024,4,14944
+10,Kebon Nanas,2024,5,19409
+10,Kebon Nanas,2024,6,19004
+10,Kebon Nanas,2024,7,20903
+10,Kebon Nanas,2024,8,18807
+10,Kebon Nanas,2024,9,19224
+10,Kebon Nanas,2024,10,22951
+10,Kebon Nanas,2024,11,20807
+10,Kebon Nanas,2024,12,19516
+10,Pedati Prumpung,2024,1,18732
+10,Pedati Prumpung,2024,2,17165
+10,Pedati Prumpung,2024,3,17801
+10,Pedati Prumpung,2024,4,15931
+10,Pedati Prumpung,2024,5,17787
+10,Pedati Prumpung,2024,6,17583
+10,Pedati Prumpung,2024,7,21089
+10,Pedati Prumpung,2024,8,21993
+10,Pedati Prumpung,2024,9,21226
+10,Pedati Prumpung,2024,10,23443
+10,Pedati Prumpung,2024,11,21630
+10,Pedati Prumpung,2024,12,21596
+10,Pisangan,2024,1,27496
+10,Pisangan,2024,2,24490
+10,Pisangan,2024,3,25486
+10,Pisangan,2024,4,21602
+10,Pisangan,2024,5,26592
+10,Pisangan,2024,6,25844
+10,Pisangan,2024,7,28790
+10,Pisangan,2024,8,29139
+10,Pisangan,2024,9,28645
+10,Pisangan,2024,10,30118
+10,Pisangan,2024,11,27616
+10,Pisangan,2024,12,27111
+10,Utan Kayu Rawamangun,2024,1,25186
+10,Utan Kayu Rawamangun,2024,2,29061
+10,Utan Kayu Rawamangun,2024,3,28784
+10,Utan Kayu Rawamangun,2024,4,24544
+10,Utan Kayu Rawamangun,2024,5,31750
+10,Utan Kayu Rawamangun,2024,6,29315
+10,Utan Kayu Rawamangun,2024,7,30890
+10,Utan Kayu Rawamangun,2024,8,36154
+10,Utan Kayu Rawamangun,2024,9,38632
+10,Utan Kayu Rawamangun,2024,10,38884
+10,Utan Kayu Rawamangun,2024,11,33642
+10,Utan Kayu Rawamangun,2024,12,33660
+10,Kayu Putih Rawasari,2024,1,50968
+10,Kayu Putih Rawasari,2024,2,43611
+10,Kayu Putih Rawasari,2024,3,45919
+10,Kayu Putih Rawasari,2024,4,40675
+10,Kayu Putih Rawasari,2024,5,47704
+10,Kayu Putih Rawasari,2024,6,46630
+10,Kayu Putih Rawasari,2024,7,51687
+10,Kayu Putih Rawasari,2024,8,52666
+10,Kayu Putih Rawasari,2024,9,54207
+10,Kayu Putih Rawasari,2024,10,59487
+10,Kayu Putih Rawasari,2024,11,54439
+10,Kayu Putih Rawasari,2024,12,54300
+10,Pulomas Bypass,2024,1,26853
+10,Pulomas Bypass,2024,2,23698
+10,Pulomas Bypass,2024,3,25702
+10,Pulomas Bypass,2024,4,21194
+10,Pulomas Bypass,2024,5,27520
+10,Pulomas Bypass,2024,6,25795
+10,Pulomas Bypass,2024,7,29394
+10,Pulomas Bypass,2024,8,28199
+10,Pulomas Bypass,2024,9,29970
+10,Pulomas Bypass,2024,10,35084
+10,Pulomas Bypass,2024,11,32899
+10,Pulomas Bypass,2024,12,30148
+10,Cempaka Putih,2024,1,13565
+10,Cempaka Putih,2024,2,12793
+10,Cempaka Putih,2024,3,13283
+10,Cempaka Putih,2024,4,11221
+10,Cempaka Putih,2024,5,14023
+10,Cempaka Putih,2024,6,13585
+10,Cempaka Putih,2024,7,15237
+10,Cempaka Putih,2024,8,15398
+10,Cempaka Putih,2024,9,16021
+10,Cempaka Putih,2024,10,18228
+10,Cempaka Putih,2024,11,16258
+10,Cempaka Putih,2024,12,15461
+10,Kodamar,2024,1,35510
+10,Kodamar,2024,2,31864
+10,Kodamar,2024,3,31380
+10,Kodamar,2024,4,27009
+10,Kodamar,2024,5,33434
+10,Kodamar,2024,6,31216
+10,Kodamar,2024,7,36472
+10,Kodamar,2024,8,36418
+10,Kodamar,2024,9,35055
+10,Kodamar,2024,10,38632
+10,Kodamar,2024,11,35956
+10,Kodamar,2024,12,33304
+10,Plumpang,2024,1,92611
+10,Plumpang,2024,2,88883
+10,Plumpang,2024,3,94884
+10,Plumpang,2024,4,75623
+10,Plumpang,2024,5,88901
+10,Plumpang,2024,6,84618
+10,Plumpang,2024,7,98086
+10,Plumpang,2024,8,101105
+10,Plumpang,2024,9,94638
+10,Plumpang,2024,10,105320
+10,Plumpang,2024,11,98733
+10,Plumpang,2024,12,97240
+10,,2024,1,57615
+10,,2024,2,52780
+10,,2024,3,54394
+10,,2024,4,49665
+10,,2024,5,55957
+10,,2024,6,55188
+10,,2024,7,59942
+10,,2024,8,58001
+10,,2024,9,58126
+10,,2024,10,64322
+10,,2024,11,59302
+10,,2024,12,60345
+10,,2024,1,9134
+10,,2024,2,8209
+10,,2024,3,8287
+10,,2024,4,6991
+10,,2024,5,8740
+10,,2024,6,8704
+10,,2024,7,10227
+10,,2024,8,10373
+10,,2024,9,9773
+10,,2024,10,11210
+10,,2024,11,9839
+10,,2024,12,9820
+10,Koja,2024,1,804
+10,Koja,2024,2,677
+10,Koja,2024,3,668
+10,Koja,2024,4,619
+10,Koja,2024,5,679
+10,Koja,2024,6,754
+10,Koja,2024,7,905
+10,Koja,2024,8,935
+10,Koja,2024,9,880
+10,Koja,2024,10,1050
+10,Koja,2024,11,964
+10,Koja,2024,12,976
+10,Mambo,2024,1,45572
+10,Mambo,2024,2,41299
+10,Mambo,2024,3,44503
+10,Mambo,2024,4,40518
+10,Mambo,2024,5,46167
+10,Mambo,2024,6,44344
+10,Mambo,2024,7,47083
+10,Mambo,2024,8,45047
+10,Mambo,2024,9,45736
+10,Mambo,2024,10,50422
+10,Mambo,2024,11,45979
+10,Mambo,2024,12,47177
+10,Terminal Tj.Priuk,2024,1,36048
+10,Terminal Tj.Priuk,2024,2,32752
+10,Terminal Tj.Priuk,2024,3,34573
+10,Terminal Tj.Priuk,2024,4,31121
+10,Terminal Tj.Priuk,2024,5,34106
+10,Terminal Tj.Priuk,2024,6,33964
+10,Terminal Tj.Priuk,2024,7,37424
+10,Terminal Tj.Priuk,2024,8,36125
+10,Terminal Tj.Priuk,2024,9,35612
+10,Terminal Tj.Priuk,2024,10,38302
+10,Terminal Tj.Priuk,2024,11,35335
+10,Terminal Tj.Priuk,2024,12,36663
+10,Pgc,2024,1,87758
+10,Pgc,2024,2,79863
+10,Pgc,2024,3,81708
+10,Pgc,2024,4,83766
+10,Pgc,2024,5,88315
+10,Pgc,2024,6,90345
+10,Pgc,2024,7,96923
+10,Pgc,2024,8,93331
+10,Pgc,2024,9,93018
+10,Pgc,2024,10,105006
+10,Pgc,2024,11,97496
+10,Pgc,2024,12,100168
+11,Pulo Gebang,2024,1,22874
+11,Pulo Gebang,2024,2,20688
+11,Pulo Gebang,2024,3,21075
+11,Pulo Gebang,2024,4,23672
+11,Pulo Gebang,2024,5,21781
+11,Pulo Gebang,2024,6,22099
+11,Pulo Gebang,2024,7,23649
+11,Pulo Gebang,2024,8,21733
+11,Pulo Gebang,2024,9,22162
+11,Pulo Gebang,2024,10,23485
+11,Pulo Gebang,2024,11,21528
+11,Pulo Gebang,2024,12,23818
+11,Walikota Jakarta Timur,2024,1,39091
+11,Walikota Jakarta Timur,2024,2,35120
+11,Walikota Jakarta Timur,2024,3,36254
+11,Walikota Jakarta Timur,2024,4,33776
+11,Walikota Jakarta Timur,2024,5,36250
+11,Walikota Jakarta Timur,2024,6,34006
+11,Walikota Jakarta Timur,2024,7,37816
+11,Walikota Jakarta Timur,2024,8,35383
+11,Walikota Jakarta Timur,2024,9,35564
+11,Walikota Jakarta Timur,2024,10,39010
+11,Walikota Jakarta Timur,2024,11,36708
+11,Walikota Jakarta Timur,2024,12,36169
+11,Penggilingan,2024,1,12717
+11,Penggilingan,2024,2,11469
+11,Penggilingan,2024,3,11519
+11,Penggilingan,2024,4,10868
+11,Penggilingan,2024,5,11950
+11,Penggilingan,2024,6,11550
+11,Penggilingan,2024,7,12810
+11,Penggilingan,2024,8,12852
+11,Penggilingan,2024,9,12714
+11,Penggilingan,2024,10,14417
+11,Penggilingan,2024,11,13173
+11,Penggilingan,2024,12,13272
+11,Flyover Pondok Kopi,2024,1,31003
+11,Flyover Pondok Kopi,2024,2,28080
+11,Flyover Pondok Kopi,2024,3,28564
+11,Flyover Pondok Kopi,2024,4,28017
+11,Flyover Pondok Kopi,2024,5,30103
+11,Flyover Pondok Kopi,2024,6,28844
+11,Flyover Pondok Kopi,2024,7,32568
+11,Flyover Pondok Kopi,2024,8,30584
+11,Flyover Pondok Kopi,2024,9,30234
+11,Flyover Pondok Kopi,2024,10,33576
+11,Flyover Pondok Kopi,2024,11,30293
+11,Flyover Pondok Kopi,2024,12,30502
+11,Simpang Buaran,2024,1,22799
+11,Simpang Buaran,2024,2,21141
+11,Simpang Buaran,2024,3,21710
+11,Simpang Buaran,2024,4,20309
+11,Simpang Buaran,2024,5,23289
+11,Simpang Buaran,2024,6,22866
+11,Simpang Buaran,2024,7,26013
+11,Simpang Buaran,2024,8,24764
+11,Simpang Buaran,2024,9,24095
+11,Simpang Buaran,2024,10,26722
+11,Simpang Buaran,2024,11,24324
+11,Simpang Buaran,2024,12,24346
+11,Buaran,2024,1,4396
+11,Buaran,2024,2,3822
+11,Buaran,2024,3,3940
+11,Buaran,2024,4,3492
+11,Buaran,2024,5,4022
+11,Buaran,2024,6,3908
+11,Buaran,2024,7,4337
+11,Buaran,2024,8,4199
+11,Buaran,2024,9,6342
+11,Buaran,2024,10,11792
+11,Buaran,2024,11,10554
+11,Buaran,2024,12,11749
+11,Kampung Sumur,2024,1,8052
+11,Kampung Sumur,2024,2,7482
+11,Kampung Sumur,2024,3,7662
+11,Kampung Sumur,2024,4,7055
+11,Kampung Sumur,2024,5,7882
+11,Kampung Sumur,2024,6,8057
+11,Kampung Sumur,2024,7,9035
+11,Kampung Sumur,2024,8,8908
+11,Kampung Sumur,2024,9,8682
+11,Kampung Sumur,2024,10,9230
+11,Kampung Sumur,2024,11,8460
+11,Kampung Sumur,2024,12,8793
+11,Klender,2024,1,10892
+11,Klender,2024,2,10299
+11,Klender,2024,3,10153
+11,Klender,2024,4,9683
+11,Klender,2024,5,8905
+11,Klender,2024,6,8456
+11,Klender,2024,7,10533
+11,Klender,2024,8,10269
+11,Klender,2024,9,9878
+11,Klender,2024,10,11287
+11,Klender,2024,11,10108
+11,Klender,2024,12,10734
+11,Stasiun Klender,2024,1,11948
+11,Stasiun Klender,2024,2,11246
+11,Stasiun Klender,2024,3,11713
+11,Stasiun Klender,2024,4,10706
+11,Stasiun Klender,2024,5,12150
+11,Stasiun Klender,2024,6,11985
+11,Stasiun Klender,2024,7,14344
+11,Stasiun Klender,2024,8,13666
+11,Stasiun Klender,2024,9,12959
+11,Stasiun Klender,2024,10,14370
+11,Stasiun Klender,2024,11,13125
+11,Stasiun Klender,2024,12,13648
+11,Cipinang,2024,1,7203
+11,Cipinang,2024,2,6733
+11,Cipinang,2024,3,6913
+11,Cipinang,2024,4,6650
+11,Cipinang,2024,5,7520
+11,Cipinang,2024,6,7457
+11,Cipinang,2024,7,8357
+11,Cipinang,2024,8,8198
+11,Cipinang,2024,9,8008
+11,Cipinang,2024,10,8896
+11,Cipinang,2024,11,8468
+11,Cipinang,2024,12,8379
+11,Flyover Cipinang,2024,1,9928
+11,Flyover Cipinang,2024,2,8766
+11,Flyover Cipinang,2024,3,8273
+11,Flyover Cipinang,2024,4,7603
+11,Flyover Cipinang,2024,5,8767
+11,Flyover Cipinang,2024,6,8863
+11,Flyover Cipinang,2024,7,11229
+11,Flyover Cipinang,2024,8,11404
+11,Flyover Cipinang,2024,9,10222
+11,Flyover Cipinang,2024,10,10925
+11,Flyover Cipinang,2024,11,10082
+11,Flyover Cipinang,2024,12,9798
+11,Pasar Enjo,2024,1,3552
+11,Pasar Enjo,2024,2,3119
+11,Pasar Enjo,2024,3,3139
+11,Pasar Enjo,2024,4,2830
+11,Pasar Enjo,2024,5,3484
+11,Pasar Enjo,2024,6,3295
+11,Pasar Enjo,2024,7,3446
+11,Pasar Enjo,2024,8,3459
+11,Pasar Enjo,2024,9,3367
+11,Pasar Enjo,2024,10,3600
+11,Pasar Enjo,2024,11,3294
+11,Pasar Enjo,2024,12,3449
+11,Flyover Jatinegara,2024,1,31323
+11,Flyover Jatinegara,2024,2,28545
+11,Flyover Jatinegara,2024,3,29137
+11,Flyover Jatinegara,2024,4,24700
+11,Flyover Jatinegara,2024,5,29909
+11,Flyover Jatinegara,2024,6,28564
+11,Flyover Jatinegara,2024,7,32895
+11,Flyover Jatinegara,2024,8,33309
+11,Flyover Jatinegara,2024,9,33426
+11,Flyover Jatinegara,2024,10,36831
+11,Flyover Jatinegara,2024,11,33674
+11,Flyover Jatinegara,2024,12,33145
+11,Stasiun Jatinegara,2024,1,28452
+11,Stasiun Jatinegara,2024,2,25831
+11,Stasiun Jatinegara,2024,3,28338
+11,Stasiun Jatinegara,2024,4,26592
+11,Stasiun Jatinegara,2024,5,28601
+11,Stasiun Jatinegara,2024,6,29473
+11,Stasiun Jatinegara,2024,7,32231
+11,Stasiun Jatinegara,2024,8,31669
+11,Stasiun Jatinegara,2024,9,31378
+11,Stasiun Jatinegara,2024,10,34461
+11,Stasiun Jatinegara,2024,11,32602
+11,Stasiun Jatinegara,2024,12,34286
+11,Jatinegara,2024,1,12129
+11,Jatinegara,2024,2,10691
+11,Jatinegara,2024,3,12044
+11,Jatinegara,2024,4,10639
+11,Jatinegara,2024,5,12143
+11,Jatinegara,2024,6,11895
+11,Jatinegara,2024,7,14362
+11,Jatinegara,2024,8,13523
+11,Jatinegara,2024,9,12605
+11,Jatinegara,2024,10,13670
+11,Jatinegara,2024,11,12851
+11,Jatinegara,2024,12,13648
+12,Pluit Selatan,2024,1,36389
+12,Pluit Selatan,2024,2,32662
+12,Pluit Selatan,2024,3,35487
+12,Pluit Selatan,2024,4,29998
+12,Pluit Selatan,2024,5,35484
+12,Pluit Selatan,2024,6,34770
+12,Pluit Selatan,2024,7,38017
+12,Pluit Selatan,2024,8,37150
+12,Pluit Selatan,2024,9,36920
+12,Pluit Selatan,2024,10,38788
+12,Pluit Selatan,2024,11,36541
+12,Pluit Selatan,2024,12,37427
+12,Pakin,2024,1,25764
+12,Pakin,2024,2,24063
+12,Pakin,2024,3,25223
+12,Pakin,2024,4,21472
+12,Pakin,2024,5,25891
+12,Pakin,2024,6,25175
+12,Pakin,2024,7,28759
+12,Pakin,2024,8,27938
+12,Pakin,2024,9,26882
+12,Pakin,2024,10,28772
+12,Pakin,2024,11,27614
+12,Pakin,2024,12,28269
+12,Gedong Panjang,2024,1,16466
+12,Gedong Panjang,2024,2,15721
+12,Gedong Panjang,2024,3,16078
+12,Gedong Panjang,2024,4,14369
+12,Gedong Panjang,2024,5,16268
+12,Gedong Panjang,2024,6,15463
+12,Gedong Panjang,2024,7,16417
+12,Gedong Panjang,2024,8,13094
+12,Gedong Panjang,2024,9,10859
+12,Gedong Panjang,2024,10,11784
+12,Gedong Panjang,2024,11,11547
+12,Gedong Panjang,2024,12,11326
+12,Museum Sejarah Jakarta,2024,1,10108
+12,Museum Sejarah Jakarta,2024,2,9067
+12,Museum Sejarah Jakarta,2024,3,9806
+12,Museum Sejarah Jakarta,2024,4,8350
+12,Museum Sejarah Jakarta,2024,5,10162
+12,Museum Sejarah Jakarta,2024,6,10346
+12,Museum Sejarah Jakarta,2024,7,11300
+12,Museum Sejarah Jakarta,2024,8,11347
+12,Museum Sejarah Jakarta,2024,9,11307
+12,Museum Sejarah Jakarta,2024,10,12209
+12,Museum Sejarah Jakarta,2024,11,11209
+12,Museum Sejarah Jakarta,2024,12,10764
+12,Bandengan,2024,1,23396
+12,Bandengan,2024,2,23822
+12,Bandengan,2024,3,21964
+12,Bandengan,2024,4,19503
+12,Bandengan,2024,5,24151
+12,Bandengan,2024,6,23694
+12,Bandengan,2024,7,26730
+12,Bandengan,2024,8,26984
+12,Bandengan,2024,9,26062
+12,Bandengan,2024,10,29169
+12,Bandengan,2024,11,27389
+12,Bandengan,2024,12,27029
+12,Kali Besar,2024,1,26324
+12,Kali Besar,2024,2,22043
+12,Kali Besar,2024,3,23203
+12,Kali Besar,2024,4,20018
+12,Kali Besar,2024,5,24867
+12,Kali Besar,2024,6,24605
+12,Kali Besar,2024,7,26943
+12,Kali Besar,2024,8,26280
+12,Kali Besar,2024,9,25816
+12,Kali Besar,2024,10,27878
+12,Kali Besar,2024,11,27030
+12,Kali Besar,2024,12,28945
+12,Mangga Dua Raya,2024,1,11850
+12,Mangga Dua Raya,2024,2,10462
+12,Mangga Dua Raya,2024,3,11024
+12,Mangga Dua Raya,2024,4,8995
+12,Mangga Dua Raya,2024,5,11399
+12,Mangga Dua Raya,2024,6,10962
+12,Mangga Dua Raya,2024,7,12608
+12,Mangga Dua Raya,2024,8,12257
+12,Mangga Dua Raya,2024,9,11791
+12,Mangga Dua Raya,2024,10,12829
+12,Mangga Dua Raya,2024,11,11782
+12,Mangga Dua Raya,2024,12,12044
+12,Mangga Dua,2024,1,36440
+12,Mangga Dua,2024,2,31853
+12,Mangga Dua,2024,3,27144
+12,Mangga Dua,2024,4,32899
+12,Mangga Dua,2024,5,35386
+12,Mangga Dua,2024,6,43496
+12,Mangga Dua,2024,7,39963
+12,Mangga Dua,2024,8,34564
+12,Mangga Dua,2024,9,32965
+12,Mangga Dua,2024,10,32610
+12,Mangga Dua,2024,11,30478
+12,Mangga Dua,2024,12,39282
+12,Landasan Pacu,2024,1,10121
+12,Landasan Pacu,2024,2,8928
+12,Landasan Pacu,2024,3,9966
+12,Landasan Pacu,2024,4,8654
+12,Landasan Pacu,2024,5,10860
+12,Landasan Pacu,2024,6,10704
+12,Landasan Pacu,2024,7,11805
+12,Landasan Pacu,2024,8,11908
+12,Landasan Pacu,2024,9,11747
+12,Landasan Pacu,2024,10,12803
+12,Landasan Pacu,2024,11,11920
+12,Landasan Pacu,2024,12,11750
+12,Danau Agung,2024,1,34098
+12,Danau Agung,2024,2,28184
+12,Danau Agung,2024,3,25361
+12,Danau Agung,2024,4,26927
+12,Danau Agung,2024,5,29986
+12,Danau Agung,2024,6,32177
+12,Danau Agung,2024,7,32190
+12,Danau Agung,2024,8,30325
+12,Danau Agung,2024,9,29106
+12,Danau Agung,2024,10,31008
+12,Danau Agung,2024,11,28040
+12,Danau Agung,2024,12,32698
+12,Sunter Utara,2024,1,10670
+12,Sunter Utara,2024,2,10071
+12,Sunter Utara,2024,3,10169
+12,Sunter Utara,2024,4,8916
+12,Sunter Utara,2024,5,10900
+12,Sunter Utara,2024,6,10701
+12,Sunter Utara,2024,7,11741
+12,Sunter Utara,2024,8,11578
+12,Sunter Utara,2024,9,10779
+12,Sunter Utara,2024,10,11541
+12,Sunter Utara,2024,11,10551
+12,Sunter Utara,2024,12,10760
+12,Sunter Karya,2024,1,11010
+12,Sunter Karya,2024,2,10566
+12,Sunter Karya,2024,3,10474
+12,Sunter Karya,2024,4,9532
+12,Sunter Karya,2024,5,12332
+12,Sunter Karya,2024,6,11836
+12,Sunter Karya,2024,7,12961
+12,Sunter Karya,2024,8,11758
+12,Sunter Karya,2024,9,11775
+12,Sunter Karya,2024,10,13249
+12,Sunter Karya,2024,11,11829
+12,Sunter Karya,2024,12,12564
+12,Sunter Boulevard Barat,2024,1,24347
+12,Sunter Boulevard Barat,2024,2,20522
+12,Sunter Boulevard Barat,2024,3,21539
+12,Sunter Boulevard Barat,2024,4,19420
+12,Sunter Boulevard Barat,2024,5,22180
+12,Sunter Boulevard Barat,2024,6,21697
+12,Sunter Boulevard Barat,2024,7,24545
+12,Sunter Boulevard Barat,2024,8,24771
+12,Sunter Boulevard Barat,2024,9,23442
+12,Sunter Boulevard Barat,2024,10,25722
+12,Sunter Boulevard Barat,2024,11,23140
+12,Sunter Boulevard Barat,2024,12,23670
+12,Prj,2024,1,0
+12,Prj,2024,2,0
+12,Prj,2024,3,1
+12,Prj,2024,4,1
+12,Prj,2024,5,371
+12,Prj,2024,6,40306
+12,Prj,2024,7,36398
+12,Prj,2024,8,8
+12,Prj,2024,9,31
+12,Prj,2024,10,0
+12,Prj,2024,11,0
+12,Prj,2024,12,0
+13,Tegal Mampang,2024,1,128075
+13,Tegal Mampang,2024,2,113594
+13,Tegal Mampang,2024,3,122687
+13,Tegal Mampang,2024,4,106917
+13,Tegal Mampang,2024,5,109567
+13,Tegal Mampang,2024,6,102825
+13,Tegal Mampang,2024,7,117720
+13,Tegal Mampang,2024,8,111927
+13,Tegal Mampang,2024,9,101814
+13,Tegal Mampang,2024,10,113680
+13,Tegal Mampang,2024,11,101287
+13,Tegal Mampang,2024,12,96856
+13,Rawa Barat,2024,1,28626
+13,Rawa Barat,2024,2,25490
+13,Rawa Barat,2024,3,25847
+13,Rawa Barat,2024,4,21261
+13,Rawa Barat,2024,5,26585
+13,Rawa Barat,2024,6,25758
+13,Rawa Barat,2024,7,32276
+13,Rawa Barat,2024,8,34342
+13,Rawa Barat,2024,9,33663
+13,Rawa Barat,2024,10,39104
+13,Rawa Barat,2024,11,36789
+13,Rawa Barat,2024,12,35626
+13,Pasar Santa,2024,1,40509
+13,Pasar Santa,2024,2,34090
+13,Pasar Santa,2024,3,32131
+13,Pasar Santa,2024,4,26343
+13,Pasar Santa,2024,5,33509
+13,Pasar Santa,2024,6,32769
+13,Pasar Santa,2024,7,45966
+13,Pasar Santa,2024,8,49553
+13,Pasar Santa,2024,9,45673
+13,Pasar Santa,2024,10,52282
+13,Pasar Santa,2024,11,49489
+13,Pasar Santa,2024,12,44231
+13,Csw,2024,1,146561
+13,Csw,2024,2,133033
+13,Csw,2024,3,138781
+13,Csw,2024,4,126338
+13,Csw,2024,5,152728
+13,Csw,2024,6,160333
+13,Csw,2024,7,183765
+13,Csw,2024,8,183407
+13,Csw,2024,9,177270
+13,Csw,2024,10,201336
+13,Csw,2024,11,184794
+13,Csw,2024,12,177074
+13,Mayestik,2024,1,36444
+13,Mayestik,2024,2,33837
+13,Mayestik,2024,3,34015
+13,Mayestik,2024,4,28000
+13,Mayestik,2024,5,35107
+13,Mayestik,2024,6,32908
+13,Mayestik,2024,7,40894
+13,Mayestik,2024,8,41513
+13,Mayestik,2024,9,38253
+13,Mayestik,2024,10,40627
+13,Mayestik,2024,11,39557
+13,Mayestik,2024,12,35562
+13,Velbak,2024,1,88076
+13,Velbak,2024,2,80716
+13,Velbak,2024,3,86699
+13,Velbak,2024,4,75971
+13,Velbak,2024,5,91195
+13,Velbak,2024,6,92149
+13,Velbak,2024,7,108328
+13,Velbak,2024,8,108579
+13,Velbak,2024,9,103796
+13,Velbak,2024,10,118374
+13,Velbak,2024,11,110756
+13,Velbak,2024,12,107890
+13,Kebayoran Lama,2024,1,21203
+13,Kebayoran Lama,2024,2,19627
+13,Kebayoran Lama,2024,3,20635
+13,Kebayoran Lama,2024,4,18332
+13,Kebayoran Lama,2024,5,21470
+13,Kebayoran Lama,2024,6,21857
+13,Kebayoran Lama,2024,7,24995
+13,Kebayoran Lama,2024,8,24463
+13,Kebayoran Lama,2024,9,23920
+13,Kebayoran Lama,2024,10,26505
+13,Kebayoran Lama,2024,11,25169
+13,Kebayoran Lama,2024,12,25371
+13,Seskoal,2024,1,23338
+13,Seskoal,2024,2,20760
+13,Seskoal,2024,3,20794
+13,Seskoal,2024,4,18275
+13,Seskoal,2024,5,23604
+13,Seskoal,2024,6,23365
+13,Seskoal,2024,7,27928
+13,Seskoal,2024,8,28608
+13,Seskoal,2024,9,27522
+13,Seskoal,2024,10,30394
+13,Seskoal,2024,11,28295
+13,Seskoal,2024,12,26496
+13,Cipulir,2024,1,31776
+13,Cipulir,2024,2,29718
+13,Cipulir,2024,3,33646
+13,Cipulir,2024,4,28506
+13,Cipulir,2024,5,32213
+13,Cipulir,2024,6,31635
+13,Cipulir,2024,7,34620
+13,Cipulir,2024,8,33464
+13,Cipulir,2024,9,31613
+13,Cipulir,2024,10,35019
+13,Cipulir,2024,11,31965
+13,Cipulir,2024,12,33586
+13,Swadharma,2024,1,12159
+13,Swadharma,2024,2,11031
+13,Swadharma,2024,3,11472
+13,Swadharma,2024,4,10716
+13,Swadharma,2024,5,12916
+13,Swadharma,2024,6,14987
+13,Swadharma,2024,7,16814
+13,Swadharma,2024,8,16873
+13,Swadharma,2024,9,16834
+13,Swadharma,2024,10,19624
+13,Swadharma,2024,11,17982
+13,Swadharma,2024,12,17175
+13,Jorr,2024,1,10539
+13,Jorr,2024,2,9687
+13,Jorr,2024,3,9756
+13,Jorr,2024,4,8591
+13,Jorr,2024,5,11117
+13,Jorr,2024,6,11117
+13,Jorr,2024,7,12675
+13,Jorr,2024,8,12828
+13,Jorr,2024,9,12508
+13,Jorr,2024,10,14088
+13,Jorr,2024,11,12615
+13,Jorr,2024,12,12089
+13,Petukangan Jakarta,2024,1,187263
+13,Petukangan Jakarta,2024,2,170473
+13,Petukangan Jakarta,2024,3,182607
+13,Petukangan Jakarta,2024,4,164737
+13,Petukangan Jakarta,2024,5,196196
+13,Petukangan Jakarta,2024,6,199400
+13,Petukangan Jakarta,2024,7,223773
+13,Petukangan Jakarta,2024,8,221981
+13,Petukangan Jakarta,2024,9,216450
+13,Petukangan Jakarta,2024,10,236705
+13,Petukangan Jakarta,2024,11,212574
+13,Petukangan Jakarta,2024,12,211572
+13,Puri Beta 1,2024,1,61361
+13,Puri Beta 1,2024,2,54497
+13,Puri Beta 1,2024,3,56946
+13,Puri Beta 1,2024,4,52371
+13,Puri Beta 1,2024,5,55552
+13,Puri Beta 1,2024,6,60282
+13,Puri Beta 1,2024,7,92997
+13,Puri Beta 1,2024,8,105451
+13,Puri Beta 1,2024,9,102041
+13,Puri Beta 1,2024,10,111454
+13,Puri Beta 1,2024,11,99586
+13,Puri Beta 1,2024,12,99651
+13,Puri Beta 2,2024,1,176901
+13,Puri Beta 2,2024,2,156036
+13,Puri Beta 2,2024,3,160081
+13,Puri Beta 2,2024,4,152010
+13,Puri Beta 2,2024,5,175507
+13,Puri Beta 2,2024,6,175079
+13,Puri Beta 2,2024,7,207969
+13,Puri Beta 2,2024,8,207545
+13,Puri Beta 2,2024,9,204010
+13,Puri Beta 2,2024,10,216613
+13,Puri Beta 2,2024,11,183250
+13,Puri Beta 2,2024,12,194608
+13,Cbd Cileduk,2024,1,72282
+13,Cbd Cileduk,2024,2,64050
+13,Cbd Cileduk,2024,3,67495
+13,Cbd Cileduk,2024,4,65326
+13,Cbd Cileduk,2024,5,73187
+13,Cbd Cileduk,2024,6,75419
+13,Cbd Cileduk,2024,7,33982
+13,Cbd Cileduk,2024,8,0
+13,Cbd Cileduk,2024,9,0
+13,Cbd Cileduk,2024,10,0
+13,Cbd Cileduk,2024,11,0
+13,Cbd Cileduk,2024,12,0
+14,Tanah Tinggi,2024,1,3380
+14,Tanah Tinggi,2024,2,4526
+14,Tanah Tinggi,2024,3,4979
+14,Tanah Tinggi,2024,4,5231
+14,Tanah Tinggi,2024,5,6778
+14,Tanah Tinggi,2024,6,7107
+14,Tanah Tinggi,2024,7,7967
+14,Tanah Tinggi,2024,8,8476
+14,Tanah Tinggi,2024,9,8700
+14,Tanah Tinggi,2024,10,10201
+14,Tanah Tinggi,2024,11,9604
+14,Tanah Tinggi,2024,12,9897
+14,Kemayoran,2024,1,2831
+14,Kemayoran,2024,2,4071
+14,Kemayoran,2024,3,4783
+14,Kemayoran,2024,4,4437
+14,Kemayoran,2024,5,5810
+14,Kemayoran,2024,6,5950
+14,Kemayoran,2024,7,7300
+14,Kemayoran,2024,8,7800
+14,Kemayoran,2024,9,7506
+14,Kemayoran,2024,10,9215
+14,Kemayoran,2024,11,9509
+14,Kemayoran,2024,12,9502
+14,Danau Sunter,2024,1,12200
+14,Danau Sunter,2024,2,13166
+14,Danau Sunter,2024,3,12656
+14,Danau Sunter,2024,4,10997
+14,Danau Sunter,2024,5,14352
+14,Danau Sunter,2024,6,14411
+14,Danau Sunter,2024,7,17131
+14,Danau Sunter,2024,8,17509
+14,Danau Sunter,2024,9,16891
+14,Danau Sunter,2024,10,19182
+14,Danau Sunter,2024,11,18573
+14,Danau Sunter,2024,12,18624
+14,Jembatan Item,2024,1,9579
+14,Jembatan Item,2024,2,9205
+14,Jembatan Item,2024,3,10179
+14,Jembatan Item,2024,4,9716
+14,Jembatan Item,2024,5,11877
+14,Jembatan Item,2024,6,12201
+14,Jembatan Item,2024,7,13502
+14,Jembatan Item,2024,8,14301
+14,Jembatan Item,2024,9,14381
+14,Jembatan Item,2024,10,16256
+14,Jembatan Item,2024,11,15414
+14,Jembatan Item,2024,12,17268
+14,Prj,2024,1,0
+14,Prj,2024,2,0
+14,Prj,2024,3,0
+14,Prj,2024,4,0
+14,Prj,2024,5,0
+14,Prj,2024,6,0
+14,Prj,2024,7,0
+14,Prj,2024,8,931
+14,Prj,2024,9,3034
+14,Prj,2024,10,2348
+14,Prj,2024,11,4117
+14,Prj,2024,12,10082

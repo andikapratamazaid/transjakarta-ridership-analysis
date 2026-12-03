@@ -1,0 +1,2267 @@
+year,month,service_type,route_code,route_name,passengers
+2024,1,BRT,1,Blok M - Kota,1704217
+2024,1,BRT,10,Cawang Sutoyo - Tanjung Priok,677574
+2024,1,BRT,11,Pulo Gebang - Kampung Melayu,256359
+2024,1,BRT,12,Tanjung Priok - Pluit,276983
+2024,1,BRT,13,CBD Ciledug - Tendean,1065113
+2024,1,BRT,14,Senen - JIS (Jakarta International Stadium),27990
+2024,1,BRT,2,Pulogadung 1 - Harmoni,888645
+2024,1,BRT,3,Kalideres - Pasar Baru,838276
+2024,1,BRT,4,Pulogadung 2 - Dukuh Atas 2,544251
+2024,1,BRT,5,Kampung Melayu - Ancol,819817
+2024,1,BRT,6,Ragunan - Dukuh Atas 2,847658
+2024,1,BRT,7,Kampung Rambutan - Kampung Melayu,693909
+2024,1,BRT,8,Lebak Bulus - Harmoni,962574
+2024,1,BRT,9,Pinang Ranti - Pluit,1518893
+2024,2,BRT,1,Blok M - Kota,1512363
+2024,2,BRT,10,Cawang Sutoyo - Tanjung Priok,622550
+2024,2,BRT,11,Pulo Gebang - Kampung Melayu,233032
+2024,2,BRT,12,Tanjung Priok - Pluit,247964
+2024,2,BRT,13,CBD Ciledug - Tendean,956639
+2024,2,BRT,14,Senen - JIS (Jakarta International Stadium),30968
+2024,2,BRT,2,Pulogadung 1 - Harmoni,775000
+2024,2,BRT,3,Kalideres - Pasar Baru,776081
+2024,2,BRT,4,Pulogadung 2 - Dukuh Atas 2,529079
+2024,2,BRT,5,Kampung Melayu - Ancol,744666
+2024,2,BRT,6,Ragunan - Dukuh Atas 2,764995
+2024,2,BRT,7,Kampung Rambutan - Kampung Melayu,678072
+2024,2,BRT,8,Lebak Bulus - Harmoni,874538
+2024,2,BRT,9,Pinang Ranti - Pluit,1363575
+2024,3,BRT,1,Blok M - Kota,1492519
+2024,3,BRT,10,Cawang Sutoyo - Tanjung Priok,653430
+2024,3,BRT,11,Pulo Gebang - Kampung Melayu,240434
+2024,3,BRT,12,Tanjung Priok - Pluit,247439
+2024,3,BRT,13,CBD Ciledug - Tendean,1003592
+2024,3,BRT,14,Senen - JIS (Jakarta International Stadium),32597
+2024,3,BRT,2,Pulogadung 1 - Harmoni,840621
+2024,3,BRT,3,Kalideres - Pasar Baru,821153
+2024,3,BRT,4,Pulogadung 2 - Dukuh Atas 2,503565
+2024,3,BRT,5,Kampung Melayu - Ancol,788426
+2024,3,BRT,6,Ragunan - Dukuh Atas 2,761877
+2024,3,BRT,7,Kampung Rambutan - Kampung Melayu,732938
+2024,3,BRT,8,Lebak Bulus - Harmoni,933080
+2024,3,BRT,9,Pinang Ranti - Pluit,1406326
+2024,4,BRT,1,Blok M - Kota,1408369
+2024,4,BRT,10,Cawang Sutoyo - Tanjung Priok,585512
+2024,4,BRT,11,Pulo Gebang - Kampung Melayu,226592
+2024,4,BRT,12,Tanjung Priok - Pluit,229054
+2024,4,BRT,13,CBD Ciledug - Tendean,903694
+2024,4,BRT,14,Senen - JIS (Jakarta International Stadium),30381
+2024,4,BRT,2,Pulogadung 1 - Harmoni,788484
+2024,4,BRT,3,Kalideres - Pasar Baru,729862
+2024,4,BRT,4,Pulogadung 2 - Dukuh Atas 2,423485
+2024,4,BRT,5,Kampung Melayu - Ancol,748580
+2024,4,BRT,6,Ragunan - Dukuh Atas 2,711008
+2024,4,BRT,7,Kampung Rambutan - Kampung Melayu,692886
+2024,4,BRT,8,Lebak Bulus - Harmoni,835157
+2024,4,BRT,9,Pinang Ranti - Pluit,1267953
+2024,5,BRT,1,Blok M - Kota,1736596
+2024,5,BRT,10,Cawang Sutoyo - Tanjung Priok,674256
+2024,5,BRT,11,Pulo Gebang - Kampung Melayu,246756
+2024,5,BRT,12,Tanjung Priok - Pluit,270237
+2024,5,BRT,13,CBD Ciledug - Tendean,1050453
+2024,5,BRT,14,Senen - JIS (Jakarta International Stadium),38817
+2024,5,BRT,2,Pulogadung 1 - Harmoni,901714
+2024,5,BRT,3,Kalideres - Pasar Baru,840962
+2024,5,BRT,4,Pulogadung 2 - Dukuh Atas 2,510686
+2024,5,BRT,5,Kampung Melayu - Ancol,849968
+2024,5,BRT,6,Ragunan - Dukuh Atas 2,835360
+2024,5,BRT,7,Kampung Rambutan - Kampung Melayu,775623
+2024,5,BRT,8,Lebak Bulus - Harmoni,1001430
+2024,5,BRT,9,Pinang Ranti - Pluit,1553244
+2024,5,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,97943
+2024,5,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,110293
+2024,5,Mikrotrans,JAK.03,Lebak Bulus - Andara,66886
+2024,5,Mikrotrans,JAK.04,Grogol - Tubagus Angke,67388
+2024,5,Mikrotrans,JAK.05,Semper - Rorotan,149389
+2024,5,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,181873
+2024,5,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,123873
+2024,5,Mikrotrans,JAK.08,Roxy - Benhil,73952
+2024,5,Mikrotrans,JAK.09,Roxy Mas - Karet,30729
+2024,5,Mikrotrans,JAK.10,Tanah Abang - Kota,141586
+2024,5,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,208220
+2024,5,Mikrotrans,JAK.102,Blok M - Lebak Bulus,90158
+2024,5,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,123833
+2024,5,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,148192
+2024,5,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,162650
+2024,5,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,107038
+2024,5,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,10591
+2024,5,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,210337
+2024,5,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,119824
+2024,5,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,161821
+2024,5,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,162460
+2024,5,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,170855
+2024,5,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,176416
+2024,5,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,173675
+2024,5,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,203719
+2024,5,Mikrotrans,JAK.120,JIS - Term. Muara Angke,49591
+2024,5,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,74526
+2024,5,Mikrotrans,JAK.14,Tanah Abang - Meruya,189537
+2024,5,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,264407
+2024,5,Mikrotrans,JAK.16,Cililitan - Condet,260897
+2024,5,Mikrotrans,JAK.17,Senen - Pulo Gadung,167901
+2024,5,Mikrotrans,JAK.18,Kalibata - Kuningan,67317
+2024,5,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,157124
+2024,5,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,173278
+2024,5,Mikrotrans,JAK.21,Cililitan - Dwikora,193875
+2024,5,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,48535
+2024,5,Mikrotrans,JAK.23,Senen - Pisangan Baru,88862
+2024,5,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,212956
+2024,5,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,94783
+2024,5,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,111715
+2024,5,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,99037
+2024,5,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,142255
+2024,5,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,296020
+2024,5,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,272432
+2024,5,Mikrotrans,JAK.31,Blok M - Andara,127699
+2024,5,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,184519
+2024,5,Mikrotrans,JAK.33,Pulo Gadung - Kota,142428
+2024,5,Mikrotrans,JAK.34,Rawamangun - Klender,132878
+2024,5,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,59809
+2024,5,Mikrotrans,JAK.36,Cilangkap - Cililitan,180782
+2024,5,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,174700
+2024,5,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,93993
+2024,5,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,171685
+2024,5,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,89330
+2024,5,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,240886
+2024,5,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,225919
+2024,5,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,246289
+2024,5,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,12084
+2024,5,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,168169
+2024,5,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,108145
+2024,5,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,232146
+2024,5,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,224590
+2024,5,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,225911
+2024,5,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,74668
+2024,5,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,150873
+2024,5,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,188952
+2024,5,Mikrotrans,JAK.52,Kalideres - Muara Angke,125189
+2024,5,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,137118
+2024,5,Mikrotrans,JAK.54,Grogol - Benhil,118281
+2024,5,Mikrotrans,JAK.56,Grogol - Srengseng,104484
+2024,5,Mikrotrans,JAK.58,Cilincing - Rorotan,212851
+2024,5,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,114921
+2024,5,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,121531
+2024,5,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,79059
+2024,5,Mikrotrans,JAK.64,Lenteng Agung - Aseli,151273
+2024,5,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,120255
+2024,5,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,227621
+2024,5,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,134574
+2024,5,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,94084
+2024,5,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,126744
+2024,5,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,94965
+2024,5,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,169238
+2024,5,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,137011
+2024,5,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,142964
+2024,5,Mikrotrans,JAK.85,Bintara - Cipinang Indah,116727
+2024,5,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,57546
+2024,5,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,75658
+2024,5,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,133626
+2024,5,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,77543
+2024,5,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,71926
+2024,5,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,53294
+2024,5,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,97682
+2024,5,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,212398
+2024,5,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,82155
+2024,6,BRT,1,Blok M - Kota,1768855
+2024,6,BRT,10,Cawang Sutoyo - Tanjung Priok,657900
+2024,6,BRT,11,Pulo Gebang - Kampung Melayu,241318
+2024,6,BRT,12,Tanjung Priok - Pluit,315932
+2024,6,BRT,13,CBD Ciledug - Tendean,1059883
+2024,6,BRT,14,Senen - JIS (Jakarta International Stadium),39669
+2024,6,BRT,2,Pulogadung 1 - Harmoni,927528
+2024,6,BRT,3,Kalideres - Pasar Baru,834187
+2024,6,BRT,4,Pulogadung 2 - Dukuh Atas 2,478212
+2024,6,BRT,5,Kampung Melayu - Ancol,846419
+2024,6,BRT,6,Ragunan - Dukuh Atas 2,826667
+2024,6,BRT,7,Kampung Rambutan - Kampung Melayu,769532
+2024,6,BRT,8,Lebak Bulus - Harmoni,984397
+2024,6,BRT,9,Pinang Ranti - Pluit,1563923
+2024,6,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,97590
+2024,6,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,111229
+2024,6,Mikrotrans,JAK.03,Lebak Bulus - Andara,73059
+2024,6,Mikrotrans,JAK.04,Grogol - Tubagus Angke,67773
+2024,6,Mikrotrans,JAK.05,Semper - Rorotan,139595
+2024,6,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,181739
+2024,6,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,121416
+2024,6,Mikrotrans,JAK.08,Roxy - Benhil,75693
+2024,6,Mikrotrans,JAK.09,Roxy Mas - Karet,28346
+2024,6,Mikrotrans,JAK.10,Tanah Abang - Kota,139346
+2024,6,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,214175
+2024,6,Mikrotrans,JAK.102,Blok M - Lebak Bulus,84064
+2024,6,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,136765
+2024,6,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,149832
+2024,6,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,152823
+2024,6,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,105580
+2024,6,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,9047
+2024,6,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,195826
+2024,6,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,114719
+2024,6,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,150001
+2024,6,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,173057
+2024,6,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,170757
+2024,6,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,182767
+2024,6,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,173143
+2024,6,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,212044
+2024,6,Mikrotrans,JAK.120,JIS - Term. Muara Angke,50811
+2024,6,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,81559
+2024,6,Mikrotrans,JAK.14,Tanah Abang - Meruya,188651
+2024,6,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,260707
+2024,6,Mikrotrans,JAK.16,Cililitan - Condet,241187
+2024,6,Mikrotrans,JAK.17,Senen - Pulo Gadung,160818
+2024,6,Mikrotrans,JAK.18,Kalibata - Kuningan,71306
+2024,6,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,150394
+2024,6,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,171367
+2024,6,Mikrotrans,JAK.21,Cililitan - Dwikora,221144
+2024,6,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,41671
+2024,6,Mikrotrans,JAK.23,Senen - Pisangan Baru,93404
+2024,6,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,205525
+2024,6,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,89891
+2024,6,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,106418
+2024,6,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,94671
+2024,6,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,141401
+2024,6,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,296042
+2024,6,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,264314
+2024,6,Mikrotrans,JAK.31,Blok M - Andara,128681
+2024,6,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,173638
+2024,6,Mikrotrans,JAK.33,Pulo Gadung - Kota,151799
+2024,6,Mikrotrans,JAK.34,Rawamangun - Klender,130657
+2024,6,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,56305
+2024,6,Mikrotrans,JAK.36,Cilangkap - Cililitan,186563
+2024,6,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,156762
+2024,6,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,90544
+2024,6,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,168258
+2024,6,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,91518
+2024,6,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,237514
+2024,6,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,219552
+2024,6,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,249589
+2024,6,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,10847
+2024,6,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,153449
+2024,6,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,106281
+2024,6,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,222635
+2024,6,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,193866
+2024,6,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,231186
+2024,6,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,68638
+2024,6,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,148535
+2024,6,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,180347
+2024,6,Mikrotrans,JAK.52,Kalideres - Muara Angke,120552
+2024,6,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,128710
+2024,6,Mikrotrans,JAK.54,Grogol - Benhil,112454
+2024,6,Mikrotrans,JAK.56,Grogol - Srengseng,94188
+2024,6,Mikrotrans,JAK.58,Cilincing - Rorotan,211046
+2024,6,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,113765
+2024,6,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,122800
+2024,6,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,78418
+2024,6,Mikrotrans,JAK.64,Lenteng Agung - Aseli,141952
+2024,6,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,115884
+2024,6,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,223464
+2024,6,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,148659
+2024,6,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,95825
+2024,6,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,128402
+2024,6,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,101000
+2024,6,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,169939
+2024,6,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,113506
+2024,6,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,138898
+2024,6,Mikrotrans,JAK.85,Bintara - Cipinang Indah,107700
+2024,6,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,57835
+2024,6,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,87331
+2024,6,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,136155
+2024,6,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,81508
+2024,6,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,80985
+2024,6,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,51603
+2024,6,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,97866
+2024,6,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,198600
+2024,6,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,109711
+2024,7,BRT,1,Blok M - Kota,1880390
+2024,7,BRT,10,Cawang Sutoyo - Tanjung Priok,724195
+2024,7,BRT,11,Pulo Gebang - Kampung Melayu,273625
+2024,7,BRT,12,Tanjung Priok - Pluit,330377
+2024,7,BRT,13,CBD Ciledug - Tendean,1204702
+2024,7,BRT,14,Senen - JIS (Jakarta International Stadium),45900
+2024,7,BRT,2,Pulogadung 1 - Harmoni,1035629
+2024,7,BRT,3,Kalideres - Pasar Baru,912263
+2024,7,BRT,4,Pulogadung 2 - Dukuh Atas 2,507653
+2024,7,BRT,5,Kampung Melayu - Ancol,937989
+2024,7,BRT,6,Ragunan - Dukuh Atas 2,967088
+2024,7,BRT,7,Kampung Rambutan - Kampung Melayu,837058
+2024,7,BRT,8,Lebak Bulus - Harmoni,1082416
+2024,7,BRT,9,Pinang Ranti - Pluit,1758764
+2024,7,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,111891
+2024,7,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,137210
+2024,7,Mikrotrans,JAK.03,Lebak Bulus - Andara,90327
+2024,7,Mikrotrans,JAK.04,Grogol - Tubagus Angke,74018
+2024,7,Mikrotrans,JAK.05,Semper - Rorotan,177255
+2024,7,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,204760
+2024,7,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,137027
+2024,7,Mikrotrans,JAK.08,Roxy - Benhil,87190
+2024,7,Mikrotrans,JAK.09,Roxy Mas - Karet,34082
+2024,7,Mikrotrans,JAK.10,Tanah Abang - Kota,146219
+2024,7,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,252536
+2024,7,Mikrotrans,JAK.102,Blok M - Lebak Bulus,98526
+2024,7,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,160504
+2024,7,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,170872
+2024,7,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,180877
+2024,7,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,115437
+2024,7,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,10405
+2024,7,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,211098
+2024,7,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,142623
+2024,7,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,172598
+2024,7,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,198746
+2024,7,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,200587
+2024,7,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,212996
+2024,7,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,208529
+2024,7,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,222702
+2024,7,Mikrotrans,JAK.120,JIS - Term. Muara Angke,58134
+2024,7,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,85604
+2024,7,Mikrotrans,JAK.14,Tanah Abang - Meruya,206082
+2024,7,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,293393
+2024,7,Mikrotrans,JAK.16,Cililitan - Condet,301431
+2024,7,Mikrotrans,JAK.17,Senen - Pulo Gadung,191059
+2024,7,Mikrotrans,JAK.18,Kalibata - Kuningan,79577
+2024,7,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,170224
+2024,7,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,206124
+2024,7,Mikrotrans,JAK.21,Cililitan - Dwikora,254517
+2024,7,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,46099
+2024,7,Mikrotrans,JAK.23,Senen - Pisangan Baru,107438
+2024,7,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,223522
+2024,7,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,106046
+2024,7,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,119193
+2024,7,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,113424
+2024,7,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,163820
+2024,7,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,325755
+2024,7,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,298394
+2024,7,Mikrotrans,JAK.31,Blok M - Andara,147551
+2024,7,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,203169
+2024,7,Mikrotrans,JAK.33,Pulo Gadung - Kota,122551
+2024,7,Mikrotrans,JAK.34,Rawamangun - Klender,151388
+2024,7,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,62178
+2024,7,Mikrotrans,JAK.36,Cilangkap - Cililitan,218842
+2024,7,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,196090
+2024,7,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,107604
+2024,7,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,195378
+2024,7,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,105806
+2024,7,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,258260
+2024,7,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,243847
+2024,7,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,279925
+2024,7,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,12028
+2024,7,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,180698
+2024,7,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,121443
+2024,7,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,269235
+2024,7,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,221554
+2024,7,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,265270
+2024,7,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,72570
+2024,7,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,156945
+2024,7,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,213296
+2024,7,Mikrotrans,JAK.52,Kalideres - Muara Angke,143159
+2024,7,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,136586
+2024,7,Mikrotrans,JAK.54,Grogol - Benhil,133567
+2024,7,Mikrotrans,JAK.56,Grogol - Srengseng,108383
+2024,7,Mikrotrans,JAK.58,Cilincing - Rorotan,245584
+2024,7,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,132609
+2024,7,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,147008
+2024,7,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,94047
+2024,7,Mikrotrans,JAK.64,Lenteng Agung - Aseli,169147
+2024,7,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,140625
+2024,7,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,249879
+2024,7,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,171190
+2024,7,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,110091
+2024,7,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,146592
+2024,7,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,79140
+2024,7,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,182341
+2024,7,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,124296
+2024,7,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,154110
+2024,7,Mikrotrans,JAK.85,Bintara - Cipinang Indah,121375
+2024,7,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,66436
+2024,7,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,95273
+2024,7,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,146243
+2024,7,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,86789
+2024,7,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,91923
+2024,7,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,59253
+2024,7,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,113141
+2024,7,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,233207
+2024,7,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,125550
+2024,8,BRT,1,Blok M - Kota,1841833
+2024,8,BRT,10,Cawang Sutoyo - Tanjung Priok,718598
+2024,8,BRT,11,Pulo Gebang - Kampung Melayu,263920
+2024,8,BRT,12,Tanjung Priok - Pluit,279962
+2024,8,BRT,13,CBD Ciledug - Tendean,1180534
+2024,8,BRT,14,Senen - JIS (Jakarta International Stadium),49017
+2024,8,BRT,2,Pulogadung 1 - Harmoni,983688
+2024,8,BRT,3,Kalideres - Pasar Baru,923913
+2024,8,BRT,4,Pulogadung 2 - Dukuh Atas 2,504214
+2024,8,BRT,5,Kampung Melayu - Ancol,914289
+2024,8,BRT,6,Ragunan - Dukuh Atas 2,939274
+2024,8,BRT,7,Kampung Rambutan - Kampung Melayu,809734
+2024,8,BRT,8,Lebak Bulus - Harmoni,1099119
+2024,8,BRT,9,Pinang Ranti - Pluit,1781016
+2024,9,BRT,1,Blok M - Kota,1811551
+2024,9,BRT,10,Cawang Sutoyo - Tanjung Priok,714134
+2024,9,BRT,11,Pulo Gebang - Kampung Melayu,261636
+2024,9,BRT,12,Tanjung Priok - Pluit,269482
+2024,9,BRT,13,CBD Ciledug - Tendean,1135367
+2024,9,BRT,14,Senen - JIS (Jakarta International Stadium),50512
+2024,9,BRT,2,Pulogadung 1 - Harmoni,985703
+2024,9,BRT,3,Kalideres - Pasar Baru,920879
+2024,9,BRT,4,Pulogadung 2 - Dukuh Atas 2,535688
+2024,9,BRT,5,Kampung Melayu - Ancol,894878
+2024,9,BRT,6,Ragunan - Dukuh Atas 2,916321
+2024,9,BRT,7,Kampung Rambutan - Kampung Melayu,819922
+2024,9,BRT,8,Lebak Bulus - Harmoni,1087863
+2024,9,BRT,9,Pinang Ranti - Pluit,1737732
+2024,10,BRT,1,Blok M - Kota,1930318
+2024,10,BRT,10,Cawang Sutoyo - Tanjung Priok,788649
+2024,10,BRT,11,Pulo Gebang - Kampung Melayu,292272
+2024,10,BRT,12,Tanjung Priok - Pluit,288362
+2024,10,BRT,13,CBD Ciledug - Tendean,1255805
+2024,10,BRT,14,Senen - JIS (Jakarta International Stadium),57202
+2024,10,BRT,2,Pulogadung 1 - Harmoni,1093276
+2024,10,BRT,3,Kalideres - Pasar Baru,1030548
+2024,10,BRT,4,Pulogadung 2 - Dukuh Atas 2,596295
+2024,10,BRT,5,Kampung Melayu - Ancol,983530
+2024,10,BRT,6,Ragunan - Dukuh Atas 2,1016585
+2024,10,BRT,7,Kampung Rambutan - Kampung Melayu,912301
+2024,10,BRT,8,Lebak Bulus - Harmoni,1186456
+2024,10,BRT,9,Pinang Ranti - Pluit,1946463
+2024,11,BRT,1,Blok M - Kota,1819079
+2024,11,BRT,10,Cawang Sutoyo - Tanjung Priok,723949
+2024,11,BRT,11,Pulo Gebang - Kampung Melayu,269244
+2024,11,BRT,12,Tanjung Priok - Pluit,269070
+2024,11,BRT,13,CBD Ciledug - Tendean,1134108
+2024,11,BRT,14,Senen - JIS (Jakarta International Stadium),57217
+2024,11,BRT,2,Pulogadung 1 - Harmoni,970394
+2024,11,BRT,3,Kalideres - Pasar Baru,970999
+2024,11,BRT,4,Pulogadung 2 - Dukuh Atas 2,511070
+2024,11,BRT,5,Kampung Melayu - Ancol,904036
+2024,11,BRT,6,Ragunan - Dukuh Atas 2,929061
+2024,11,BRT,7,Kampung Rambutan - Kampung Melayu,833175
+2024,11,BRT,8,Lebak Bulus - Harmoni,1114729
+2024,11,BRT,9,Pinang Ranti - Pluit,1797167
+2024,12,BRT,1,Blok M - Kota,1955703
+2024,12,BRT,10,Cawang Sutoyo - Tanjung Priok,721045
+2024,12,BRT,11,Pulo Gebang - Kampung Melayu,275736
+2024,12,BRT,12,Tanjung Priok - Pluit,286528
+2024,12,BRT,13,CBD Ciledug - Tendean,1117787
+2024,12,BRT,14,Senen - JIS (Jakarta International Stadium),65373
+2024,12,BRT,2,Pulogadung 1 - Harmoni,1031340
+2024,12,BRT,3,Kalideres - Pasar Baru,971521
+2024,12,BRT,4,Pulogadung 2 - Dukuh Atas 2,502153
+2024,12,BRT,5,Kampung Melayu - Ancol,923247
+2024,12,BRT,6,Ragunan - Dukuh Atas 2,933400
+2024,12,BRT,7,Kampung Rambutan - Kampung Melayu,843894
+2024,12,BRT,8,Lebak Bulus - Harmoni,1123269
+2024,12,BRT,9,Pinang Ranti - Pluit,1785888
+2025,2,BRT,1,Blok M - Kota,1821350
+2025,2,BRT,10,Cawang Sutoyo - Tanjung Priok,676048
+2025,2,BRT,11,Pulo Gebang - Kampung Melayu,259098
+2025,2,BRT,12,Tanjung Priok - Pluit,259893
+2025,2,BRT,13,CBD Ciledug - Tendean,1111419
+2025,2,BRT,14,Senen - JIS (Jakarta International Stadium),54280
+2025,2,BRT,2,Pulogadung 1 - Harmoni,937523
+2025,2,BRT,3,Kalideres - Pasar Baru,915703
+2025,2,BRT,4,Pulogadung 2 - Dukuh Atas 2,411826
+2025,2,BRT,5,Kampung Melayu - Ancol,873234
+2025,2,BRT,6,Ragunan - Dukuh Atas 2,916103
+2025,2,BRT,7,Kampung Rambutan - Kampung Melayu,751223
+2025,2,BRT,8,Lebak Bulus - Harmoni,1033195
+2025,2,BRT,9,Pinang Ranti - Pluit,1747727
+2025,3,BRT,1,Blok M - Kota,1649050
+2025,3,BRT,10,Cawang Sutoyo - Tanjung Priok,669729
+2025,3,BRT,11,Pulo Gebang - Kampung Melayu,243356
+2025,3,BRT,12,Tanjung Priok - Pluit,245582
+2025,3,BRT,13,CBD Ciledug - Tendean,1051981
+2025,3,BRT,14,Senen - JIS (Jakarta International Stadium),55848
+2025,3,BRT,2,Pulogadung 1 - Harmoni,899061
+2025,3,BRT,3,Kalideres - Pasar Baru,909583
+2025,3,BRT,4,Pulogadung 2 - Dukuh Atas 2,436605
+2025,3,BRT,5,Kampung Melayu - Ancol,847051
+2025,3,BRT,6,Ragunan - Dukuh Atas 2,804998
+2025,3,BRT,7,Kampung Rambutan - Kampung Melayu,739843
+2025,3,BRT,8,Lebak Bulus - Harmoni,1025606
+2025,3,BRT,9,Pinang Ranti - Pluit,1662085
+2025,4,BRT,1,Blok M - Kota,1805010
+2025,4,BRT,10,Cawang Sutoyo - Tanjung Priok,654768
+2025,4,BRT,11,Pulo Gebang - Kampung Melayu,255762
+2025,4,BRT,12,Tanjung Priok - Pluit,261674
+2025,4,BRT,13,CBD Ciledug - Tendean,1044906
+2025,4,BRT,14,Senen - JIS (Jakarta International Stadium),57480
+2025,4,BRT,2,Pulogadung 1 - Harmoni,951740
+2025,4,BRT,3,Kalideres - Pasar Baru,906681
+2025,4,BRT,4,Pulogadung 2 - Dukuh Atas 2,459667
+2025,4,BRT,5,Kampung Melayu - Ancol,875994
+2025,4,BRT,6,Ragunan - Dukuh Atas 2,862285
+2025,4,BRT,7,Kampung Rambutan - Kampung Melayu,768512
+2025,4,BRT,8,Lebak Bulus - Harmoni,476160
+2025,4,BRT,9,Pinang Ranti - Pluit,1626534
+2026,1,BRT,1,Blok M - Kota,2070542
+2026,1,BRT,10,Cawang Sutoyo - Tanjung Priok,724923
+2026,1,BRT,11,Pulo Gebang - Kampung Melayu,275672
+2026,1,BRT,12,Tanjung Priok - Pluit,297875
+2026,1,BRT,13,CBD Ciledug - Tendean,1349899
+2026,1,BRT,14,Senen - JIS (Jakarta International Stadium),76971
+2026,1,BRT,2,Pulogadung 1 - Harmoni,1074696
+2026,1,BRT,3,Kalideres - Pasar Baru,891205
+2026,1,BRT,4,Pulogadung 2 - Dukuh Atas 2,463184
+2026,1,BRT,5,Kampung Melayu - Ancol,959069
+2026,1,BRT,6,Ragunan - Dukuh Atas 2,1021428
+2026,1,BRT,7,Kampung Rambutan - Kampung Melayu,805686
+2026,1,BRT,8,Lebak Bulus - Harmoni,1211817
+2026,1,BRT,9,Pinang Ranti - Pluit,1987935
+2026,2,Angkutan Umum Integrasi,11D,,73005
+2026,2,Angkutan Umum Integrasi,11Q,,42151
+2026,2,Angkutan Umum Integrasi,11W,,12234
+2026,2,Angkutan Umum Integrasi,12A,,1332
+2026,2,Angkutan Umum Integrasi,12B,,55559
+2026,2,Angkutan Umum Integrasi,12P,,15789
+2026,2,Angkutan Umum Integrasi,14A,,21052
+2026,2,Angkutan Umum Integrasi,14B,,29107
+2026,2,Angkutan Umum Integrasi,1A,,207614
+2026,2,Angkutan Umum Integrasi,1B,,17437
+2026,2,Angkutan Umum Integrasi,1C,,45712
+2026,2,Angkutan Umum Integrasi,1E,,127411
+2026,2,Angkutan Umum Integrasi,1F,,107060
+2026,2,Angkutan Umum Integrasi,1H,,189349
+2026,2,Angkutan Umum Integrasi,1M,,54622
+2026,2,Angkutan Umum Integrasi,1N,,55127
+2026,2,Angkutan Umum Integrasi,1P,,83325
+2026,2,Angkutan Umum Integrasi,1Q,,61154
+2026,2,Angkutan Umum Integrasi,1R,,53106
+2026,2,Angkutan Umum Integrasi,1W,,12543
+2026,2,Angkutan Umum Integrasi,21ST,,587
+2026,2,Angkutan Umum Integrasi,2B,,91088
+2026,2,Angkutan Umum Integrasi,2P,,4921
+2026,2,Angkutan Umum Integrasi,2Q,,53216
+2026,2,Angkutan Umum Integrasi,3D,,18820
+2026,2,Angkutan Umum Integrasi,3E,,72391
+2026,2,Angkutan Umum Integrasi,4B,,136087
+2026,2,Angkutan Umum Integrasi,4C,,141415
+2026,2,Angkutan Umum Integrasi,4F,,163137
+2026,2,Angkutan Umum Integrasi,4K,,110753
+2026,2,Angkutan Umum Integrasi,5B,,22417
+2026,2,Angkutan Umum Integrasi,5F,,82710
+2026,2,Angkutan Umum Integrasi,5M,,123281
+2026,2,Angkutan Umum Integrasi,5N,,80082
+2026,2,Angkutan Umum Integrasi,6C,,49178
+2026,2,Angkutan Umum Integrasi,6D,,179592
+2026,2,Angkutan Umum Integrasi,6H,,135567
+2026,2,Angkutan Umum Integrasi,6K,,52205
+2026,2,Angkutan Umum Integrasi,6M,,5440
+2026,2,Angkutan Umum Integrasi,6N,,71345
+2026,2,Angkutan Umum Integrasi,6Q,,27899
+2026,2,Angkutan Umum Integrasi,6T,,61985
+2026,2,Angkutan Umum Integrasi,6U,,77911
+2026,2,Angkutan Umum Integrasi,6W,,11604
+2026,2,Angkutan Umum Integrasi,7A,,189050
+2026,2,Angkutan Umum Integrasi,7B,,145815
+2026,2,Angkutan Umum Integrasi,7C,,170730
+2026,2,Angkutan Umum Integrasi,7D,,60650
+2026,2,Angkutan Umum Integrasi,7E,,31461
+2026,2,Angkutan Umum Integrasi,7P,,60396
+2026,2,Angkutan Umum Integrasi,7Q,,37863
+2026,2,Angkutan Umum Integrasi,7V,,31342
+2026,2,Angkutan Umum Integrasi,7W,,2318
+2026,2,Angkutan Umum Integrasi,8C,,37151
+2026,2,Angkutan Umum Integrasi,8D,,60412
+2026,2,Angkutan Umum Integrasi,8E,,48383
+2026,2,Angkutan Umum Integrasi,8K,,37912
+2026,2,Angkutan Umum Integrasi,8M,,11776
+2026,2,Angkutan Umum Integrasi,8N,,25996
+2026,2,Angkutan Umum Integrasi,9D,,145950
+2026,2,Angkutan Umum Integrasi,9E,,54361
+2026,2,Angkutan Umum Integrasi,9H,,30969
+2026,2,BRT,1,,1892760
+2026,2,BRT,10,,664997
+2026,2,BRT,11,,245129
+2026,2,BRT,12,,259860
+2026,2,BRT,13,,1268695
+2026,2,BRT,14,,70546
+2026,2,BRT,2,,982828
+2026,2,BRT,3,,846884
+2026,2,BRT,4,,422942
+2026,2,BRT,5,,860669
+2026,2,BRT,6,,917180
+2026,2,BRT,7,,731983
+2026,2,BRT,8,,1178802
+2026,2,BRT,9,,1841766
+2026,2,Bus Wisata,BW1,,5621
+2026,2,Bus Wisata,BW2,,4999
+2026,2,Bus Wisata,BW4,,7029
+2026,2,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,119731
+2026,2,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,159678
+2026,2,Mikrotrans,JAK.03,Lebak Bulus - Andara,89398
+2026,2,Mikrotrans,JAK.04,Grogol - Tubagus Angke,76355
+2026,2,Mikrotrans,JAK.05,Semper - Rorotan,131939
+2026,2,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,211770
+2026,2,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,126058
+2026,2,Mikrotrans,JAK.08,Roxy - Benhil,85329
+2026,2,Mikrotrans,JAK.09,Roxy Mas - Karet,54393
+2026,2,Mikrotrans,JAK.10,Tanah Abang - Kota,110711
+2026,2,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,255405
+2026,2,Mikrotrans,JAK.102,Blok M - Lebak Bulus,94257
+2026,2,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,188001
+2026,2,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,311662
+2026,2,Mikrotrans,JAK.107,,111629
+2026,2,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,161181
+2026,2,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,130760
+2026,2,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,10757
+2026,2,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,222281
+2026,2,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,119672
+2026,2,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,111473
+2026,2,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,130103
+2026,2,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,177312
+2026,2,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,181967
+2026,2,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,159849
+2026,2,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,233850
+2026,2,Mikrotrans,JAK.120,JIS - Term. Muara Angke,46389
+2026,2,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,94021
+2026,2,Mikrotrans,JAK.14,Tanah Abang - Meruya,255987
+2026,2,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,213934
+2026,2,Mikrotrans,JAK.16,Cililitan - Condet,203592
+2026,2,Mikrotrans,JAK.17,Senen - Pulo Gadung,189226
+2026,2,Mikrotrans,JAK.18,Kalibata - Kuningan,159135
+2026,2,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,210752
+2026,2,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,150390
+2026,2,Mikrotrans,JAK.21,Cililitan - Dwikora,189385
+2026,2,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,28914
+2026,2,Mikrotrans,JAK.23,Senen - Pisangan Baru,110522
+2026,2,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,237089
+2026,2,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,141568
+2026,2,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,140385
+2026,2,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,109657
+2026,2,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,153350
+2026,2,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,246695
+2026,2,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,321106
+2026,2,Mikrotrans,JAK.31,Blok M - Andara,131974
+2026,2,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,184827
+2026,2,Mikrotrans,JAK.33,Pulo Gadung - Kota,53156
+2026,2,Mikrotrans,JAK.34,Rawamangun - Klender,162147
+2026,2,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,62894
+2026,2,Mikrotrans,JAK.36,Cilangkap - Cililitan,186736
+2026,2,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,143350
+2026,2,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,95360
+2026,2,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,195548
+2026,2,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,83555
+2026,2,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,187925
+2026,2,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,230851
+2026,2,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,283674
+2026,2,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,14146
+2026,2,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,181939
+2026,2,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,121948
+2026,2,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,283665
+2026,2,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,316882
+2026,2,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,299344
+2026,2,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,91178
+2026,2,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,169779
+2026,2,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,210280
+2026,2,Mikrotrans,JAK.52,Kalideres - Muara Angke,166195
+2026,2,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,130410
+2026,2,Mikrotrans,JAK.54,Grogol - Benhil,154825
+2026,2,Mikrotrans,JAK.56,Grogol - Srengseng,120951
+2026,2,Mikrotrans,JAK.58,Cilincing - Rorotan,143754
+2026,2,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,122912
+2026,2,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,114263
+2026,2,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,67532
+2026,2,Mikrotrans,JAK.64,Lenteng Agung - Aseli,177353
+2026,2,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,139255
+2026,2,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,242058
+2026,2,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,183556
+2026,2,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,121549
+2026,2,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,134219
+2026,2,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,21259
+2026,2,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,159590
+2026,2,Mikrotrans,JAK.78A,,53827
+2026,2,Mikrotrans,JAK.78B,,25866
+2026,2,Mikrotrans,JAK.79,,84592
+2026,2,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,120721
+2026,2,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,133913
+2026,2,Mikrotrans,JAK.85,Bintara - Cipinang Indah,124233
+2026,2,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,30061
+2026,2,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,87270
+2026,2,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,112429
+2026,2,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,77457
+2026,2,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,81272
+2026,2,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,62074
+2026,2,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,126919
+2026,2,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,239277
+2026,2,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,114758
+2026,2,Penugasan,TGS,,6537
+2026,2,Rusun,10A,,1830
+2026,2,Rusun,10B,,2692
+2026,2,Rusun,11B,,24935
+2026,2,Rusun,11C,,6171
+2026,2,Rusun,11M,,5451
+2026,2,Rusun,11P,,2212
+2026,2,Rusun,11R,,5283
+2026,2,Rusun,12C,,2319
+2026,2,Rusun,12F,,1911
+2026,2,Rusun,12H,,2866
+2026,2,Rusun,2F,,17870
+2026,2,Rusun,2H,,8666
+2026,2,Rusun,3A,,15971
+2026,2,Rusun,3B,,10410
+2026,2,Rusun,3C,,2254
+2026,2,Rusun,4E,,7222
+2026,2,Rusun,9F,,767
+2026,2,Transjabodetabek,B11,,99353
+2026,2,Transjabodetabek,B21,,71843
+2026,2,Transjabodetabek,B25,,27429
+2026,2,Transjabodetabek,B41,,88207
+2026,2,Transjabodetabek,B51,,28549
+2026,2,Transjabodetabek,D11,,108650
+2026,2,Transjabodetabek,D21,,257425
+2026,2,Transjabodetabek,D41,,87555
+2026,2,Transjabodetabek,P11,,197881
+2026,2,Transjabodetabek,S11,,117295
+2026,2,Transjabodetabek,S21,,177765
+2026,2,Transjabodetabek,S22,,127952
+2026,2,Transjabodetabek,S61,,115420
+2026,2,Transjabodetabek,SH1,,63979
+2026,2,Transjabodetabek,T11,,218476
+2026,2,Transjabodetabek,T12,,66826
+2026,2,Transjabodetabek,T31,,107586
+2026,2,Transjakarta Cares,TJC,,4040
+2026,2,Unidentified Angkutan Umum Integrasi,[14230],,28230
+2026,3,Angkutan Umum Integrasi,10C,,399
+2026,3,Angkutan Umum Integrasi,11D,,74385
+2026,3,Angkutan Umum Integrasi,11Q,,41583
+2026,3,Angkutan Umum Integrasi,11W,,9892
+2026,3,Angkutan Umum Integrasi,12A,,1247
+2026,3,Angkutan Umum Integrasi,12B,,60843
+2026,3,Angkutan Umum Integrasi,12P,,15150
+2026,3,Angkutan Umum Integrasi,14A,,19740
+2026,3,Angkutan Umum Integrasi,14B,,32196
+2026,3,Angkutan Umum Integrasi,1A,,207401
+2026,3,Angkutan Umum Integrasi,1B,,22815
+2026,3,Angkutan Umum Integrasi,1C,,44008
+2026,3,Angkutan Umum Integrasi,1E,,124968
+2026,3,Angkutan Umum Integrasi,1F,,95059
+2026,3,Angkutan Umum Integrasi,1H,,177823
+2026,3,Angkutan Umum Integrasi,1M,,60400
+2026,3,Angkutan Umum Integrasi,1N,,52427
+2026,3,Angkutan Umum Integrasi,1P,,78284
+2026,3,Angkutan Umum Integrasi,1Q,,60368
+2026,3,Angkutan Umum Integrasi,1R,,49023
+2026,3,Angkutan Umum Integrasi,1W,,15717
+2026,3,Angkutan Umum Integrasi,21ST,,161
+2026,3,Angkutan Umum Integrasi,2B,,94048
+2026,3,Angkutan Umum Integrasi,2P,,4928
+2026,3,Angkutan Umum Integrasi,2Q,,46741
+2026,3,Angkutan Umum Integrasi,3D,,18807
+2026,3,Angkutan Umum Integrasi,3E,,71177
+2026,3,Angkutan Umum Integrasi,4B,,128006
+2026,3,Angkutan Umum Integrasi,4C,,144575
+2026,3,Angkutan Umum Integrasi,4F,,160395
+2026,3,Angkutan Umum Integrasi,4K,,109163
+2026,3,Angkutan Umum Integrasi,5B,,24740
+2026,3,Angkutan Umum Integrasi,5F,,83260
+2026,3,Angkutan Umum Integrasi,5M,,118513
+2026,3,Angkutan Umum Integrasi,5N,,77170
+2026,3,Angkutan Umum Integrasi,6C,,48025
+2026,3,Angkutan Umum Integrasi,6D,,172706
+2026,3,Angkutan Umum Integrasi,6H,,128389
+2026,3,Angkutan Umum Integrasi,6K,,46614
+2026,3,Angkutan Umum Integrasi,6M,,31489
+2026,3,Angkutan Umum Integrasi,6N,,67536
+2026,3,Angkutan Umum Integrasi,6Q,,28016
+2026,3,Angkutan Umum Integrasi,6T,,55631
+2026,3,Angkutan Umum Integrasi,6U,,75280
+2026,3,Angkutan Umum Integrasi,6W,,12954
+2026,3,Angkutan Umum Integrasi,7A,,183001
+2026,3,Angkutan Umum Integrasi,7B,,153111
+2026,3,Angkutan Umum Integrasi,7C,,171294
+2026,3,Angkutan Umum Integrasi,7D,,58722
+2026,3,Angkutan Umum Integrasi,7E,,29436
+2026,3,Angkutan Umum Integrasi,7P,,60996
+2026,3,Angkutan Umum Integrasi,7Q,,43582
+2026,3,Angkutan Umum Integrasi,7V,,28952
+2026,3,Angkutan Umum Integrasi,7W,,1440
+2026,3,Angkutan Umum Integrasi,8C,,36335
+2026,3,Angkutan Umum Integrasi,8D,,62294
+2026,3,Angkutan Umum Integrasi,8E,,54284
+2026,3,Angkutan Umum Integrasi,8K,,41459
+2026,3,Angkutan Umum Integrasi,8M,,13417
+2026,3,Angkutan Umum Integrasi,8N,,27258
+2026,3,Angkutan Umum Integrasi,9D,,141790
+2026,3,Angkutan Umum Integrasi,9E,,52547
+2026,3,Angkutan Umum Integrasi,9H,,27778
+2026,3,BRT,1,,1871559
+2026,3,BRT,10,,685259
+2026,3,BRT,11,,261638
+2026,3,BRT,12,,259643
+2026,3,BRT,13,,1227999
+2026,3,BRT,14,,65103
+2026,3,BRT,2,,995997
+2026,3,BRT,3,,843264
+2026,3,BRT,4,,443508
+2026,3,BRT,5,,897429
+2026,3,BRT,6,,863318
+2026,3,BRT,7,,778874
+2026,3,BRT,8,,1179219
+2026,3,BRT,9,,1767392
+2026,3,Bus Wisata,BW1,,9127
+2026,3,Bus Wisata,BW2,,8178
+2026,3,Bus Wisata,BW4,,9665
+2026,3,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,113486
+2026,3,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,153908
+2026,3,Mikrotrans,JAK.03,Lebak Bulus - Andara,82863
+2026,3,Mikrotrans,JAK.04,Grogol - Tubagus Angke,65504
+2026,3,Mikrotrans,JAK.05,Semper - Rorotan,128335
+2026,3,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,206015
+2026,3,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,120991
+2026,3,Mikrotrans,JAK.08,Roxy - Benhil,75005
+2026,3,Mikrotrans,JAK.09,Roxy Mas - Karet,45849
+2026,3,Mikrotrans,JAK.10,Tanah Abang - Kota,112514
+2026,3,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,246863
+2026,3,Mikrotrans,JAK.102,Blok M - Lebak Bulus,86715
+2026,3,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,181586
+2026,3,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,309115
+2026,3,Mikrotrans,JAK.107,,96159
+2026,3,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,149489
+2026,3,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,108728
+2026,3,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,12033
+2026,3,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,211333
+2026,3,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,123237
+2026,3,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,103664
+2026,3,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,125016
+2026,3,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,174138
+2026,3,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,171978
+2026,3,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,145306
+2026,3,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,219026
+2026,3,Mikrotrans,JAK.120,JIS - Term. Muara Angke,43881
+2026,3,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,88095
+2026,3,Mikrotrans,JAK.14,Tanah Abang - Meruya,233065
+2026,3,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,214998
+2026,3,Mikrotrans,JAK.16,Cililitan - Condet,203497
+2026,3,Mikrotrans,JAK.17,Senen - Pulo Gadung,179105
+2026,3,Mikrotrans,JAK.18,Kalibata - Kuningan,153844
+2026,3,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,202658
+2026,3,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,144016
+2026,3,Mikrotrans,JAK.21,Cililitan - Dwikora,182490
+2026,3,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,25447
+2026,3,Mikrotrans,JAK.23,Senen - Pisangan Baru,99278
+2026,3,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,225289
+2026,3,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,135538
+2026,3,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,134790
+2026,3,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,103172
+2026,3,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,150287
+2026,3,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,248377
+2026,3,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,281397
+2026,3,Mikrotrans,JAK.31,Blok M - Andara,121847
+2026,3,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,174415
+2026,3,Mikrotrans,JAK.33,Pulo Gadung - Kota,51921
+2026,3,Mikrotrans,JAK.34,Rawamangun - Klender,165280
+2026,3,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,62786
+2026,3,Mikrotrans,JAK.36,Cilangkap - Cililitan,184443
+2026,3,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,135647
+2026,3,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,92782
+2026,3,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,191522
+2026,3,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,82589
+2026,3,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,179270
+2026,3,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,222044
+2026,3,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,276814
+2026,3,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,12934
+2026,3,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,173168
+2026,3,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,111152
+2026,3,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,251071
+2026,3,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,292514
+2026,3,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,285866
+2026,3,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,84272
+2026,3,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,155130
+2026,3,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,191879
+2026,3,Mikrotrans,JAK.52,Kalideres - Muara Angke,155521
+2026,3,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,115865
+2026,3,Mikrotrans,JAK.54,Grogol - Benhil,140805
+2026,3,Mikrotrans,JAK.56,Grogol - Srengseng,115282
+2026,3,Mikrotrans,JAK.58,Cilincing - Rorotan,144526
+2026,3,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,114830
+2026,3,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,109942
+2026,3,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,61091
+2026,3,Mikrotrans,JAK.64,Lenteng Agung - Aseli,152778
+2026,3,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,135128
+2026,3,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,226130
+2026,3,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,174834
+2026,3,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,120382
+2026,3,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,134952
+2026,3,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,19205
+2026,3,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,153178
+2026,3,Mikrotrans,JAK.78A,,57894
+2026,3,Mikrotrans,JAK.78B,,24681
+2026,3,Mikrotrans,JAK.79,,72553
+2026,3,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,124891
+2026,3,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,130560
+2026,3,Mikrotrans,JAK.85,Bintara - Cipinang Indah,114520
+2026,3,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,27531
+2026,3,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,79523
+2026,3,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,110375
+2026,3,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,82050
+2026,3,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,73209
+2026,3,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,59323
+2026,3,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,113722
+2026,3,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,221711
+2026,3,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,107194
+2026,3,Penugasan,TGS,,15208
+2026,3,Rusun,10A,,1644
+2026,3,Rusun,10B,,2831
+2026,3,Rusun,11B,,26160
+2026,3,Rusun,11C,,6323
+2026,3,Rusun,11M,,6051
+2026,3,Rusun,11P,,2667
+2026,3,Rusun,11R,,3230
+2026,3,Rusun,12C,,1978
+2026,3,Rusun,12F,,2314
+2026,3,Rusun,12H,,3219
+2026,3,Rusun,2F,,19494
+2026,3,Rusun,2H,,9275
+2026,3,Rusun,3A,,16405
+2026,3,Rusun,3B,,9429
+2026,3,Rusun,3C,,2500
+2026,3,Rusun,4E,,8327
+2026,3,Rusun,9F,,1029
+2026,3,Transjabodetabek,B11,,58176
+2026,3,Transjabodetabek,B21,,96977
+2026,3,Transjabodetabek,B25,,33217
+2026,3,Transjabodetabek,B41,,84870
+2026,3,Transjabodetabek,B51,,54734
+2026,3,Transjabodetabek,D11,,109953
+2026,3,Transjabodetabek,D21,,245867
+2026,3,Transjabodetabek,D41,,81103
+2026,3,Transjabodetabek,P11,,211634
+2026,3,Transjabodetabek,S11,,114458
+2026,3,Transjabodetabek,S21,,183494
+2026,3,Transjabodetabek,S22,,122596
+2026,3,Transjabodetabek,S61,,123947
+2026,3,Transjabodetabek,SH1,,61701
+2026,3,Transjabodetabek,SH2,,32278
+2026,3,Transjabodetabek,T11,,223740
+2026,3,Transjabodetabek,T12,,62395
+2026,3,Transjabodetabek,T31,,120407
+2026,3,Transjakarta Cares,TJC,,3737
+2026,3,Unidentified Angkutan Umum Integrasi,[14230],,28910
+2026,4,Angkutan Umum Integrasi,11D,,88225
+2026,4,Angkutan Umum Integrasi,11Q,,50980
+2026,4,Angkutan Umum Integrasi,11W,,14659
+2026,4,Angkutan Umum Integrasi,12A,,458
+2026,4,Angkutan Umum Integrasi,12B,,69989
+2026,4,Angkutan Umum Integrasi,12P,,19266
+2026,4,Angkutan Umum Integrasi,14A,,23476
+2026,4,Angkutan Umum Integrasi,14B,,36932
+2026,4,Angkutan Umum Integrasi,1A,,229925
+2026,4,Angkutan Umum Integrasi,1B,,19432
+2026,4,Angkutan Umum Integrasi,1C,,51655
+2026,4,Angkutan Umum Integrasi,1E,,149933
+2026,4,Angkutan Umum Integrasi,1F,,136297
+2026,4,Angkutan Umum Integrasi,1H,,206482
+2026,4,Angkutan Umum Integrasi,1M,,70560
+2026,4,Angkutan Umum Integrasi,1N,,65376
+2026,4,Angkutan Umum Integrasi,1P,,94244
+2026,4,Angkutan Umum Integrasi,1Q,,71200
+2026,4,Angkutan Umum Integrasi,1R,,58339
+2026,4,Angkutan Umum Integrasi,1W,,15458
+2026,4,Angkutan Umum Integrasi,21ST,,93
+2026,4,Angkutan Umum Integrasi,2B,,114295
+2026,4,Angkutan Umum Integrasi,2P,,5477
+2026,4,Angkutan Umum Integrasi,2Q,,58416
+2026,4,Angkutan Umum Integrasi,3D,,25043
+2026,4,Angkutan Umum Integrasi,3E,,80778
+2026,4,Angkutan Umum Integrasi,4B,,159802
+2026,4,Angkutan Umum Integrasi,4C,,190841
+2026,4,Angkutan Umum Integrasi,4F,,193703
+2026,4,Angkutan Umum Integrasi,4K,,139481
+2026,4,Angkutan Umum Integrasi,5B,,27922
+2026,4,Angkutan Umum Integrasi,5F,,92213
+2026,4,Angkutan Umum Integrasi,5M,,145542
+2026,4,Angkutan Umum Integrasi,5N,,98407
+2026,4,Angkutan Umum Integrasi,6C,,57969
+2026,4,Angkutan Umum Integrasi,6D,,201508
+2026,4,Angkutan Umum Integrasi,6H,,168594
+2026,4,Angkutan Umum Integrasi,6K,,57715
+2026,4,Angkutan Umum Integrasi,6M,,50734
+2026,4,Angkutan Umum Integrasi,6N,,83598
+2026,4,Angkutan Umum Integrasi,6Q,,29548
+2026,4,Angkutan Umum Integrasi,6T,,73568
+2026,4,Angkutan Umum Integrasi,6U,,89813
+2026,4,Angkutan Umum Integrasi,6W,,15047
+2026,4,Angkutan Umum Integrasi,7A,,230049
+2026,4,Angkutan Umum Integrasi,7B,,176211
+2026,4,Angkutan Umum Integrasi,7C,,201428
+2026,4,Angkutan Umum Integrasi,7D,,74463
+2026,4,Angkutan Umum Integrasi,7E,,38104
+2026,4,Angkutan Umum Integrasi,7P,,76545
+2026,4,Angkutan Umum Integrasi,7Q,,44929
+2026,4,Angkutan Umum Integrasi,7V,,38887
+2026,4,Angkutan Umum Integrasi,7W,,2484
+2026,4,Angkutan Umum Integrasi,8C,,39762
+2026,4,Angkutan Umum Integrasi,8D,,72175
+2026,4,Angkutan Umum Integrasi,8E,,63593
+2026,4,Angkutan Umum Integrasi,8K,,49367
+2026,4,Angkutan Umum Integrasi,8M,,16140
+2026,4,Angkutan Umum Integrasi,8N,,30771
+2026,4,Angkutan Umum Integrasi,9D,,170783
+2026,4,Angkutan Umum Integrasi,9E,,48423
+2026,4,Angkutan Umum Integrasi,9H,,37653
+2026,4,BRT,1,,2150181
+2026,4,BRT,10,,793777
+2026,4,BRT,11,,288434
+2026,4,BRT,12,,292950
+2026,4,BRT,13,,1467716
+2026,4,BRT,14,,79790
+2026,4,BRT,2,,1122535
+2026,4,BRT,3,,980103
+2026,4,BRT,4,,562712
+2026,4,BRT,5,,1001672
+2026,4,BRT,6,,1068467
+2026,4,BRT,7,,874303
+2026,4,BRT,8,,1343852
+2026,4,BRT,9,,2095242
+2026,4,Bus Wisata,BW1,,7515
+2026,4,Bus Wisata,BW2,,6969
+2026,4,Bus Wisata,BW4,,9602
+2026,4,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,137836
+2026,4,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,182099
+2026,4,Mikrotrans,JAK.03,Lebak Bulus - Andara,101223
+2026,4,Mikrotrans,JAK.04,Grogol - Tubagus Angke,80261
+2026,4,Mikrotrans,JAK.05,Semper - Rorotan,151373
+2026,4,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,231672
+2026,4,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,151371
+2026,4,Mikrotrans,JAK.08,Roxy - Benhil,104526
+2026,4,Mikrotrans,JAK.09,Roxy Mas - Karet,56291
+2026,4,Mikrotrans,JAK.10,Tanah Abang - Kota,122870
+2026,4,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,284745
+2026,4,Mikrotrans,JAK.102,Blok M - Lebak Bulus,102455
+2026,4,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,205343
+2026,4,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,333149
+2026,4,Mikrotrans,JAK.107,,123888
+2026,4,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,183298
+2026,4,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,141999
+2026,4,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,12580
+2026,4,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,241425
+2026,4,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,144722
+2026,4,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,123438
+2026,4,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,148998
+2026,4,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,195206
+2026,4,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,207210
+2026,4,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,176973
+2026,4,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,254886
+2026,4,Mikrotrans,JAK.120,JIS - Term. Muara Angke,51993
+2026,4,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,102586
+2026,4,Mikrotrans,JAK.14,Tanah Abang - Meruya,273707
+2026,4,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,244891
+2026,4,Mikrotrans,JAK.16,Cililitan - Condet,218097
+2026,4,Mikrotrans,JAK.17,Senen - Pulo Gadung,213928
+2026,4,Mikrotrans,JAK.18,Kalibata - Kuningan,182165
+2026,4,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,237253
+2026,4,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,173485
+2026,4,Mikrotrans,JAK.21,Cililitan - Dwikora,206623
+2026,4,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,34144
+2026,4,Mikrotrans,JAK.23,Senen - Pisangan Baru,120746
+2026,4,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,266781
+2026,4,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,157824
+2026,4,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,153469
+2026,4,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,122566
+2026,4,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,169933
+2026,4,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,278097
+2026,4,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,365103
+2026,4,Mikrotrans,JAK.31,Blok M - Andara,148648
+2026,4,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,216209
+2026,4,Mikrotrans,JAK.33,Pulo Gadung - Kota,58012
+2026,4,Mikrotrans,JAK.34,Rawamangun - Klender,181863
+2026,4,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,73819
+2026,4,Mikrotrans,JAK.36,Cilangkap - Cililitan,212306
+2026,4,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,149671
+2026,4,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,111492
+2026,4,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,220097
+2026,4,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,97000
+2026,4,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,209430
+2026,4,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,257595
+2026,4,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,317715
+2026,4,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,17226
+2026,4,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,207935
+2026,4,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,141745
+2026,4,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,324223
+2026,4,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,352783
+2026,4,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,320361
+2026,4,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,100792
+2026,4,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,196127
+2026,4,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,247079
+2026,4,Mikrotrans,JAK.52,Kalideres - Muara Angke,187811
+2026,4,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,150802
+2026,4,Mikrotrans,JAK.54,Grogol - Benhil,169506
+2026,4,Mikrotrans,JAK.56,Grogol - Srengseng,137749
+2026,4,Mikrotrans,JAK.58,Cilincing - Rorotan,160120
+2026,4,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,134285
+2026,4,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,131840
+2026,4,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,72133
+2026,4,Mikrotrans,JAK.64,Lenteng Agung - Aseli,201100
+2026,4,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,159942
+2026,4,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,254119
+2026,4,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,203321
+2026,4,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,131100
+2026,4,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,154344
+2026,4,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,27707
+2026,4,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,178606
+2026,4,Mikrotrans,JAK.78A,,72311
+2026,4,Mikrotrans,JAK.78B,,30692
+2026,4,Mikrotrans,JAK.79,,93559
+2026,4,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,148001
+2026,4,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,148383
+2026,4,Mikrotrans,JAK.85,Bintara - Cipinang Indah,137648
+2026,4,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,33702
+2026,4,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,92703
+2026,4,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,133588
+2026,4,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,98042
+2026,4,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,87103
+2026,4,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,69237
+2026,4,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,147609
+2026,4,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,270505
+2026,4,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,137064
+2026,4,Penugasan,TGS,,7923
+2026,4,Rusun,10A,,1772
+2026,4,Rusun,10B,,3232
+2026,4,Rusun,11B,,27795
+2026,4,Rusun,11C,,7320
+2026,4,Rusun,11M,,6337
+2026,4,Rusun,11P,,2521
+2026,4,Rusun,11R,,4719
+2026,4,Rusun,12C,,2399
+2026,4,Rusun,12F,,2580
+2026,4,Rusun,12H,,2485
+2026,4,Rusun,2F,,20988
+2026,4,Rusun,2H,,7901
+2026,4,Rusun,3A,,16892
+2026,4,Rusun,3B,,8093
+2026,4,Rusun,3C,,2931
+2026,4,Rusun,4E,,8027
+2026,4,Rusun,9F,,959
+2026,4,Transjabodetabek,B11,,82814
+2026,4,Transjabodetabek,B21,,117071
+2026,4,Transjabodetabek,B25,,44511
+2026,4,Transjabodetabek,B41,,109764
+2026,4,Transjabodetabek,B51,,79992
+2026,4,Transjabodetabek,D11,,134672
+2026,4,Transjabodetabek,D21,,315768
+2026,4,Transjabodetabek,D41,,101208
+2026,4,Transjabodetabek,P11,,249580
+2026,4,Transjabodetabek,S11,,134108
+2026,4,Transjabodetabek,S21,,231978
+2026,4,Transjabodetabek,S22,,179894
+2026,4,Transjabodetabek,S61,,134880
+2026,4,Transjabodetabek,SH1,,62941
+2026,4,Transjabodetabek,SH2,,45113
+2026,4,Transjabodetabek,T11,,244143
+2026,4,Transjabodetabek,T12,,72181
+2026,4,Transjabodetabek,T31,,126869
+2026,4,Transjakarta Cares,TJC,,4891
+2026,4,Unidentified Angkutan Umum Integrasi,[14230],,33459
+2026,5,Angkutan Umum Integrasi,11D,,84704
+2026,5,Angkutan Umum Integrasi,11Q,,49010
+2026,5,Angkutan Umum Integrasi,11W,,10778
+2026,5,Angkutan Umum Integrasi,12A,,250
+2026,5,Angkutan Umum Integrasi,12B,,68927
+2026,5,Angkutan Umum Integrasi,12P,,17751
+2026,5,Angkutan Umum Integrasi,14A,,23220
+2026,5,Angkutan Umum Integrasi,14B,,38242
+2026,5,Angkutan Umum Integrasi,1A,,227803
+2026,5,Angkutan Umum Integrasi,1B,,17922
+2026,5,Angkutan Umum Integrasi,1C,,48828
+2026,5,Angkutan Umum Integrasi,1E,,141258
+2026,5,Angkutan Umum Integrasi,1F,,100075
+2026,5,Angkutan Umum Integrasi,1H,,178549
+2026,5,Angkutan Umum Integrasi,1M,,67012
+2026,5,Angkutan Umum Integrasi,1N,,62563
+2026,5,Angkutan Umum Integrasi,1P,,83857
+2026,5,Angkutan Umum Integrasi,1Q,,68878
+2026,5,Angkutan Umum Integrasi,1R,,50343
+2026,5,Angkutan Umum Integrasi,1W,,15257
+2026,5,Angkutan Umum Integrasi,21ST,,167
+2026,5,Angkutan Umum Integrasi,2B,,107118
+2026,5,Angkutan Umum Integrasi,2P,,5503
+2026,5,Angkutan Umum Integrasi,2Q,,46827
+2026,5,Angkutan Umum Integrasi,3D,,23366
+2026,5,Angkutan Umum Integrasi,3E,,75563
+2026,5,Angkutan Umum Integrasi,4B,,140576
+2026,5,Angkutan Umum Integrasi,4C,,164145
+2026,5,Angkutan Umum Integrasi,4F,,182543
+2026,5,Angkutan Umum Integrasi,4K,,125844
+2026,5,Angkutan Umum Integrasi,5B,,26413
+2026,5,Angkutan Umum Integrasi,5F,,84033
+2026,5,Angkutan Umum Integrasi,5M,,135285
+2026,5,Angkutan Umum Integrasi,5N,,95288
+2026,5,Angkutan Umum Integrasi,6C,,50233
+2026,5,Angkutan Umum Integrasi,6D,,172620
+2026,5,Angkutan Umum Integrasi,6H,,144580
+2026,5,Angkutan Umum Integrasi,6K,,52183
+2026,5,Angkutan Umum Integrasi,6M,,47283
+2026,5,Angkutan Umum Integrasi,6N,,80879
+2026,5,Angkutan Umum Integrasi,6Q,,23733
+2026,5,Angkutan Umum Integrasi,6T,,65083
+2026,5,Angkutan Umum Integrasi,6U,,84060
+2026,5,Angkutan Umum Integrasi,6W,,14675
+2026,5,Angkutan Umum Integrasi,7A,,206295
+2026,5,Angkutan Umum Integrasi,7B,,168068
+2026,5,Angkutan Umum Integrasi,7C,,189334
+2026,5,Angkutan Umum Integrasi,7D,,71121
+2026,5,Angkutan Umum Integrasi,7E,,35189
+2026,5,Angkutan Umum Integrasi,7P,,72560
+2026,5,Angkutan Umum Integrasi,7Q,,42886
+2026,5,Angkutan Umum Integrasi,7V,,35305
+2026,5,Angkutan Umum Integrasi,7W,,2156
+2026,5,Angkutan Umum Integrasi,8C,,36845
+2026,5,Angkutan Umum Integrasi,8D,,71818
+2026,5,Angkutan Umum Integrasi,8E,,55968
+2026,5,Angkutan Umum Integrasi,8K,,48064
+2026,5,Angkutan Umum Integrasi,8M,,15653
+2026,5,Angkutan Umum Integrasi,8N,,28312
+2026,5,Angkutan Umum Integrasi,9D,,151810
+2026,5,Angkutan Umum Integrasi,9E,,57060
+2026,5,Angkutan Umum Integrasi,9H,,34126
+2026,5,BRT,1,,1999215
+2026,5,BRT,10,,735451
+2026,5,BRT,11,,263449
+2026,5,BRT,12,,283385
+2026,5,BRT,13,,1319687
+2026,5,BRT,14,,81525
+2026,5,BRT,2,,1036781
+2026,5,BRT,3,,929876
+2026,5,BRT,4,,477543
+2026,5,BRT,5,,940246
+2026,5,BRT,6,,944552
+2026,5,BRT,7,,828143
+2026,5,BRT,8,,1232291
+2026,5,BRT,9,,1890968
+2026,5,Bus Wisata,BW1,,9275
+2026,5,Bus Wisata,BW2,,8115
+2026,5,Bus Wisata,BW4,,10716
+2026,5,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,123968
+2026,5,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,172575
+2026,5,Mikrotrans,JAK.03,Lebak Bulus - Andara,94847
+2026,5,Mikrotrans,JAK.04,Grogol - Tubagus Angke,73361
+2026,5,Mikrotrans,JAK.05,Semper - Rorotan,141325
+2026,5,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,223818
+2026,5,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,144157
+2026,5,Mikrotrans,JAK.08,Roxy - Benhil,99203
+2026,5,Mikrotrans,JAK.09,Roxy Mas - Karet,59932
+2026,5,Mikrotrans,JAK.10,Tanah Abang - Kota,162251
+2026,5,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,265762
+2026,5,Mikrotrans,JAK.102,Blok M - Lebak Bulus,100798
+2026,5,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,199727
+2026,5,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,295338
+2026,5,Mikrotrans,JAK.107,,116515
+2026,5,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,174838
+2026,5,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,128014
+2026,5,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,10703
+2026,5,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,237757
+2026,5,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,138954
+2026,5,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,115763
+2026,5,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,138966
+2026,5,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,188522
+2026,5,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,198642
+2026,5,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,167831
+2026,5,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,241611
+2026,5,Mikrotrans,JAK.120,JIS - Term. Muara Angke,51469
+2026,5,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,62266
+2026,5,Mikrotrans,JAK.14,Tanah Abang - Meruya,262168
+2026,5,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,231910
+2026,5,Mikrotrans,JAK.16,Cililitan - Condet,210661
+2026,5,Mikrotrans,JAK.17,Senen - Pulo Gadung,206343
+2026,5,Mikrotrans,JAK.18,Kalibata - Kuningan,178148
+2026,5,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,227825
+2026,5,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,163772
+2026,5,Mikrotrans,JAK.21,Cililitan - Dwikora,173801
+2026,5,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,50177
+2026,5,Mikrotrans,JAK.23,Senen - Pisangan Baru,141193
+2026,5,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,250273
+2026,5,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,154388
+2026,5,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,148185
+2026,5,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,117313
+2026,5,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,168247
+2026,5,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,264882
+2026,5,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,343553
+2026,5,Mikrotrans,JAK.31,Blok M - Andara,144398
+2026,5,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,197417
+2026,5,Mikrotrans,JAK.33,Pulo Gadung - Kota,59982
+2026,5,Mikrotrans,JAK.34,Rawamangun - Klender,178420
+2026,5,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,70661
+2026,5,Mikrotrans,JAK.36,Cilangkap - Cililitan,208182
+2026,5,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,149214
+2026,5,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,102825
+2026,5,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,199213
+2026,5,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,93101
+2026,5,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,205077
+2026,5,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,244340
+2026,5,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,310160
+2026,5,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,16421
+2026,5,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,196404
+2026,5,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,137433
+2026,5,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,301019
+2026,5,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,341620
+2026,5,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,312744
+2026,5,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,92400
+2026,5,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,189020
+2026,5,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,229565
+2026,5,Mikrotrans,JAK.52,Kalideres - Muara Angke,184047
+2026,5,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,147467
+2026,5,Mikrotrans,JAK.54,Grogol - Benhil,157985
+2026,5,Mikrotrans,JAK.56,Grogol - Srengseng,138307
+2026,5,Mikrotrans,JAK.58,Cilincing - Rorotan,148842
+2026,5,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,128858
+2026,5,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,127275
+2026,5,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,77620
+2026,5,Mikrotrans,JAK.64,Lenteng Agung - Aseli,191558
+2026,5,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,148261
+2026,5,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,240641
+2026,5,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,196571
+2026,5,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,124199
+2026,5,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,149658
+2026,5,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,28717
+2026,5,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,169038
+2026,5,Mikrotrans,JAK.78A,,70939
+2026,5,Mikrotrans,JAK.78B,,31908
+2026,5,Mikrotrans,JAK.79,,94807
+2026,5,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,145673
+2026,5,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,138229
+2026,5,Mikrotrans,JAK.85,Bintara - Cipinang Indah,130513
+2026,5,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,33010
+2026,5,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,89675
+2026,5,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,126702
+2026,5,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,88415
+2026,5,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,83585
+2026,5,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,71498
+2026,5,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,140156
+2026,5,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,252955
+2026,5,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,130965
+2026,5,Penugasan,TGS,,7774
+2026,5,Rusun,10A,,1595
+2026,5,Rusun,10B,,3067
+2026,5,Rusun,11B,,27953
+2026,5,Rusun,11C,,4253
+2026,5,Rusun,11M,,6904
+2026,5,Rusun,11P,,1967
+2026,5,Rusun,11R,,4491
+2026,5,Rusun,12C,,2107
+2026,5,Rusun,12F,,2561
+2026,5,Rusun,12H,,11219
+2026,5,Rusun,2F,,19388
+2026,5,Rusun,2H,,8035
+2026,5,Rusun,3A,,18130
+2026,5,Rusun,3B,,10913
+2026,5,Rusun,3C,,3074
+2026,5,Rusun,4E,,6327
+2026,5,Rusun,9F,,5876
+2026,5,Transjabodetabek,B11,,83121
+2026,5,Transjabodetabek,B21,,108806
+2026,5,Transjabodetabek,B25,,45472
+2026,5,Transjabodetabek,B41,,110058
+2026,5,Transjabodetabek,B51,,87122
+2026,5,Transjabodetabek,D11,,122120
+2026,5,Transjabodetabek,D21,,276504
+2026,5,Transjabodetabek,D41,,95040
+2026,5,Transjabodetabek,P11,,260378
+2026,5,Transjabodetabek,S11,,129718
+2026,5,Transjabodetabek,S21,,220319
+2026,5,Transjabodetabek,S22,,156071
+2026,5,Transjabodetabek,S61,,136836
+2026,5,Transjabodetabek,SH1,,29955
+2026,6,Angkutan Umum Integrasi,11D,,88249
+2026,6,Angkutan Umum Integrasi,11Q,,53401
+2026,6,Angkutan Umum Integrasi,11W,,12822
+2026,6,Angkutan Umum Integrasi,12A,,1022
+2026,6,Angkutan Umum Integrasi,12B,,69156
+2026,6,Angkutan Umum Integrasi,12P,,20126
+2026,6,Angkutan Umum Integrasi,14A,,25394
+2026,6,Angkutan Umum Integrasi,14B,,33601
+2026,6,Angkutan Umum Integrasi,1A,,235339
+2026,6,Angkutan Umum Integrasi,1B,,24377
+2026,6,Angkutan Umum Integrasi,1C,,51045
+2026,6,Angkutan Umum Integrasi,1E,,146142
+2026,6,Angkutan Umum Integrasi,1F,,109445
+2026,6,Angkutan Umum Integrasi,1H,,196743
+2026,6,Angkutan Umum Integrasi,1M,,71133
+2026,6,Angkutan Umum Integrasi,1N,,65360
+2026,6,Angkutan Umum Integrasi,1P,,91451
+2026,6,Angkutan Umum Integrasi,1Q,,68649
+2026,6,Angkutan Umum Integrasi,1R,,53548
+2026,6,Angkutan Umum Integrasi,1W,,12504
+2026,6,Angkutan Umum Integrasi,21ST,,19
+2026,6,Angkutan Umum Integrasi,2B,,116478
+2026,6,Angkutan Umum Integrasi,2P,,5751
+2026,6,Angkutan Umum Integrasi,2Q,,52216
+2026,6,Angkutan Umum Integrasi,3D,,23041
+2026,6,Angkutan Umum Integrasi,3E,,79972
+2026,6,Angkutan Umum Integrasi,4B,,143720
+2026,6,Angkutan Umum Integrasi,4C,,181767
+2026,6,Angkutan Umum Integrasi,4F,,197197
+2026,6,Angkutan Umum Integrasi,4K,,137288
+2026,6,Angkutan Umum Integrasi,5B,,19871
+2026,6,Angkutan Umum Integrasi,5F,,93501
+2026,6,Angkutan Umum Integrasi,5M,,142831
+2026,6,Angkutan Umum Integrasi,5N,,105004
+2026,6,Angkutan Umum Integrasi,6C,,60195
+2026,6,Angkutan Umum Integrasi,6D,,192903
+2026,6,Angkutan Umum Integrasi,6H,,160448
+2026,6,Angkutan Umum Integrasi,6K,,55239
+2026,6,Angkutan Umum Integrasi,6M,,36021
+2026,6,Angkutan Umum Integrasi,6N,,84855
+2026,6,Angkutan Umum Integrasi,6Q,,26389
+2026,6,Angkutan Umum Integrasi,6T,,66071
+2026,6,Angkutan Umum Integrasi,6U,,82989
+2026,6,Angkutan Umum Integrasi,6W,,13284
+2026,6,Angkutan Umum Integrasi,7A,,239062
+2026,6,Angkutan Umum Integrasi,7B,,174645
+2026,6,Angkutan Umum Integrasi,7C,,61211
+2026,6,Angkutan Umum Integrasi,7D,,79649
+2026,6,Angkutan Umum Integrasi,7E,,38777
+2026,6,Angkutan Umum Integrasi,7P,,77086
+2026,6,Angkutan Umum Integrasi,7Q,,42630
+2026,6,Angkutan Umum Integrasi,7R,,0
+2026,6,Angkutan Umum Integrasi,7T,,0
+2026,6,Angkutan Umum Integrasi,7U,,0
+2026,6,Angkutan Umum Integrasi,7V,,40098
+2026,6,Angkutan Umum Integrasi,7W,,2351
+2026,6,Angkutan Umum Integrasi,8C,,40639
+2026,6,Angkutan Umum Integrasi,8D,,75361
+2026,6,Angkutan Umum Integrasi,8E,,63645
+2026,6,Angkutan Umum Integrasi,8K,,48982
+2026,6,Angkutan Umum Integrasi,8M,,16398
+2026,6,Angkutan Umum Integrasi,8N,,31839
+2026,6,Angkutan Umum Integrasi,9D,,163618
+2026,6,Angkutan Umum Integrasi,9E,,59701
+2026,6,Angkutan Umum Integrasi,9H,,40407
+2026,6,Angkutan Umum Integrasi,JFF,,203
+2026,6,BRT,1,Blok M - Kota,2211451
+2026,6,BRT,10,Cawang Sutoyo - Tanjung Priok,787483
+2026,6,BRT,11,Pulo Gebang - Kampung Melayu,288512
+2026,6,BRT,12,Tanjung Priok - Pluit,296578
+2026,6,BRT,13,CBD Ciledug - Tendean,1433899
+2026,6,BRT,14,Senen - JIS (Jakarta International Stadium),150630
+2026,6,BRT,2,Pulogadung 1 - Harmoni,1124459
+2026,6,BRT,3,Kalideres - Pasar Baru,975333
+2026,6,BRT,4,Pulogadung 2 - Dukuh Atas 2,536240
+2026,6,BRT,5,Kampung Melayu - Ancol,1039395
+2026,6,BRT,6,Ragunan - Dukuh Atas 2,1046724
+2026,6,BRT,7,Kampung Rambutan - Kampung Melayu,893340
+2026,6,BRT,8,Lebak Bulus - Harmoni,1274386
+2026,6,BRT,9,Pinang Ranti - Pluit,2039076
+2026,6,Bus Wisata,BW1,,9513
+2026,6,Bus Wisata,BW10,,0
+2026,6,Bus Wisata,BW2,,7834
+2026,6,Bus Wisata,BW3,,0
+2026,6,Bus Wisata,BW4,,7319
+2026,6,Bus Wisata,BW5,,0
+2026,6,Bus Wisata,BW6,,0
+2026,6,Bus Wisata,BW7,,0
+2026,6,Bus Wisata,BW9,,0
+2026,6,Mikrotrans,JAK.04,Grogol - Tubagus Angke,75126
+2026,6,Mikrotrans,JAK.05,Semper - Rorotan,143201
+2026,6,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,228632
+2026,6,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,154626
+2026,6,Mikrotrans,JAK.08,Roxy - Benhil,103356
+2026,6,Mikrotrans,JAK.09,Roxy Mas - Karet,60519
+2026,6,Mikrotrans,JAK.10,Tanah Abang - Kota,172536
+2026,6,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,274596
+2026,6,Mikrotrans,JAK.102,Blok M - Lebak Bulus,106414
+2026,6,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,199450
+2026,6,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,306275
+2026,6,Mikrotrans,JAK.107,,125128
+2026,6,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,182314
+2026,6,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,134217
+2026,6,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,14042
+2026,6,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,249430
+2026,6,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,142150
+2026,6,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,115328
+2026,6,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,138379
+2026,6,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,197461
+2026,6,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,201595
+2026,6,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,175798
+2026,6,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,252334
+2026,6,Mikrotrans,JAK.120,JIS - Term. Muara Angke,53821
+2026,6,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,61965
+2026,6,Mikrotrans,JAK.14,Tanah Abang - Meruya,266177
+2026,6,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,230315
+2026,6,Mikrotrans,JAK.16,Cililitan - Condet,209544
+2026,6,Mikrotrans,JAK.17,Senen - Pulo Gadung,210378
+2026,6,Mikrotrans,JAK.18,Kalibata - Kuningan,185687
+2026,6,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,228832
+2026,6,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,166676
+2026,6,Mikrotrans,JAK.21,Cililitan - Dwikora,184235
+2026,6,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,48534
+2026,6,Mikrotrans,JAK.23,Senen - Pisangan Baru,147425
+2026,6,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,260720
+2026,6,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,156914
+2026,6,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,153769
+2026,6,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,120485
+2026,6,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,171358
+2026,6,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,258846
+2026,6,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,355745
+2026,6,Mikrotrans,JAK.31,Blok M - Andara,145918
+2026,6,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,209504
+2026,6,Mikrotrans,JAK.33,Pulo Gadung - Kota,58936
+2026,6,Mikrotrans,JAK.34,Rawamangun - Klender,178754
+2026,6,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,73841
+2026,6,Mikrotrans,JAK.36,Cilangkap - Cililitan,208983
+2026,6,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,152568
+2026,6,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,105764
+2026,6,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,209951
+2026,6,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,95209
+2026,6,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,212363
+2026,6,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,254144
+2026,6,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,316299
+2026,6,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,18221
+2026,6,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,200908
+2026,6,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,139120
+2026,6,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,304186
+2026,6,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,347992
+2026,6,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,320807
+2026,6,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,100189
+2026,6,Mikrotrans,JAK.49A,,0
+2026,6,Mikrotrans,JAK.49B,,0
+2026,6,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,174114
+2026,6,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,234499
+2026,6,Mikrotrans,JAK.52,Kalideres - Muara Angke,191438
+2026,6,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,150916
+2026,6,Mikrotrans,JAK.54,Grogol - Benhil,166476
+2026,6,Mikrotrans,JAK.56,Grogol - Srengseng,144523
+2026,6,Mikrotrans,JAK.58,Cilincing - Rorotan,145591
+2026,6,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,130125
+2026,6,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,126804
+2026,6,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,82194
+2026,6,Mikrotrans,JAK.64,Lenteng Agung - Aseli,185563
+2026,6,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,155592
+2026,6,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,245498
+2026,6,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,199882
+2026,6,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,120724
+2026,6,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,152038
+2026,6,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,47044
+2026,6,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,172790
+2026,6,Mikrotrans,JAK.78A,,73776
+2026,6,Mikrotrans,JAK.78B,,35390
+2026,6,Mikrotrans,JAK.79,,94708
+2026,6,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,145865
+2026,6,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,138975
+2026,6,Mikrotrans,JAK.85,Bintara - Cipinang Indah,132886
+2026,6,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,33403
+2026,6,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,91197
+2026,6,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,126973
+2026,6,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,90356
+2026,6,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,88336
+2026,6,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,72746
+2026,6,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,142305
+2026,6,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,259553
+2026,6,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,134947
+2026,6,Penugasan,LANGSIR,,0
+2026,6,Penugasan,TGS,,19285
+2026,6,Rusun,10A,,1735
+2026,6,Rusun,10B,,3275
+2026,6,Rusun,11B,,28165
+2026,6,Rusun,11C,,10157
+2026,6,Rusun,11M,,5451
+2026,6,Rusun,11P,,2478
+2026,6,Rusun,11R,,4664
+2026,6,Rusun,12C,,2685
+2026,6,Rusun,12F,,2494
+2026,6,Rusun,12H,,11964
+2026,6,Rusun,2F,,22615
+2026,6,Rusun,2H,,8214
+2026,6,Rusun,3A,,18462
+2026,6,Rusun,3B,,11581
+2026,6,Rusun,3C,,3337
+2026,6,Rusun,4E,,6627
+2026,6,Rusun,9F,,6032
+2026,6,Transjabodetabek,B11,,91450
+2026,6,Transjabodetabek,B21,,116255
+2026,6,Transjabodetabek,B25,,52058
+2026,6,Transjabodetabek,B41,,120785
+2026,6,Transjabodetabek,B51,,94096
+2026,6,Transjabodetabek,D11,,129023
+2026,6,Transjabodetabek,D21,,295020
+2026,6,Transjabodetabek,D41,,104082
+2026,6,Transjabodetabek,P11,,401153
+2026,6,Transjabodetabek,S11,,131371
+2026,6,Transjabodetabek,S21,,231032
+2026,6,Transjabodetabek,S22,,171100
+2026,6,Transjabodetabek,S61,,137697
+2026,6,Transjabodetabek,SH1,,63646
+2026,6,Transjabodetabek,SH2,,55538
+2026,6,Transjabodetabek,T11,,257275
+2026,6,Transjabodetabek,T12,,73151
+2026,6,Transjabodetabek,T31,,146707
+2026,6,Transjakarta Cares,TJC,,4708
+2026,7,Angkutan Umum Integrasi,11D,,94750
+2026,7,Angkutan Umum Integrasi,11Q,,58911
+2026,7,Angkutan Umum Integrasi,11W,,15925
+2026,7,Angkutan Umum Integrasi,12A,,1603
+2026,7,Angkutan Umum Integrasi,12B,,71580
+2026,7,Angkutan Umum Integrasi,12P,,21798
+2026,7,Angkutan Umum Integrasi,14A,,25043
+2026,7,Angkutan Umum Integrasi,14B,,38536
+2026,7,Angkutan Umum Integrasi,1A,,327614
+2026,7,Angkutan Umum Integrasi,1B,,25254
+2026,7,Angkutan Umum Integrasi,1C,,50462
+2026,7,Angkutan Umum Integrasi,1E,,142467
+2026,7,Angkutan Umum Integrasi,1F,,122014
+2026,7,Angkutan Umum Integrasi,1H,,211304
+2026,7,Angkutan Umum Integrasi,1M,,73712
+2026,7,Angkutan Umum Integrasi,1N,,16291
+2026,7,Angkutan Umum Integrasi,1P,,118712
+2026,7,Angkutan Umum Integrasi,1Q,,68984
+2026,7,Angkutan Umum Integrasi,1R,,57328
+2026,7,Angkutan Umum Integrasi,1W,,32068
+2026,7,Angkutan Umum Integrasi,2B,,128573
+2026,7,Angkutan Umum Integrasi,2P,,5871
+2026,7,Angkutan Umum Integrasi,2Q,,47666
+2026,7,Angkutan Umum Integrasi,3D,,24900
+2026,7,Angkutan Umum Integrasi,3E,,83161
+2026,7,Angkutan Umum Integrasi,4B,,154294
+2026,7,Angkutan Umum Integrasi,4C,,191490
+2026,7,Angkutan Umum Integrasi,4F,,207931
+2026,7,Angkutan Umum Integrasi,4K,,72650
+2026,7,Angkutan Umum Integrasi,5B,,26053
+2026,7,Angkutan Umum Integrasi,5F,,95335
+2026,7,Angkutan Umum Integrasi,5M,,150583
+2026,7,Angkutan Umum Integrasi,5N,,105520
+2026,7,Angkutan Umum Integrasi,6C,,63208
+2026,7,Angkutan Umum Integrasi,6D,,219996
+2026,7,Angkutan Umum Integrasi,6H,,178724
+2026,7,Angkutan Umum Integrasi,6K,,76044
+2026,7,Angkutan Umum Integrasi,6M,,7614
+2026,7,Angkutan Umum Integrasi,6N,,82034
+2026,7,Angkutan Umum Integrasi,6Q,,28360
+2026,7,Angkutan Umum Integrasi,6T,,72600
+2026,7,Angkutan Umum Integrasi,6U,,79972
+2026,7,Angkutan Umum Integrasi,6W,,12992
+2026,7,Angkutan Umum Integrasi,7A,,218806
+2026,7,Angkutan Umum Integrasi,7B,,183493
+2026,7,Angkutan Umum Integrasi,7C,,207635
+2026,7,Angkutan Umum Integrasi,7D,,34248
+2026,7,Angkutan Umum Integrasi,7E,,40133
+2026,7,Angkutan Umum Integrasi,7P,,82016
+2026,7,Angkutan Umum Integrasi,7Q,,46475
+2026,7,Angkutan Umum Integrasi,7V,,42408
+2026,7,Angkutan Umum Integrasi,7W,,2430
+2026,7,Angkutan Umum Integrasi,8C,,44966
+2026,7,Angkutan Umum Integrasi,8D,,80064
+2026,7,Angkutan Umum Integrasi,8E,,66609
+2026,7,Angkutan Umum Integrasi,8K,,50856
+2026,7,Angkutan Umum Integrasi,8M,,15890
+2026,7,Angkutan Umum Integrasi,8N,,32377
+2026,7,Angkutan Umum Integrasi,9D,,223109
+2026,7,Angkutan Umum Integrasi,9E,,53660
+2026,7,Angkutan Umum Integrasi,9H,,37427
+2026,7,BRT,1,Blok M - Kota,2573820
+2026,7,BRT,10,Cawang Sutoyo - Tanjung Priok,823014
+2026,7,BRT,11,Pulo Gebang - Kampung Melayu,297205
+2026,7,BRT,12,Tanjung Priok - Pluit,312565
+2026,7,BRT,13,CBD Ciledug - Tendean,1542820
+2026,7,BRT,14,Senen - JIS (Jakarta International Stadium),140307
+2026,7,BRT,2,Pulogadung 1 - Harmoni,1183180
+2026,7,BRT,3,Kalideres - Pasar Baru,1009819
+2026,7,BRT,4,Pulogadung 2 - Dukuh Atas 2,523747
+2026,7,BRT,5,Kampung Melayu - Ancol,1074219
+2026,7,BRT,6,Ragunan - Dukuh Atas 2,1121654
+2026,7,BRT,7,Kampung Rambutan - Kampung Melayu,918403
+2026,7,BRT,8,Lebak Bulus - Harmoni,1350663
+2026,7,BRT,9,Pinang Ranti - Pluit,2188864
+2026,7,Bus Wisata,BW1,,11622
+2026,7,Bus Wisata,BW2,,3987
+2026,7,Bus Wisata,BW4,,9667
+2026,7,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,140198
+2026,7,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,192957
+2026,7,Mikrotrans,JAK.03,Lebak Bulus - Andara,103723
+2026,7,Mikrotrans,JAK.04,Grogol - Tubagus Angke,84973
+2026,7,Mikrotrans,JAK.05,Semper - Rorotan,156770
+2026,7,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,249510
+2026,7,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,168504
+2026,7,Mikrotrans,JAK.08,Roxy - Benhil,113411
+2026,7,Mikrotrans,JAK.09,Roxy Mas - Karet,66758
+2026,7,Mikrotrans,JAK.10,Tanah Abang - Kota,142268
+2026,7,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,301678
+2026,7,Mikrotrans,JAK.102,Blok M - Lebak Bulus,116952
+2026,7,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,222532
+2026,7,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,364197
+2026,7,Mikrotrans,JAK.107,,138409
+2026,7,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,197113
+2026,7,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,136132
+2026,7,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,12206
+2026,7,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,281261
+2026,7,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,146861
+2026,7,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,133148
+2026,7,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,153048
+2026,7,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,209427
+2026,7,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,221568
+2026,7,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,190870
+2026,7,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,282399
+2026,7,Mikrotrans,JAK.120,JIS - Term. Muara Angke,56462
+2026,7,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,116125
+2026,7,Mikrotrans,JAK.14,Tanah Abang - Meruya,298523
+2026,7,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,250054
+2026,7,Mikrotrans,JAK.16,Cililitan - Condet,207924
+2026,7,Mikrotrans,JAK.17,Senen - Pulo Gadung,228230
+2026,7,Mikrotrans,JAK.18,Kalibata - Kuningan,206192
+2026,7,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,256106
+2026,7,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,181186
+2026,7,Mikrotrans,JAK.21,Cililitan - Dwikora,222798
+2026,7,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,34857
+2026,7,Mikrotrans,JAK.23,Senen - Pisangan Baru,126689
+2026,7,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,278929
+2026,7,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,171579
+2026,7,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,164427
+2026,7,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,129347
+2026,7,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,192089
+2026,7,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,273184
+2026,7,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,384849
+2026,7,Mikrotrans,JAK.31,Blok M - Andara,161238
+2026,7,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,231466
+2026,7,Mikrotrans,JAK.33,Pulo Gadung - Kota,63376
+2026,7,Mikrotrans,JAK.34,Rawamangun - Klender,197266
+2026,7,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,81792
+2026,7,Mikrotrans,JAK.36,Cilangkap - Cililitan,231241
+2026,7,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,159737
+2026,7,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,118865
+2026,7,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,219896
+2026,7,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,102446
+2026,7,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,232480
+2026,7,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,271761
+2026,7,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,341031
+2026,7,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,19726
+2026,7,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,221938
+2026,7,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,151258
+2026,7,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,342823
+2026,7,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,380046
+2026,7,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,325415
+2026,7,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,113144
+2026,7,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,214979
+2026,7,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,257187
+2026,7,Mikrotrans,JAK.52,Kalideres - Muara Angke,214516
+2026,7,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,162969
+2026,7,Mikrotrans,JAK.54,Grogol - Benhil,180122
+2026,7,Mikrotrans,JAK.56,Grogol - Srengseng,159377
+2026,7,Mikrotrans,JAK.58,Cilincing - Rorotan,165078
+2026,7,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,143894
+2026,7,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,139557
+2026,7,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,89317
+2026,7,Mikrotrans,JAK.64,Lenteng Agung - Aseli,204861
+2026,7,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,166118
+2026,7,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,263452
+2026,7,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,213891
+2026,7,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,128619
+2026,7,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,165811
+2026,7,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,72959
+2026,7,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,184912
+2026,7,Mikrotrans,JAK.78A,,81163
+2026,7,Mikrotrans,JAK.78B,,38529
+2026,7,Mikrotrans,JAK.79,,98594
+2026,7,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,159675
+2026,7,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,147372
+2026,7,Mikrotrans,JAK.85,Bintara - Cipinang Indah,152180
+2026,7,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,34923
+2026,7,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,101265
+2026,7,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,140376
+2026,7,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,94057
+2026,7,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,89509
+2026,7,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,79539
+2026,7,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,151288
+2026,7,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,279758
+2026,7,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,146831
+2026,7,Penugasan,TGS,,18375
+2026,7,Rusun,10A,,1606
+2026,7,Rusun,10B,,3845
+2026,7,Rusun,11B,,29607
+2026,7,Rusun,11C,,4998
+2026,7,Rusun,11M,,5261
+2026,7,Rusun,11P,,2334
+2026,7,Rusun,11R,,4741
+2026,7,Rusun,12C,,1673
+2026,7,Rusun,12F,,2410
+2026,7,Rusun,12H,,4084
+2026,7,Rusun,2F,,22674
+2026,7,Rusun,2H,,8923
+2026,7,Rusun,3A,,19818
+2026,7,Rusun,3B,,12545
+2026,7,Rusun,3C,,3046
+2026,7,Rusun,4E,,7429
+2026,7,Rusun,9F,,1050
+2026,7,Transjabodetabek,B11,,97832
+2026,7,Transjabodetabek,B21,,125228
+2026,7,Transjabodetabek,B25,,55939
+2026,7,Transjabodetabek,B41,,128675
+2026,7,Transjabodetabek,B51,,106553
+2026,7,Transjabodetabek,D11,,136816
+2026,7,Transjabodetabek,D21,,320832
+2026,7,Transjabodetabek,D41,,118286
+2026,7,Transjabodetabek,P11,,261543
+2026,7,Transjabodetabek,S11,,144136
+2026,7,Transjabodetabek,S21,,217163
+2026,7,Transjabodetabek,S22,,187559
+2026,7,Transjabodetabek,S61,,136712
+2026,7,Transjabodetabek,SH1,,67443
+2026,7,Transjabodetabek,SH2,,60809
+2026,7,Transjabodetabek,T11,,273221
+2026,7,Transjabodetabek,T12,,78593
+2026,7,Transjabodetabek,T31,,155145
+2026,7,Transjakarta Cares,TJC,,4601
+2026,7,Unidentified Angkutan Umum Integrasi,[14230],,52544
+2026,8,Angkutan Umum Integrasi,11D,,91604
+2026,8,Angkutan Umum Integrasi,11Q,,55632
+2026,8,Angkutan Umum Integrasi,11W,,12712
+2026,8,Angkutan Umum Integrasi,12A,,1395
+2026,8,Angkutan Umum Integrasi,12B,,80942
+2026,8,Angkutan Umum Integrasi,12P,,19697
+2026,8,Angkutan Umum Integrasi,14A,,29807
+2026,8,Angkutan Umum Integrasi,14B,,37383
+2026,8,Angkutan Umum Integrasi,1A,,194479
+2026,8,Angkutan Umum Integrasi,1B,,20623
+2026,8,Angkutan Umum Integrasi,1C,,51633
+2026,8,Angkutan Umum Integrasi,1E,,140673
+2026,8,Angkutan Umum Integrasi,1F,,12448
+2026,8,Angkutan Umum Integrasi,1H,,66898
+2026,8,Angkutan Umum Integrasi,1M,,67867
+2026,8,Angkutan Umum Integrasi,1P,,100081
+2026,8,Angkutan Umum Integrasi,1Q,,63891
+2026,8,Angkutan Umum Integrasi,1R,,52361
+2026,8,Angkutan Umum Integrasi,1W,,3984
+2026,8,Angkutan Umum Integrasi,21ST,,0
+2026,8,Angkutan Umum Integrasi,2B,,82308
+2026,8,Angkutan Umum Integrasi,2P,,5212
+2026,8,Angkutan Umum Integrasi,2Q,,34192
+2026,8,Angkutan Umum Integrasi,3D,,24438
+2026,8,Angkutan Umum Integrasi,3E,,78719
+2026,8,Angkutan Umum Integrasi,4B,,150962
+2026,8,Angkutan Umum Integrasi,4C,,148241
+2026,8,Angkutan Umum Integrasi,4F,,192370
+2026,8,Angkutan Umum Integrasi,4K,,145322
+2026,8,Angkutan Umum Integrasi,51ST,,967
+2026,8,Angkutan Umum Integrasi,5B,,27250
+2026,8,Angkutan Umum Integrasi,5F,,85594
+2026,8,Angkutan Umum Integrasi,5M,,133418
+2026,8,Angkutan Umum Integrasi,5N,,95742
+2026,8,Angkutan Umum Integrasi,6C,,60926
+2026,8,Angkutan Umum Integrasi,6D,,109999
+2026,8,Angkutan Umum Integrasi,6H,,162802
+2026,8,Angkutan Umum Integrasi,6K,,53932
+2026,8,Angkutan Umum Integrasi,6M,,13791
+2026,8,Angkutan Umum Integrasi,6N,,74237
+2026,8,Angkutan Umum Integrasi,6Q,,24766
+2026,8,Angkutan Umum Integrasi,6T,,66730
+2026,8,Angkutan Umum Integrasi,6U,,77385
+2026,8,Angkutan Umum Integrasi,6W,,14071
+2026,8,Angkutan Umum Integrasi,7A,,163257
+2026,8,Angkutan Umum Integrasi,7B,,173588
+2026,8,Angkutan Umum Integrasi,7C,,6718
+2026,8,Angkutan Umum Integrasi,7D,,63801
+2026,8,Angkutan Umum Integrasi,7E,,35635
+2026,8,Angkutan Umum Integrasi,7P,,72868
+2026,8,Angkutan Umum Integrasi,7Q,,46047
+2026,8,Angkutan Umum Integrasi,7R,,0
+2026,8,Angkutan Umum Integrasi,7T,,0
+2026,8,Angkutan Umum Integrasi,7U,,0
+2026,8,Angkutan Umum Integrasi,7V,,39605
+2026,8,Angkutan Umum Integrasi,7W,,2030
+2026,8,Angkutan Umum Integrasi,8C,,45800
+2026,8,Angkutan Umum Integrasi,8D,,71115
+2026,8,Angkutan Umum Integrasi,8E,,65925
+2026,8,Angkutan Umum Integrasi,8K,,48490
+2026,8,Angkutan Umum Integrasi,8M,,15538
+2026,8,Angkutan Umum Integrasi,8N,,31566
+2026,8,Angkutan Umum Integrasi,9D,,194086
+2026,8,Angkutan Umum Integrasi,9E,,31341
+2026,8,Angkutan Umum Integrasi,9H,,36729
+2026,8,Angkutan Umum Integrasi,JFF,,0
+2026,8,Angkutan Umum Integrasi,TOB NON BRT,,1062151
+2026,8,BRT,1,Blok M - Kota,2374645
+2026,8,BRT,10,Cawang Sutoyo - Tanjung Priok,766499
+2026,8,BRT,11,Pulo Gebang - Kampung Melayu,280419
+2026,8,BRT,12,Tanjung Priok - Pluit,289831
+2026,8,BRT,13,CBD Ciledug - Tendean,1394203
+2026,8,BRT,14,Senen - JIS (Jakarta International Stadium),82598
+2026,8,BRT,2,Pulogadung 1 - Harmoni,1099603
+2026,8,BRT,3,Kalideres - Pasar Baru,916511
+2026,8,BRT,4,Pulogadung 2 - Dukuh Atas 2,496368
+2026,8,BRT,5,Kampung Melayu - Ancol,1002464
+2026,8,BRT,6,Ragunan - Dukuh Atas 2,996554
+2026,8,BRT,7,Kampung Rambutan - Kampung Melayu,858871
+2026,8,BRT,8,Lebak Bulus - Harmoni,1269750
+2026,8,BRT,9,Pinang Ranti - Pluit,1974121
+2026,8,BRT,MOBILE APPS,,0
+2026,8,BRT,PRJ2,,0
+2026,8,BRT,PRJ3,,0
+2026,8,Bus Wisata,BW1,,4611
+2026,8,Bus Wisata,BW10,,0
+2026,8,Bus Wisata,BW2,,3466
+2026,8,Bus Wisata,BW3,,0
+2026,8,Bus Wisata,BW4,,7899
+2026,8,Bus Wisata,BW5,,0
+2026,8,Bus Wisata,BW6,,0
+2026,8,Bus Wisata,BW7,,0
+2026,8,Bus Wisata,BW9,,0
+2026,8,Carter Royaltrans,CARTER,,0
+2026,8,Carter Royaltrans,SHUTTLE SH,,0
+2026,8,Carter Royaltrans,SHUTTLE-ANCOL,,0
+2026,8,Carter Royaltrans,Shuttle Lippo,,0
+2026,8,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,132659
+2026,8,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,183197
+2026,8,Mikrotrans,JAK.03,Lebak Bulus - Andara,105213
+2026,8,Mikrotrans,JAK.04,Grogol - Tubagus Angke,82469
+2026,8,Mikrotrans,JAK.05,Semper - Rorotan,154941
+2026,8,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,242312
+2026,8,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,152984
+2026,8,Mikrotrans,JAK.08,Roxy - Benhil,100325
+2026,8,Mikrotrans,JAK.09,Roxy Mas - Karet,63550
+2026,8,Mikrotrans,JAK.10,Tanah Abang - Kota,139188
+2026,8,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,296264
+2026,8,Mikrotrans,JAK.102,Blok M - Lebak Bulus,104548
+2026,8,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,219338
+2026,8,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,374567
+2026,8,Mikrotrans,JAK.107,,135491
+2026,8,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,188831
+2026,8,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,136994
+2026,8,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,13461
+2026,8,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,269006
+2026,8,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,144941
+2026,8,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,125381
+2026,8,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,154165
+2026,8,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,195627
+2026,8,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,205863
+2026,8,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,183600
+2026,8,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,268497
+2026,8,Mikrotrans,JAK.120,JIS - Term. Muara Angke,50313
+2026,8,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,111020
+2026,8,Mikrotrans,JAK.14,Tanah Abang - Meruya,264310
+2026,8,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,243910
+2026,8,Mikrotrans,JAK.16,Cililitan - Condet,219390
+2026,8,Mikrotrans,JAK.17,Senen - Pulo Gadung,219995
+2026,8,Mikrotrans,JAK.18,Kalibata - Kuningan,195805
+2026,8,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,251800
+2026,8,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,177278
+2026,8,Mikrotrans,JAK.21,Cililitan - Dwikora,220538
+2026,8,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,34477
+2026,8,Mikrotrans,JAK.23,Senen - Pisangan Baru,121414
+2026,8,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,276765
+2026,8,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,166501
+2026,8,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,158358
+2026,8,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,125031
+2026,8,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,181745
+2026,8,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,283362
+2026,8,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,373850
+2026,8,Mikrotrans,JAK.31,Blok M - Andara,158071
+2026,8,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,221989
+2026,8,Mikrotrans,JAK.33,Pulo Gadung - Kota,75451
+2026,8,Mikrotrans,JAK.34,Rawamangun - Klender,187819
+2026,8,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,79165
+2026,8,Mikrotrans,JAK.36,Cilangkap - Cililitan,216732
+2026,8,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,163067
+2026,8,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,111959
+2026,8,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,224592
+2026,8,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,96566
+2026,8,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,233629
+2026,8,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,255646
+2026,8,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,326853
+2026,8,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,17672
+2026,8,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,220357
+2026,8,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,148043
+2026,8,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,336345
+2026,8,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,379649
+2026,8,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,280905
+2026,8,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,111381
+2026,8,Mikrotrans,JAK.49A,,0
+2026,8,Mikrotrans,JAK.49B,,0
+2026,8,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,205463
+2026,8,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,255369
+2026,8,Mikrotrans,JAK.52,Kalideres - Muara Angke,199057
+2026,8,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,151510
+2026,8,Mikrotrans,JAK.54,Grogol - Benhil,167152
+2026,8,Mikrotrans,JAK.56,Grogol - Srengseng,152213
+2026,8,Mikrotrans,JAK.58,Cilincing - Rorotan,165154
+2026,8,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,137592
+2026,8,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,131608
+2026,8,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,83507
+2026,8,Mikrotrans,JAK.64,Lenteng Agung - Aseli,203829
+2026,8,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,167458
+2026,8,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,254742
+2026,8,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,201465
+2026,8,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,132014
+2026,8,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,159932
+2026,8,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,70968
+2026,8,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,178493
+2026,8,Mikrotrans,JAK.78A,,81373
+2026,8,Mikrotrans,JAK.78B,,38526
+2026,8,Mikrotrans,JAK.79,,102327
+2026,8,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,158586
+2026,8,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,141924
+2026,8,Mikrotrans,JAK.85,Bintara - Cipinang Indah,147506
+2026,8,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,32579
+2026,8,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,102537
+2026,8,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,134136
+2026,8,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,94078
+2026,8,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,86077
+2026,8,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,74736
+2026,8,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,143952
+2026,8,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,262489
+2026,8,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,141895
+2026,8,Penugasan,LANGSIR,,0
+2026,8,Penugasan,TGS,,41783
+2026,8,Rusun,10A,,2045
+2026,8,Rusun,10B,,3733
+2026,8,Rusun,11B,,28938
+2026,8,Rusun,11C,,6191
+2026,8,Rusun,11M,,5420
+2026,8,Rusun,11P,,2867
+2026,8,Rusun,11R,,4331
+2026,8,Rusun,12C,,2319
+2026,8,Rusun,12F,,2456
+2026,8,Rusun,12H,,3703
+2026,8,Rusun,2F,,21382
+2026,8,Rusun,2H,,8614
+2026,8,Rusun,3A,,18255
+2026,8,Rusun,3B,,11912
+2026,8,Rusun,3C,,3241
+2026,8,Rusun,4E,,7364
+2026,8,Rusun,9F,,1257
+2026,8,Transjabodetabek,B11,,64840
+2026,8,Transjabodetabek,B21,,75206
+2026,8,Transjabodetabek,B25,,43372
+2026,8,Transjabodetabek,B41,,91356
+2026,8,Transjabodetabek,B51,,100221
+2026,8,Transjabodetabek,D11,,130554
+2026,8,Transjabodetabek,D21,,258605
+2026,8,Transjabodetabek,D41,,106753
+2026,8,Transjabodetabek,P11,,158367
+2026,8,Transjabodetabek,S11,,136464
+2026,8,Transjabodetabek,S21,,193740
+2026,8,Transjabodetabek,S22,,153737
+2026,8,Transjabodetabek,S61,,124164
+2026,8,Transjabodetabek,SH1,,63892
+2026,8,Transjabodetabek,SH2,,61183
+2026,8,Transjabodetabek,T11,,150877
+2026,8,Transjabodetabek,T12,,74210
+2026,8,Transjabodetabek,T31,,111566
+2026,8,Transjakarta Cares,TJC,,4180
+2026,8,Unidentified Angkutan Umum Integrasi,[14230],,46964
+2026,9,BRT,1,Blok M - Kota,2394648
+2026,9,BRT,10,Cawang Sutoyo - Tanjung Priok,835486
+2026,9,BRT,11,Pulo Gebang - Kampung Melayu,288263
+2026,9,BRT,12,Tanjung Priok - Pluit,299179
+2026,9,BRT,13,CBD Ciledug - Tendean,1494666
+2026,9,BRT,14,Senen - JIS (Jakarta International Stadium),86741
+2026,9,BRT,2,Pulogadung 1 - Harmoni,1160788
+2026,9,BRT,3,Kalideres - Pasar Baru,988133
+2026,9,BRT,4,Pulogadung 2 - Dukuh Atas 2,583239
+2026,9,BRT,5,Kampung Melayu - Ancol,1023301
+2026,9,BRT,6,Ragunan - Dukuh Atas 2,1079654
+2026,9,BRT,7,Kampung Rambutan - Kampung Melayu,905378
+2026,9,BRT,8,Lebak Bulus - Harmoni,1359947
+2026,9,BRT,9,Pinang Ranti - Pluit,2139588
+2026,9,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,137683
+2026,9,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,175770
+2026,9,Mikrotrans,JAK.03,Lebak Bulus - Andara,107641
+2026,9,Mikrotrans,JAK.04,Grogol - Tubagus Angke,85579
+2026,9,Mikrotrans,JAK.05,Semper - Rorotan,158499
+2026,9,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,239978
+2026,9,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,156910
+2026,9,Mikrotrans,JAK.08,Roxy - Benhil,111316
+2026,9,Mikrotrans,JAK.09,Roxy Mas - Karet,67136
+2026,9,Mikrotrans,JAK.10,Tanah Abang - Kota,140775
+2026,9,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,299945
+2026,9,Mikrotrans,JAK.102,Blok M - Lebak Bulus,107855
+2026,9,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,201080
+2026,9,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,326362
+2026,9,Mikrotrans,JAK.107,,138574
+2026,9,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,189786
+2026,9,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,147668
+2026,9,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,12832
+2026,9,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,281726
+2026,9,Mikrotrans,JAK.110,,0
+2026,9,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,144072
+2026,9,Mikrotrans,JAK.110B,,0
+2026,9,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,121913
+2026,9,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,159129
+2026,9,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,202651
+2026,9,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,215898
+2026,9,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,190183
+2026,9,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,277243
+2026,9,Mikrotrans,JAK.120,JIS - Term. Muara Angke,49469
+2026,9,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,117889
+2026,9,Mikrotrans,JAK.14,Tanah Abang - Meruya,278085
+2026,9,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,254081
+2026,9,Mikrotrans,JAK.16,Cililitan - Condet,224013
+2026,9,Mikrotrans,JAK.17,Senen - Pulo Gadung,230954
+2026,9,Mikrotrans,JAK.18,Kalibata - Kuningan,199942
+2026,9,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,250411
+2026,9,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,179133
+2026,9,Mikrotrans,JAK.21,Cililitan - Dwikora,219810
+2026,9,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,33357
+2026,9,Mikrotrans,JAK.23,Senen - Pisangan Baru,130406
+2026,9,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,282268
+2026,9,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,169876
+2026,9,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,160363
+2026,9,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,118074
+2026,9,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,182294
+2026,9,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,289906
+2026,9,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,384911
+2026,9,Mikrotrans,JAK.31,Blok M - Andara,160076
+2026,9,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,228888
+2026,9,Mikrotrans,JAK.33,Pulo Gadung - Kota,97418
+2026,9,Mikrotrans,JAK.34,Rawamangun - Klender,190286
+2026,9,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,80777
+2026,9,Mikrotrans,JAK.36,Cilangkap - Cililitan,223050
+2026,9,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,168466
+2026,9,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,114271
+2026,9,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,225890
+2026,9,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,98191
+2026,9,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,238563
+2026,9,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,259123
+2026,9,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,322308
+2026,9,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,17855
+2026,9,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,219987
+2026,9,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,149528
+2026,9,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,344357
+2026,9,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,377160
+2026,9,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,350205
+2026,9,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,115673
+2026,9,Mikrotrans,JAK.49A,,0
+2026,9,Mikrotrans,JAK.49B,,0
+2026,9,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,209470
+2026,9,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,254258
+2026,9,Mikrotrans,JAK.52,Kalideres - Muara Angke,207038
+2026,9,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,155499
+2026,9,Mikrotrans,JAK.54,Grogol - Benhil,175570
+2026,9,Mikrotrans,JAK.56,Grogol - Srengseng,155266
+2026,9,Mikrotrans,JAK.58,Cilincing - Rorotan,162687
+2026,9,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,142520
+2026,9,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,134990
+2026,9,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,84723
+2026,9,Mikrotrans,JAK.64,Lenteng Agung - Aseli,220157
+2026,9,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,173098
+2026,9,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,254850
+2026,9,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,202089
+2026,9,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,130697
+2026,9,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,161159
+2026,9,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,76443
+2026,9,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,186537
+2026,9,Mikrotrans,JAK.78A,,80736
+2026,9,Mikrotrans,JAK.78B,,38400
+2026,9,Mikrotrans,JAK.79,,106195
+2026,9,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,155260
+2026,9,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,143214
+2026,9,Mikrotrans,JAK.85,Bintara - Cipinang Indah,152880
+2026,9,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,34238
+2026,9,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,109869
+2026,9,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,143463
+2026,9,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,96388
+2026,9,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,85343
+2026,9,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,73274
+2026,9,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,157989
+2026,9,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,266617
+2026,9,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,146073
+2026,10,BRT,1,Blok M - Kota,2467118
+2026,10,BRT,10,Cawang Sutoyo - Tanjung Priok,883055
+2026,10,BRT,11,Pulo Gebang - Kampung Melayu,298807
+2026,10,BRT,12,Tanjung Priok - Pluit,302676
+2026,10,BRT,13,CBD Ciledug - Tendean,1568521
+2026,10,BRT,14,Senen - JIS (Jakarta International Stadium),83061
+2026,10,BRT,2,Pulogadung 1 - Harmoni,1154470
+2026,10,BRT,3,Kalideres - Pasar Baru,1000588
+2026,10,BRT,4,Pulogadung 2 - Dukuh Atas 2,601750
+2026,10,BRT,5,Kampung Melayu - Ancol,1065111
+2026,10,BRT,6,Ragunan - Dukuh Atas 2,1096693
+2026,10,BRT,7,Kampung Rambutan - Kampung Melayu,931556
+2026,10,BRT,8,Lebak Bulus - Harmoni,1428600
+2026,10,BRT,9,Pinang Ranti - Pluit,2169333
+2026,10,Mikrotrans,JAK.01,Tanjung Priok - Plumpang,145371
+2026,10,Mikrotrans,JAK.02,Kampung Melayu - Duren Sawit,196326
+2026,10,Mikrotrans,JAK.03,Lebak Bulus - Andara,112829
+2026,10,Mikrotrans,JAK.04,Grogol - Tubagus Angke,88517
+2026,10,Mikrotrans,JAK.05,Semper - Rorotan,165856
+2026,10,Mikrotrans,JAK.06,Kampung Rambutan - Pondok Gede,261601
+2026,10,Mikrotrans,JAK.07,Tanah Abang - Grogol via Tawakal,167579
+2026,10,Mikrotrans,JAK.08,Roxy - Benhil,115088
+2026,10,Mikrotrans,JAK.09,Roxy Mas - Karet,70225
+2026,10,Mikrotrans,JAK.10,Tanah Abang - Kota,150152
+2026,10,Mikrotrans,JAK.100,Term. Pulo Gebang - Rusun Pinus Elok,316285
+2026,10,Mikrotrans,JAK.102,Blok M - Lebak Bulus,119749
+2026,10,Mikrotrans,JAK.105,Stasiun Tebet - Rusun Cipinang Muara,246106
+2026,10,Mikrotrans,JAK.106,Term. Kampung Melayu - Term. Klender,396540
+2026,10,Mikrotrans,JAK.107,,151114
+2026,10,Mikrotrans,JAK.108,Kramat Jati - Bambu Apus,201836
+2026,10,Mikrotrans,JAK.10A,Gondangdia - Cikini via Salemba Raya,157994
+2026,10,Mikrotrans,JAK.10B,Gondangdia - Cikini via Kramat Raya,15885
+2026,10,Mikrotrans,JAK.11,Tanah Abang - Kebayoran Lama,289776
+2026,10,Mikrotrans,JAK.110A,Rusun Marunda - Terminal Terpadu Pulo,154361
+2026,10,Mikrotrans,JAK.112,Terminal Tanah Merah - Pulo Gadung,125215
+2026,10,Mikrotrans,JAK.113,Rusun Sindang Koja - Kampung Sawah,165941
+2026,10,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,213731
+2026,10,Mikrotrans,JAK.115,Term. Tj. Priok - Pegangsaan II IGI,202651
+2026,10,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,224121
+2026,10,Mikrotrans,JAK.117,Tanjung Priok - Tanah Merdeka,215898
+2026,10,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,192062
+2026,10,Mikrotrans,JAK.118,Taman Waduk Papanggo - Kota Tua,190183
+2026,10,Mikrotrans,JAK.12,Tanah Abang - Kebayoran Lama via Pos,288918
+2026,10,Mikrotrans,JAK.120,JIS - Term. Muara Angke,53258
+2026,10,Mikrotrans,JAK.120,JIS - Term. Muara Angke,49469
+2026,10,Mikrotrans,JAK.13,Tanah Abang - Jembatan Lima,125517
+2026,10,Mikrotrans,JAK.14,Tanah Abang - Meruya,286954
+2026,10,Mikrotrans,JAK.15,Terminal Tanjung Priok - Rusun Marunda,264426
+2026,10,Mikrotrans,JAK.16,Cililitan - Condet,242662
+2026,10,Mikrotrans,JAK.17,Senen - Pulo Gadung,239340
+2026,10,Mikrotrans,JAK.18,Kalibata - Kuningan,209615
+2026,10,Mikrotrans,JAK.19,Pinang Ranti - Kampung Rambutan,265648
+2026,10,Mikrotrans,JAK.20,Cawang UKI - Lubang Buaya,188071
+2026,10,Mikrotrans,JAK.21,Cililitan - Dwikora,238516
+2026,10,Mikrotrans,JAK.22,Dwikora - Penas Kalimalang,36628
+2026,10,Mikrotrans,JAK.23,Senen - Pisangan Baru,136753
+2026,10,Mikrotrans,JAK.24,Senen - Pulo Gadung via Kelapa Gading,295256
+2026,10,Mikrotrans,JAK.25,Kp. Rambutan - Kalisari,177260
+2026,10,Mikrotrans,JAK.26,Rawamangun - Duren Sawit,169831
+2026,10,Mikrotrans,JAK.27,Pulo Gebang - Rorotan,137272
+2026,10,Mikrotrans,JAK.28,Pasar Rebo - St. LRT Harjamukti,194134
+2026,10,Mikrotrans,JAK.29,Tanjung Priok - Sukapura,314345
+2026,10,Mikrotrans,JAK.30,Grogol - Meruya via Roxy,404513
+2026,10,Mikrotrans,JAK.31,Blok M - Andara,171649
+2026,10,Mikrotrans,JAK.32,Lebak Bulus - Petukangan,244935
+2026,10,Mikrotrans,JAK.33,Pulo Gadung - Kota,117613
+2026,10,Mikrotrans,JAK.34,Rawamangun - Klender,197649
+2026,10,Mikrotrans,JAK.35,Pangkalan Jati - Rawamangun,85793
+2026,10,Mikrotrans,JAK.36,Cilangkap - Cililitan,235128
+2026,10,Mikrotrans,JAK.37,Cililitan - Condet via Kayu Manis,164265
+2026,10,Mikrotrans,JAK.38,Bulak Ringin - Kampung Rambutan,120324
+2026,10,Mikrotrans,JAK.39,Kalimalang - Duren Sawit,237759
+2026,10,Mikrotrans,JAK.40,Harapan Baru - Pulo Gebang via Rawa,108814
+2026,10,Mikrotrans,JAK.41,Kampung Melayu - Pulo Gadung,253475
+2026,10,Mikrotrans,JAK.42,Kampung Melayu - Pondok Kelapa,276077
+2026,10,Mikrotrans,JAK.43B,Tongtek - Tebet Eco Park (TEP) - Cililitan,352478
+2026,10,Mikrotrans,JAK.43C,Sarana Jaya - Tebet Eco Park (TEP) - Stasiun,14553
+2026,10,Mikrotrans,JAK.44,Andara - Stasiun Universitas Pancasila,236230
+2026,10,Mikrotrans,JAK.45,Lebak Bulus - Ragunan,160156
+2026,10,Mikrotrans,JAK.46,Pasar Minggu - Jagakarsa,369517
+2026,10,Mikrotrans,JAK.47,Pasar Minggu - Ciganjur via KB Ragunan,401964
+2026,10,Mikrotrans,JAK.48A,Stasiun Tebet - Karet,275911
+2026,10,Mikrotrans,JAK.49,Lebak Bulus - Cipulir,123949
+2026,10,Mikrotrans,JAK.50,Kalideres - Puri Kembangan,217065
+2026,10,Mikrotrans,JAK.51,Taman Kota - Budi Luhur,267809
+2026,10,Mikrotrans,JAK.52,Kalideres - Muara Angke,216910
+2026,10,Mikrotrans,JAK.53,Grogol - Pos Pengumben via Slipi,153476
+2026,10,Mikrotrans,JAK.54,Grogol - Benhil,185340
+2026,10,Mikrotrans,JAK.56,Grogol - Srengseng,154380
+2026,10,Mikrotrans,JAK.58,Cilincing - Rorotan,173104
+2026,10,Mikrotrans,JAK.59,Rawamangun - Tanah Merah,146936
+2026,10,Mikrotrans,JAK.60,Kelapa Gading - Rusun Kemayoran,139148
+2026,10,Mikrotrans,JAK.61,Cempaka Putih - Pulo Gadung via Kelapa,87217
+2026,10,Mikrotrans,JAK.64,Lenteng Agung - Aseli,231262
+2026,10,Mikrotrans,JAK.71,Kampung Rambutan - Pinang Ranti,180010
+2026,10,Mikrotrans,JAK.72,Kampung Rambutan - Pasar Rebo via Poncol,270203
+2026,10,Mikrotrans,JAK.73,St. LRT Harjamukti - Kramat Jati,212917
+2026,10,Mikrotrans,JAK.74,Terminal Rawamangun - Cipinang Muara,140456
+2026,10,Mikrotrans,JAK.75,Cililitan - Kp. Pulo,167389
+2026,10,Mikrotrans,JAK.76,Jln. Industri Raya - ASMI,86515
+2026,10,Mikrotrans,JAK.77,Tanjung Priok - Jembatan Item,190660
+2026,10,Mikrotrans,JAK.78A,,86487
+2026,10,Mikrotrans,JAK.78B,,40621
+2026,10,Mikrotrans,JAK.79,,105375
+2026,10,Mikrotrans,JAK.80,Rawa Buaya - Rawa Kompeni,160897
+2026,10,Mikrotrans,JAK.84,Terminal Kampung Melayu - Kapin Raya,155720
+2026,10,Mikrotrans,JAK.85,Bintara - Cipinang Indah,164716
+2026,10,Mikrotrans,JAK.86,Term. Rawamangun - Term. Manggarai,37008
+2026,10,Mikrotrans,JAK.87,Terminal Tanjung Priok - Terminal,113532
+2026,10,Mikrotrans,JAK.88,Terminal Tanjung Priok - Ancol Barat,150304
+2026,10,Mikrotrans,JAK.89,Terminal Tanjung Priok - Taman Kota Intan,108573
+2026,10,Mikrotrans,JAK.90,Terminal Tanjung Priok - Rusun Kemayoran,94328
+2026,10,Mikrotrans,JAK.93,Jeruk Purut - Kebayoran Lama,73218
+2026,10,Mikrotrans,JAK.95,Term. Lebak Bulus - Term. Pasar Minggu,168094
+2026,10,Mikrotrans,JAK.98,Term. Kampung Rambutan - Munjul,285897
+2026,10,Mikrotrans,JAK.99,Term. Pulo Gadung - Lampiri,151340
