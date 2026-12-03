@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "coBarPerKm00001",
+  "position": {
+    "x": 660,
+    "y": 20,
+    "z": 0,
+    "height": 480,
+    "width": 600,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Source": "dim_corridor"
+                    }
+                  },
+                  "Property": "name"
+                }
+              },
+              "queryRef": "dim_corridor.name",
+              "nativeQueryRef": "Corridor",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Source": "fact_passengers"
+                    }
+                  },
+                  "Property": "Passengers per Km"
+                }
+              },
+              "queryRef": "fact_passengers.Passengers per Km",
+              "nativeQueryRef": "Passengers per Km",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Source": "fact_passengers"
+                  }
+                },
+                "Property": "Passengers per Km"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "hasDefaultSort": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Passengers per route km by corridor'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
