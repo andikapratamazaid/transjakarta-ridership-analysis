@@ -1,0 +1,82 @@
+table fact_passengers
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month
+
+	column service_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: service_type
+
+	column route_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_code
+
+	column route_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_name
+
+	column passengers
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: passengers
+
+	column month_start
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column route_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_key
+
+	column corridor_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: corridor_key
+
+	measure 'Total Passengers' = SUM(fact_passengers[passengers])
+		formatString: #,0
+
+	measure 'Corridor Share %' =
+			VAR CorridorTotal = [Total Passengers]
+			VAR AllCorridors = CALCULATE([Total Passengers], ALL(dim_corridor))
+			RETURN
+				DIVIDE(CorridorTotal, AllCorridors)
+		formatString: 0.0%
+
+	measure 'YoY Growth %' =
+			VAR PrevYear = CALCULATE([Total Passengers], SAMEPERIODLASTYEAR(dim_date[date]))
+			RETURN
+				DIVIDE([Total Passengers] - PrevYear, PrevYear)
+		formatString: 0.0%
+
+	measure 'Monthly Average Passengers' = DIVIDE([Total Passengers], DISTINCTCOUNT(dim_date[year_month]))
+		formatString: #,0
+
+	measure 'Passengers per Km' = DIVIDE([Total Passengers], SUM(dim_corridor[length_km]))
+		formatString: #,0
+
+	partition fact_passengers = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataPath & "\\fact_passengers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"year", Int64.Type}, {"month", Int64.Type}, {"passengers", Int64.Type}}),
+					AddMonthStart = Table.AddColumn(Typed, "month_start", each #date([year], [month], 1), type date),
+					AddRouteKey = Table.AddColumn(AddMonthStart, "route_key", each [service_type] & "|" & [route_code], type text),
+					AddCorridorKey = Table.AddColumn(AddRouteKey, "corridor_key", each if [service_type] = "BRT" then (try Number.FromText([route_code]) otherwise null) else null, type nullable number)
+				in
+					AddCorridorKey

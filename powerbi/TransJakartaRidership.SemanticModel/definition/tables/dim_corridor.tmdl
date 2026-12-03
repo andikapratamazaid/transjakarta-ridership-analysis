@@ -1,0 +1,33 @@
+table dim_corridor
+
+	column corridor
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: corridor
+
+	column name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	column length_km
+		dataType: double
+		formatString: 0.00
+		summarizeBy: sum
+		sourceColumn: length_km
+
+	column passengers_2024
+		dataType: int64
+		formatString: #,0
+		summarizeBy: sum
+		sourceColumn: passengers_2024
+
+	partition dim_corridor = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataPath & "\\dim_corridor.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"corridor", Int64.Type}, {"length_km", type number}, {"passengers_2024", Int64.Type}})
+				in
+					Typed

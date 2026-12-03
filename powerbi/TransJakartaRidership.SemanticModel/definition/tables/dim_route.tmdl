@@ -1,0 +1,33 @@
+table dim_route
+
+	column route_key
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_key
+
+	column service_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: service_type
+
+	column route_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_code
+
+	column route_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: route_name
+
+	partition dim_route = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataPath & "\\fact_passengers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Cols = Table.SelectColumns(Promoted, {"service_type", "route_code", "route_name"}),
+					AddKey = Table.AddColumn(Cols, "route_key", each [service_type] & "|" & [route_code], type text),
+					Distinct = Table.Distinct(AddKey, {"route_key"})
+				in
+					Distinct

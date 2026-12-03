@@ -1,0 +1,40 @@
+table dim_date
+
+	column date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: date
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month
+
+	column month_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: month_name
+
+	column year_month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: year_month
+		sortByColumn: date
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+					Dates = List.Generate(() => #date(2024, 1, 1), each _ <= #date(2026, 10, 1), each Date.AddMonths(_, 1)),
+					ToTable = Table.FromList(Dates, Splitter.SplitByNothing(), {"date"}),
+					AddYear = Table.AddColumn(ToTable, "year", each Date.Year([date]), Int64.Type),
+					AddMonth = Table.AddColumn(AddYear, "month", each Date.Month([date]), Int64.Type),
+					AddName = Table.AddColumn(AddMonth, "month_name", each Date.MonthName([date], "en-US"), type text),
+					AddYM = Table.AddColumn(AddName, "year_month", each Text.From([year]) & "-" & Text.PadStart(Text.From([month]), 2, "0"), type text)
+				in
+					AddYM
